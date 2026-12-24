@@ -33,7 +33,7 @@ The app replaces its own two scripts when it updates them, so don't edit them. I
 ## Good to know
 
 - **On a server**, the command needs operator rights. `recipes.json` is written on the server, so your game can't make the icons. Use a single-player world with the same pack instead.
-- **Icons** are drawn by your own game, with your resource packs.
+- **Icons** of items, fluids and machines are drawn by your own game, with your resource packs. A machine shows the block of its tier, and a multiblock its controller. If machines have no icon, your files are from an older script: run `/starfactory dump` again.
 - The scripts do nothing until you run the command. You can leave them installed.
 - **⚠ Old recipe file** at the top of the window means the file was made by an older script. It still works. Click it to see what is missing and how to renew it. The sample file always shows it.
 - After an import, the page lists the number of recipes, items, fluids, machines and icons. If the new recipes break the open plan, it says which nodes are affected.
