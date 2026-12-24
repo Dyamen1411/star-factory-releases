@@ -1,0 +1,78 @@
+*[English version](Building-a-plan)*
+
+# Construire un plan
+
+## L'écran
+
+- **À gauche :** le panneau des recettes, pour chercher et ajouter. `R` l'affiche ou le masque.
+- **Au milieu :** le canevas, avec vos nœuds et vos liens.
+- **À droite :** les détails de la sélection, ou les réglages du plan si rien n'est sélectionné. `I` l'affiche ou le masque.
+- **En bas :** les résultats. Cliquez à nouveau sur l'onglet ouvert pour replier le panneau.
+
+Tirez les bordures entre les panneaux pour changer leur taille.
+
+## Les nœuds
+
+| Nœud | Ce que c'est |
+|---|---|
+| **Recipe** (recette) | Un groupe de machines qui font une recette |
+| **Supply** (apport) | Une ressource que vous avez déjà. Donnez-lui un débit maximal ou laissez-la illimitée |
+| **Target** (objectif) | Ce que vous voulez obtenir. Donnez un débit ou laissez vide (voir les [modes](Lire-le-bilan#backward-ou-forward)) |
+| **Trash** (poubelle) | Jette ce qui y est relié. **Add trash node** est dans le panneau des recettes |
+| **Component** (composant) | Un autre de vos plans, posé comme un seul nœud (voir [Composants](Composants-et-usine#composants)) |
+
+Sur un nœud de recette, les entrées sont à gauche et les sorties à droite. `13 × MV · 96.15 %` se lit : 13 machines en MV, occupées à 96 %. `1 OC` signifie un overclock, et `C2` un circuit programmé réglé sur 2. Une ligne comme *needs … (per machine)* indique ce que la machine garde, par exemple un moule. Le nombre de machines est toujours arrondi au-dessus.
+
+En dézoomant, les nœuds n'affichent plus que leur produit, le nombre de machines et le tier.
+
+## Trouver une recette
+
+- **Cherchez** par nom ou par identifiant (`N` place le curseur dans le champ), puis cliquez sur un objet, un fluide ou une machine. Pour un objet ou un fluide, **Made by** montre les recettes qui le produisent et **Used in** celles qui l'utilisent.
+- **Input contains** et **Output contains** filtrent selon ce qui entre et ce qui sort. Ils marchent aussi sans recherche.
+- Quand plusieurs machines apparaissent, une liste permet de n'en garder qu'une.
+- **+ Supply** et **+ Target** ajoutent la ressource cherchée au plan. Un objectif se relie seul aux machines qui la produisent, ou à la prochaine que vous ajoutez.
+
+L'écran **Recipes** sert à explorer : cliquez sur un ingrédient pour voir ses recettes, et sur **←** pour revenir.
+
+![L'écran Recipes](images/recipes.png)
+
+## Relier les machines
+
+- **Tirez d'un port à un autre** pour les relier.
+- **Tirez d'une entrée vers le vide** pour choisir une recette qui la produit. Si quelque chose dans le plan la produit déjà, le panneau propose d'abord de le relier.
+- **Tirez d'une sortie vers le vide** pour choisir une recette qui l'utilise, en faire un objectif ou la jeter.
+- **Déposez une sortie sur une machine** (sur le nœud, pas sur un port) pour l'y relier. Au besoin, une recette adaptée de cette machine est ajoutée au nœud.
+
+La liste **Ports** du panneau de détails fait la même chose avec des boutons.
+
+Certaines entrées acceptent plusieurs objets, par exemple n'importe quelle poudre de fer. C'est le lien qui décide lequel est utilisé.
+
+### Partager une sortie entre plusieurs liens
+
+Une sortie peut alimenter plusieurs liens. Cliquez sur un lien et choisissez son **Stream** :
+
+- **Automatic :** l'application décide.
+- **Set rate :** exactement ce débit.
+- **Remainder :** ce que les autres laissent. Un seul par sortie.
+
+## Modifier une machine
+
+- **Change recipe…** remplace la recette et garde les liens encore valables.
+- **Add recipe to this machine…** fait tourner plusieurs recettes sur les mêmes machines, par exemple un groupe de fours pour cinq minerais. Leurs temps de travail s'additionnent en un seul nombre de machines. Les recettes qui utilisent un sous-produit du plan viennent en premier.
+- **Fixed machine count** limite le nombre de machines.
+
+Pour les tiers, les bobines et le reste, voir [Machines et courant](Machines-et-courant).
+
+## Organiser le canevas
+
+- **Maj + clic** ajoute un nœud à la sélection, et **Maj + glisser** sélectionne un rectangle. Vous pouvez ensuite les déplacer, les dupliquer (`Ctrl+D`) ou les supprimer ensemble.
+- `L` range le plan de gauche à droite. `F` le cadre dans la vue.
+- `Ctrl+Z` annule et `Ctrl+Maj+Z` rétablit toute modification du plan ouvert. Ouvrir un autre plan repart d'un historique vide.
+
+### Régions
+
+Une région est un cadre nommé et coloré, pour distinguer les parties d'une ligne. Elle ne change rien aux résultats.
+
+![Une région autour de deux machines](images/region-and-energy.png)
+
+Sélectionnez des nœuds et appuyez sur `G` pour les encadrer, ou appuyez sur `G` seul et dessinez-la. Tirez son titre ou sa bordure pour la déplacer **avec son contenu**. Double-cliquez sur le titre pour la renommer. Le panneau de détails contient sa couleur, **Fit to nodes** (ajuster aux nœuds) et **Select nodes** (sélectionner les nœuds). Supprimer une région conserve ses nœuds.

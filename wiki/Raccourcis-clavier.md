@@ -1,0 +1,47 @@
+*[English version](Keyboard-shortcuts)*
+
+# Raccourcis clavier
+
+Appuyez sur `?` dans le planificateur pour voir cette liste (en anglais) dans l'application. Sur macOS, `Cmd` remplace `Ctrl`.
+
+## Panneaux
+
+| Touche | Action |
+|---|---|
+| `R` | Afficher ou masquer le panneau des recettes |
+| `I` | Afficher ou masquer le panneau de détails |
+| `N` | Chercher une recette |
+| `Échap` | Vider la sélection, fermer les panneaux |
+| `?` | Afficher les raccourcis |
+
+## Canevas
+
+| Touche ou souris | Action |
+|---|---|
+| Molette | Zoomer |
+| Glisser le fond | Se déplacer |
+| `F` | Cadrer le plan dans la vue |
+| `L` | Ranger le plan |
+| Maj + clic | Ajouter un nœud à la sélection |
+| Maj + glisser | Sélectionner un rectangle |
+| `G` | Encadrer les nœuds sélectionnés dans une région, ou en dessiner une |
+
+## Modifier
+
+| Touche | Action |
+|---|---|
+| `Ctrl+A` | Sélectionner tous les nœuds |
+| `Ctrl+D` | Dupliquer les nœuds sélectionnés |
+| `Suppr` ou `Retour arrière` | Supprimer la sélection |
+| `Ctrl+Z` | Annuler |
+| `Ctrl+Maj+Z` | Rétablir |
+
+## Fichiers
+
+| Touche | Action |
+|---|---|
+| `Ctrl+S` | Enregistrer le plan, ou l'usine sur l'écran **Factory** |
+| `Ctrl+Maj+S` | Enregistrer sous |
+| `Ctrl+O` | Ouvrir un fichier |
+
+Sur l'écran **Factory**, ces trois raccourcis ne marchent que dans l'application de bureau.

@@ -1,0 +1,47 @@
+*[Version française](Raccourcis-clavier)*
+
+# Keyboard shortcuts
+
+Press `?` in the planner to see this list in the app. On macOS, `Cmd` works in place of `Ctrl`.
+
+## Panels
+
+| Key | Action |
+|---|---|
+| `R` | Show or hide the recipe panel |
+| `I` | Show or hide the details panel |
+| `N` | Search recipes |
+| `Esc` | Clear the selection, close panels |
+| `?` | Show the shortcuts |
+
+## Canvas
+
+| Key or mouse | Action |
+|---|---|
+| Wheel | Zoom |
+| Drag the background | Move around |
+| `F` | Fit the plan in view |
+| `L` | Tidy the layout |
+| Shift-click | Add a node to the selection |
+| Shift-drag | Select a box |
+| `G` | Frame the selected nodes in a region, or draw one |
+
+## Editing
+
+| Key | Action |
+|---|---|
+| `Ctrl+A` | Select all nodes |
+| `Ctrl+D` | Duplicate the selected nodes |
+| `Delete` or `Backspace` | Delete the selection |
+| `Ctrl+Z` | Undo |
+| `Ctrl+Shift+Z` | Redo |
+
+## Files
+
+| Key | Action |
+|---|---|
+| `Ctrl+S` | Save the plan, or the factory on the **Factory** screen |
+| `Ctrl+Shift+S` | Save as |
+| `Ctrl+O` | Open a file |
+
+On the **Factory** screen, these three only work in the desktop app.

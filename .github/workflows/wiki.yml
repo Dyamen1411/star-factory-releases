@@ -1,0 +1,44 @@
+# Publishes the wiki/ folder as this repository's wiki, replacing what is there.
+# GitHub only creates a wiki's own repository with its first page: create that page once by hand
+# (Wiki tab, "Create the first page", Save) before the first run.
+name: Wiki
+
+on:
+  push:
+    branches: [master]
+    paths:
+      - wiki/**
+      - .github/workflows/wiki.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: wiki
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          url="https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.wiki.git"
+          if ! git clone --depth 1 "$url" "$RUNNER_TEMP/wiki"; then
+            echo "::error::The wiki does not exist yet. Create its first page in the Wiki tab, then run this again."
+            exit 1
+          fi
+          rsync -a --delete --exclude .git wiki/ "$RUNNER_TEMP/wiki/"
+          cd "$RUNNER_TEMP/wiki"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "The wiki is already up to date."
+            exit 0
+          fi
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -m "Update from ${GITHUB_SHA::7}"
+          git push
