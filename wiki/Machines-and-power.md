@@ -1,0 +1,74 @@
+*[Version française](Machines-et-courant)*
+
+# Machines and power
+
+Click a machine to see its settings in the details panel. Only the settings that apply to it are shown.
+
+![Machine settings and tier options](images/machine-settings.png)
+
+## Choosing a tier
+
+- **Voltage tier** sets the tier of a single-block machine. Multiblocks get theirs from their [energy hatches](#energy-hatches).
+- **Tier options** lists every tier the machine can use, with the machines, average EU/t and amps for the current rate. `▲ machines` marks the fewest machines, and `▼ energy` the lowest energy. Click a row to use it.
+- **Suggest tiers for every machine**, in the plan's settings, applies **Fewest machines** or **Lowest energy** to the whole plan. Click an empty part of the canvas to see the plan's settings.
+- **Max unlocked tier**, in the same place, limits both to what you can build.
+
+## Overclocking
+
+A machine above the recipe's tier overclocks. Each step costs 4 times the EU/t and halves the time, or quarters it on machines with perfect overclocks. ULV recipes get one overclock fewer.
+
+**Overclock** starts at what the machine does in your pack. You can force **Standard**, **Perfect** or **None**.
+
+## Coils
+
+- **Electric Blast Furnace and similar:** the coil must be hot enough. Coils that are too cold can't be picked. Above MV, each tier adds 100 K. Every 900 K above the recipe's temperature saves 5 % of the energy, and every 1,800 K makes one overclock perfect.
+- **Cracker, Pyrolyse Oven, Large Chemical Reactor:** any coil works, and better ones save energy or time. The list shows the bonus of each.
+- **Multi Smelter:** the coil sets how many items are smelted at once.
+
+The coils of your pack are read from the recipe file.
+
+## Energy hatches
+
+For multiblocks, enter the number of hatches **per machine**, their tier and their amperage (2, 4, 16 or 64 A). The app then says which recipes the machine accepts, how far it overclocks, and how many amps it can draw.
+
+Example: two LV 2 A hatches run an MV recipe, and draw up to 4 A of LV.
+
+## Parallels
+
+**Parallels per machine** is the setting of a parallel hatch, or the parallels a multiblock has by itself. The real number can be lower, because voltage and incoming items limit it. The panel then says so.
+
+## Running on another machine
+
+Many recipes can run on a multiblock of your pack, such as smelting on the Multi Smelter. When there is a choice, a **Machine** list appears.
+
+A **⚠** on a node means the machine has a rule the app doesn't know or doesn't count. Hover over it to read which. Set the tier, overclock and parallels by hand if needed.
+
+## Chance outputs
+
+A yellow percentage, such as `~10 %`, marks an output that isn't made every time. The chance shown is the one at the machine's tier.
+
+- **Not linked,** it is listed under **Expected byproducts** and nothing depends on it.
+- **Linked,** it counts at its average rate, and the app adds enough machines to reach what you asked for.
+
+## Generators
+
+Generators are recipes like any other: search for a fuel, or for a generator by name.
+
+- **How many:** leave **Generators running** empty to get enough for what the plan draws on average. Type a number to run exactly that many.
+- **Large turbines:** choose the rotor holder, and copy the rotor's power and efficiency from its tooltip in game. The app assumes full speed.
+- **Combustion engines and the pack's own generators:** choose a boost, such as oxygen. Lubricant and boost fluids become inputs of the node.
+- **Compound Generator** (Star Technology): choose the number of slices.
+
+The **Energy** tab then compares, for each tier, the EU made and used. Only the total has to balance, since transformers move power between tiers.
+
+## Boilers
+
+Search for `steam`, or for a fuel. The node takes the fuel and water and makes steam, following your pack's settings. Boilers count as hot and at full throttle.
+
+## Reading the energy figures
+
+- **Avg** is the average use, with machines idle part of the time. **Peak** is every machine running at once.
+- **Amps** are for every machine running, at the tier the power is drawn at: the machine's tier, or its hatches' tier.
+- **Energy** in the top bar switches between EU, RF and FE. **EU → RF/FE ratio**, in the plan's settings, sets the conversion (4 by default).
+
+These rules come from GregTech's own code, as shipped with Star Technology. What is not counted is listed in [Troubleshooting](Troubleshooting#what-the-planner-does-not-count).

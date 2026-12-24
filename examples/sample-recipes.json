@@ -1,0 +1,111 @@
+{
+  "format": "starfactory-recipes/1",
+  "dumper": 1,
+  "generatedAt": "2026-12-20T18:00:00Z",
+  "game": { "pack": "Hand-written sample", "mc": "1.20.1", "gtceu": "1.7.1c", "mods": { "gtceu": "1.7.1c" } },
+  "config": { "euToFe": 4 },
+  "resources": {
+    "minecraft:iron_ingot": { "kind": "item", "name": "Iron Ingot" },
+    "gtceu:iron_dust": { "kind": "item", "name": "Iron Dust" },
+    "minecraft:iron_ore": { "kind": "item", "name": "Iron Ore" },
+    "gtceu:crushed_iron_ore": { "kind": "item", "name": "Crushed Iron Ore" },
+    "gtceu:steel_ingot": { "kind": "item", "name": "Steel Ingot" },
+    "gtceu:tiny_ash_dust": { "kind": "item", "name": "Tiny Pile of Ashes" },
+    "gtceu:stone_dust": { "kind": "item", "name": "Stone Dust" },
+    "gtceu:programmed_circuit": { "kind": "item", "name": "Programmed Circuit" },
+    "gtceu:oxygen": { "kind": "fluid", "name": "Oxygen" },
+    "gtceu:hydrogen": { "kind": "fluid", "name": "Hydrogen" },
+    "minecraft:water": { "kind": "fluid", "name": "Water" },
+    "gtceu:oil": { "kind": "fluid", "name": "Oil" },
+    "gtceu:sulfuric_light_fuel": { "kind": "fluid", "name": "Sulfuric Light Fuel" },
+    "gtceu:sulfuric_heavy_fuel": { "kind": "fluid", "name": "Sulfuric Heavy Fuel" },
+    "gtceu:sulfuric_naphtha": { "kind": "fluid", "name": "Sulfuric Naphtha" },
+    "gtceu:sulfuric_gas": { "kind": "fluid", "name": "Sulfuric Refinery Gas" }
+  },
+  "tags": {
+    "forge:dusts/iron": ["gtceu:iron_dust"],
+    "forge:ores/iron": ["minecraft:iron_ore"]
+  },
+  "fluidTags": {},
+  "machines": {
+    "gtceu:electric_blast_furnace": { "name": "Electric Blast Furnace", "multiblock": true, "perfectOverclock": false },
+    "gtceu:macerator": { "name": "Macerator", "multiblock": false, "perfectOverclock": false },
+    "gtceu:electrolyzer": { "name": "Electrolyzer", "multiblock": false, "perfectOverclock": false },
+    "gtceu:distillation_tower": { "name": "Distillation Tower", "multiblock": true, "perfectOverclock": false }
+  },
+  "recipes": [
+    {
+      "id": "gtceu:electric_blast_furnace/steel_from_iron",
+      "machine": "gtceu:electric_blast_furnace",
+      "duration": 500,
+      "eut": 120,
+      "inputs": [
+        { "id": "minecraft:iron_ingot", "kind": "item", "amount": 1 },
+        { "id": "gtceu:oxygen", "kind": "fluid", "amount": 200 },
+        { "id": "gtceu:programmed_circuit", "kind": "item", "amount": 1, "consumed": false, "nbt": "{Configuration:2}", "circuit": 2 }
+      ],
+      "outputs": [
+        { "id": "gtceu:steel_ingot", "kind": "item", "amount": 1 },
+        { "id": "gtceu:tiny_ash_dust", "kind": "item", "amount": 1, "chance": 0.1, "tierBoost": 0.009 }
+      ],
+      "conditions": { "ebfTemp": 1000 }
+    },
+    {
+      "id": "gtceu:electric_blast_furnace/steel_from_iron_dust",
+      "machine": "gtceu:electric_blast_furnace",
+      "duration": 500,
+      "eut": 120,
+      "inputs": [
+        { "tag": "forge:dusts/iron", "kind": "item", "amount": 1 },
+        { "id": "gtceu:oxygen", "kind": "fluid", "amount": 200 }
+      ],
+      "outputs": [{ "id": "gtceu:steel_ingot", "kind": "item", "amount": 1 }],
+      "conditions": { "ebfTemp": 1000 }
+    },
+    {
+      "id": "gtceu:macerator/macerate_iron_ore",
+      "machine": "gtceu:macerator",
+      "duration": 400,
+      "eut": 2,
+      "inputs": [{ "tag": "forge:ores/iron", "kind": "item", "amount": 1 }],
+      "outputs": [
+        { "id": "gtceu:crushed_iron_ore", "kind": "item", "amount": 2 },
+        { "id": "gtceu:stone_dust", "kind": "item", "amount": 1, "chance": 0.5, "tierBoost": 0.05 }
+      ]
+    },
+    {
+      "id": "gtceu:macerator/macerate_iron_ingot",
+      "machine": "gtceu:macerator",
+      "duration": 56,
+      "eut": 2,
+      "inputs": [{ "id": "minecraft:iron_ingot", "kind": "item", "amount": 1 }],
+      "outputs": [{ "id": "gtceu:iron_dust", "kind": "item", "amount": 1 }]
+    },
+    {
+      "id": "gtceu:electrolyzer/decomposition_electrolyzing_water",
+      "machine": "gtceu:electrolyzer",
+      "duration": 1500,
+      "eut": 30,
+      "inputs": [{ "id": "minecraft:water", "kind": "fluid", "amount": 1000 }],
+      "outputs": [
+        { "id": "gtceu:hydrogen", "kind": "fluid", "amount": 2000 },
+        { "id": "gtceu:oxygen", "kind": "fluid", "amount": 1000 }
+      ]
+    },
+    {
+      "id": "gtceu:distillation_tower/distill_oil",
+      "machine": "gtceu:distillation_tower",
+      "duration": 20,
+      "eut": 96,
+      "inputs": [{ "id": "gtceu:oil", "kind": "fluid", "amount": 100 }],
+      "outputs": [
+        { "id": "gtceu:sulfuric_heavy_fuel", "kind": "fluid", "amount": 15 },
+        { "id": "gtceu:sulfuric_light_fuel", "kind": "fluid", "amount": 50 },
+        { "id": "gtceu:sulfuric_naphtha", "kind": "fluid", "amount": 20 },
+        { "id": "gtceu:sulfuric_gas", "kind": "fluid", "amount": 60 }
+      ]
+    }
+  ],
+  "stats": { "recipes": 6, "skipped": 0, "errors": 0 },
+  "errors": []
+}

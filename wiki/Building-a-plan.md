@@ -1,0 +1,78 @@
+*[Version française](Construire-un-plan)*
+
+# Building a plan
+
+## The screen
+
+- **Left:** the recipe panel, to find things and add them. `R` shows or hides it.
+- **Middle:** the canvas, with your nodes and links.
+- **Right:** the details of what is selected, or the plan's settings when nothing is. `I` shows or hides it.
+- **Bottom:** the results. Click the open tab again to fold it.
+
+Drag the borders between the panels to resize them.
+
+## The nodes
+
+| Node | What it is |
+|---|---|
+| **Recipe** | A group of machines that run a recipe |
+| **Supply** | Something you already have. Give it a maximum rate, or leave it unlimited |
+| **Target** | Something you want. Give it a rate, or leave it empty (see [modes](Results-and-modes#backward-or-forward)) |
+| **Trash** | Throws away what is linked into it. **Add trash node** is in the recipe panel |
+| **Component** | Another of your plans, placed as one node (see [Components](Components-and-factory#components)) |
+
+On a recipe node, inputs are on the left and outputs on the right. `13 × MV · 96.15 %` reads: 13 machines at MV, 96 % busy. `1 OC` is one overclock, and `C2` a programmed circuit set to 2. A line such as *needs … (per machine)* lists what the machine keeps, such as a mold. Machine counts are always rounded up.
+
+When you zoom out, nodes only show their product, machine count and tier.
+
+## Finding a recipe
+
+- **Search** by name or id (`N` jumps to the field), then click an item, a fluid or a machine. For an item or fluid, **Made by** lists the recipes that make it and **Used in** those that use it.
+- **Input contains** and **Output contains** filter by what goes in and what comes out. They also work without a search.
+- When several machines appear, a list lets you keep only one.
+- **+ Supply** and **+ Target** add the searched resource to the plan. A target links itself to the machines that make it, or to the next one you add.
+
+The **Recipes** screen is for browsing: click any ingredient to jump to its recipes, and **←** to go back.
+
+![The Recipes screen](images/recipes.png)
+
+## Linking machines
+
+- **Drag from one port to another** to link them.
+- **Drag from an input into empty space** to choose a recipe that makes it. If something in the plan already makes it, the panel offers to link that first.
+- **Drag from an output into empty space** to choose a recipe that uses it, or to make it a target or trash it.
+- **Drop an output on a machine** (on its body, not a port) to link it there. If needed, a matching recipe of that machine is added to the node.
+
+The **Ports** list in the details panel does the same with buttons.
+
+Some inputs accept several items, such as any iron dust. The link decides which one is used.
+
+### Sharing an output between several links
+
+An output can feed several links. Click a link and choose its **Stream**:
+
+- **Automatic:** the app decides.
+- **Set rate:** exactly this much.
+- **Remainder:** whatever the others leave. One per output.
+
+## Changing a machine
+
+- **Change recipe…** swaps the recipe and keeps the links that still make sense.
+- **Add recipe to this machine…** makes the same machines run several recipes, for example one group of furnaces smelting five ores. Their working time adds up into one machine count. Recipes that use a byproduct of the plan come first.
+- **Fixed machine count** caps the number of machines.
+
+For tiers, coils and the rest, see [Machines and power](Machines-and-power).
+
+## Arranging the canvas
+
+- **Shift-click** adds a node to the selection, and **Shift-drag** selects a box. You can then move, duplicate (`Ctrl+D`) or delete them together.
+- `L` arranges the plan from left to right. `F` fits it in view.
+- `Ctrl+Z` undoes and `Ctrl+Shift+Z` redoes any change to the open plan. Opening another plan starts a new history.
+
+### Regions
+
+A region is a named, colored frame, to tell the parts of a line apart. It doesn't change the results.
+
+![A region around two machines](images/region-and-energy.png)
+
+Select nodes and press `G` to frame them, or press `G` alone and draw one. Drag its title or border to move it **with what is inside**. Double-click the title to rename it. The details panel has its color, **Fit to nodes** and **Select nodes**. Deleting a region keeps its nodes.
