@@ -22,6 +22,8 @@ Un composant est un de vos plans, posé dans un autre comme un seul nœud. Const
 - **Unpack here** remplace le nœud par une copie de ses machines, pour ne les modifier qu'à cet endroit.
 - Un port dessiné en rouge n'existe plus dans le composant. Supprimez son lien.
 
+<a name="factory"></a>
+
 ## Usine
 
 L'écran **Factory** additionne plusieurs plans, comme s'ils partageaient un même stockage. Cochez les plans que vous faites tourner.
