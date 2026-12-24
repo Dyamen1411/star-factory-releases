@@ -43,6 +43,8 @@ Les boucles fonctionnent dans les deux modes, par exemple un solvant qui revient
 
 Cliquez sur une machine dans **Energy** ou **Requirements** pour la retrouver sur le canevas.
 
+<a name="why"></a>
+
 ## « Why? » : quand le plan ne peut pas faire ce que vous demandez
 
 Cliquez sur **Why?** dans la barre du haut. L'application dit ce qui bloque, le montre en rouge sur le canevas et propose des changements. Un seul d'entre eux suffit.

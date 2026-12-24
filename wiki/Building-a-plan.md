@@ -11,6 +11,8 @@
 
 Drag the borders between the panels to resize them.
 
+**Help**, at the top right, opens this wiki in your browser. The small round **?** links open the page about what is next to them. If your system is in French, they open the French pages.
+
 ## The nodes
 
 | Node | What it is |

@@ -43,6 +43,8 @@ Loops work in both modes, such as a solvent that comes back to the start of the 
 
 Click a machine in **Energy** or **Requirements** to find it on the canvas.
 
+<a name="why"></a>
+
 ## "Why?": when the plan can't do what you ask
 
 Click **Why?** in the top bar. The app names what gets in the way, shows it in red on the canvas and offers changes that would each solve it.
