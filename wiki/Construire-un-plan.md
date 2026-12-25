@@ -57,7 +57,7 @@ Elle s'ouvre là où vous lâchez le lien, et aussi depuis les boutons des panne
 - **Les boutons de machines** n'en gardent qu'une. Le nombre est celui de ses recettes.
 - **Up to** (jusqu'à) replie en fin de liste les recettes au-dessus d'un tier. C'est le **Max unlocked tier** du plan.
 - **Place at** (poser en) est le tier des machines que vous ajoutez, voir [Choisir un tier](Machines-et-courant#choisir-un-tier).
-- **L'étoile** marque votre recette préférée pour cet objet ou ce fluide, dans tous vos plans. Elle passe en premier, puis viennent les recettes que vos plans utilisent déjà.
+- **L'étoile** marque votre recette préférée pour cet objet ou ce fluide, dans tous les plans du modpack. Elle passe en premier, puis viennent les recettes que vos plans utilisent déjà.
 - **Au clavier :** `↑` et `↓` choisissent une recette, `Entrée` l'ajoute, `Tab` passe des entrées aux sorties, `Retour arrière` enlève le dernier filtre, `←` et `→` changent de machine quand rien n'est tapé, `Échap` ferme.
 
 **Gardez `Ctrl` enfoncé en lâchant un lien** pour ajouter votre recette préférée sans ouvrir la fenêtre, ou la seule recette possible. S'il y a un choix à faire, la fenêtre s'ouvre.
