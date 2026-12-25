@@ -30,11 +30,11 @@ When you zoom out, nodes only show their product, machine count and tier.
 ## Finding a recipe
 
 - **Search** by name or id (`N` jumps to the field), then click an item, a fluid or a machine. For an item or fluid, **Made by** lists the recipes that make it and **Used in** those that use it.
-- **Input contains** and **Output contains** filter by what goes in and what comes out. They also work without a search.
+- **Inputs** and **Outputs** keep the recipes that use or make what you choose, several at once. They work as in [the recipe window](#the-recipe-window), and also without a search.
 - When several machines appear, a list lets you keep only one.
 - **+ Supply** and **+ Target** add the searched resource to the plan. A target links itself to the machines that make it, or to the next one you add.
 
-The **Recipes** screen is for browsing: click any ingredient to jump to its recipes, and **←** to go back.
+The **Recipes** screen has the same filters and is for browsing: click any ingredient to jump to its recipes, and **←** to go back.
 
 ![The Recipes screen](images/recipes.png)
 

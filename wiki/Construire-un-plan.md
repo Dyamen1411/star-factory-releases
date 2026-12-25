@@ -30,11 +30,11 @@ En dézoomant, les nœuds n'affichent plus que leur produit, le nombre de machin
 ## Trouver une recette
 
 - **Cherchez** par nom ou par identifiant (`N` place le curseur dans le champ), puis cliquez sur un objet, un fluide ou une machine. Pour un objet ou un fluide, **Made by** montre les recettes qui le produisent et **Used in** celles qui l'utilisent.
-- **Input contains** et **Output contains** filtrent selon ce qui entre et ce qui sort. Ils marchent aussi sans recherche.
+- **Inputs** (entrées) et **Outputs** (sorties) gardent les recettes qui utilisent ou produisent ce que vous choisissez, plusieurs éléments à la fois. Ils marchent comme dans [la fenêtre des recettes](#la-fenêtre-des-recettes), et aussi sans recherche.
 - Quand plusieurs machines apparaissent, une liste permet de n'en garder qu'une.
 - **+ Supply** et **+ Target** ajoutent la ressource cherchée au plan. Un objectif se relie seul aux machines qui la produisent, ou à la prochaine que vous ajoutez.
 
-L'écran **Recipes** sert à explorer : cliquez sur un ingrédient pour voir ses recettes, et sur **←** pour revenir.
+L'écran **Recipes** a les mêmes filtres et sert à explorer : cliquez sur un ingrédient pour voir ses recettes, et sur **←** pour revenir.
 
 ![L'écran Recipes](images/recipes.png)
 
