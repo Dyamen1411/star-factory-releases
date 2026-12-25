@@ -31,10 +31,10 @@ En dézoomant, les nœuds n'affichent plus que leur produit, le nombre de machin
 
 - **Cherchez** par nom ou par identifiant (`N` place le curseur dans le champ), puis cliquez sur un objet, un fluide ou une machine. Pour un objet ou un fluide, **Made by** montre les recettes qui le produisent et **Used in** celles qui l'utilisent.
 - **Inputs** (entrées) et **Outputs** (sorties) gardent les recettes qui utilisent ou produisent ce que vous choisissez, plusieurs éléments à la fois. Ils marchent comme dans [la fenêtre des recettes](#la-fenêtre-des-recettes), et aussi sans recherche.
-- Quand plusieurs machines apparaissent, une liste permet de n'en garder qu'une.
+- Quand plusieurs machines apparaissent, une liste permet de n'en garder qu'une. Le nombre est celui des recettes que les filtres lui laissent.
 - **+ Supply** et **+ Target** ajoutent la ressource cherchée au plan. Un objectif se relie seul aux machines qui la produisent, ou à la prochaine que vous ajoutez.
 
-L'écran **Recipes** a les mêmes filtres et sert à explorer : cliquez sur un ingrédient pour voir ses recettes, et sur **←** pour revenir.
+L'écran **Recipes** a les mêmes filtres, choix de la machine compris, et sert à explorer : cliquez sur un ingrédient pour voir ses recettes, et sur **←** pour revenir.
 
 ![L'écran Recipes](images/recipes.png)
 
@@ -54,8 +54,8 @@ Certaines entrées acceptent plusieurs objets, par exemple n'importe quelle poud
 Elle s'ouvre là où vous lâchez le lien, et aussi depuis les boutons des panneaux.
 
 - **Inputs** (entrées) et **Outputs** (sorties) gardent les recettes qui utilisent ou produisent ce que vous choisissez. Cliquez sur une suggestion, ou tapez quelques lettres puis `Entrée`. Vous pouvez en choisir plusieurs de chaque côté : une recette doit les avoir toutes. Le nombre est celui des recettes restantes. Cliquez sur un filtre choisi pour l'enlever.
-- **Les boutons de machines** n'en gardent qu'une. Le nombre est celui de ses recettes.
-- **Up to** (jusqu'à) replie en fin de liste les recettes au-dessus d'un tier. C'est le **Max unlocked tier** du plan.
+- **Les boutons de machines** n'en gardent qu'une. Le nombre est celui des recettes que vos filtres lui laissent ; une machine qui n'en a plus est grisée.
+- **Up to** (jusqu'à) replie en fin de liste les recettes au-dessus d'un tier. C'est le **Max unlocked tier** du plan. Si toutes les recettes trouvées sont au-dessus, la fenêtre le dit : cliquez sur la ligne repliée pour les voir.
 - **Place at** (poser en) est le tier des machines que vous ajoutez, voir [Choisir un tier](Machines-et-courant#choisir-un-tier).
 - **L'étoile** marque votre recette préférée pour cet objet ou ce fluide, dans tous les plans du modpack. Elle passe en premier, puis viennent les recettes que vos plans utilisent déjà.
 - **Au clavier :** `↑` et `↓` choisissent une recette, `Entrée` l'ajoute, `Tab` passe des entrées aux sorties, `Retour arrière` enlève le dernier filtre, `←` et `→` changent de machine quand rien n'est tapé, `Échap` ferme.
