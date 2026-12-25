@@ -51,6 +51,8 @@ Un pourcentage jaune, comme `~10 %`, signale une sortie qui n'est pas produite �
 - **Non reliée,** elle figure dans **Expected byproducts** et rien n'en dépend.
 - **Reliée,** elle compte à son débit moyen, et l'application ajoute assez de machines pour atteindre ce que vous demandez.
 
+Une entrée peut aussi avoir un pourcentage, comme la poudre d'os de la Crop Greenhouse : elle n'est pas consommée à chaque fois. Elle compte à son débit moyen. Dans Star Technology, les tiers supérieurs en consomment souvent moins.
+
 ## Générateurs
 
 Les générateurs sont des recettes comme les autres : cherchez un combustible, ou un générateur par son nom.
