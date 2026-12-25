@@ -22,6 +22,7 @@ Appuyez sur `?` dans le planificateur pour voir cette liste (en anglais) dans l'
 | Glisser le fond | Se déplacer |
 | `F` | Cadrer le plan dans la vue |
 | `L` | Ranger le plan |
+| `Ctrl` en lâchant un lien | Ajouter la recette préférée, ou la seule possible, sans ouvrir la fenêtre |
 | Maj + clic | Ajouter un nœud à la sélection |
 | Maj + glisser | Sélectionner un rectangle |
 | `G` | Encadrer les nœuds sélectionnés dans une région, ou en dessiner une |

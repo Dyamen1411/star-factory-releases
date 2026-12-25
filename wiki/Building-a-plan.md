@@ -41,13 +41,26 @@ The **Recipes** screen is for browsing: click any ingredient to jump to its reci
 ## Linking machines
 
 - **Drag from one port to another** to link them.
-- **Drag from an input into empty space** to choose a recipe that makes it. If something in the plan already makes it, the panel offers to link that first.
+- **Drag from an input into empty space** to choose a recipe that makes it, in the [recipe window](#the-recipe-window). If something in the plan already makes it, the window offers to link that first.
 - **Drag from an output into empty space** to choose a recipe that uses it, or to make it a target or trash it.
 - **Drop an output on a machine** (on its body, not a port) to link it there. If needed, a matching recipe of that machine is added to the node.
 
 The **Ports** list in the details panel does the same with buttons.
 
 Some inputs accept several items, such as any iron dust. The link decides which one is used.
+
+### The recipe window
+
+It opens where you let go of the link, and also from the buttons of the side panels.
+
+- **Filter** by typing: each word can be in the machine, the inputs or the outputs. `<water` looks only in the inputs, and `>dust` only in the outputs.
+- **The machine buttons** keep one machine. The number is how many recipes it has.
+- **Up to** folds the recipes above a tier at the end of the list. It is the plan's **Max unlocked tier**.
+- **Place at** is the tier of the machines you add, see [Choosing a tier](Machines-and-power#choosing-a-tier).
+- **The star** marks your preferred recipe for this item or fluid, in all your plans. It comes first, then the recipes your plans already use.
+- **With the keyboard:** `↑` and `↓` choose a recipe, `Enter` adds it, `←` and `→` switch machine while the filter is empty, `Esc` closes.
+
+**Hold `Ctrl` when you let go of a link** to add your starred recipe without opening the window, or the only recipe there is. If there is a choice to make, the window opens.
 
 ### Sharing an output between several links
 

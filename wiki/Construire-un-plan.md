@@ -41,13 +41,26 @@ L'écran **Recipes** sert à explorer : cliquez sur un ingrédient pour voir ses
 ## Relier les machines
 
 - **Tirez d'un port à un autre** pour les relier.
-- **Tirez d'une entrée vers le vide** pour choisir une recette qui la produit. Si quelque chose dans le plan la produit déjà, le panneau propose d'abord de le relier.
+- **Tirez d'une entrée vers le vide** pour choisir une recette qui la produit, dans la [fenêtre des recettes](#la-fenêtre-des-recettes). Si quelque chose dans le plan la produit déjà, la fenêtre propose d'abord de le relier.
 - **Tirez d'une sortie vers le vide** pour choisir une recette qui l'utilise, en faire un objectif ou la jeter.
 - **Déposez une sortie sur une machine** (sur le nœud, pas sur un port) pour l'y relier. Au besoin, une recette adaptée de cette machine est ajoutée au nœud.
 
 La liste **Ports** du panneau de détails fait la même chose avec des boutons.
 
 Certaines entrées acceptent plusieurs objets, par exemple n'importe quelle poudre de fer. C'est le lien qui décide lequel est utilisé.
+
+### La fenêtre des recettes
+
+Elle s'ouvre là où vous lâchez le lien, et aussi depuis les boutons des panneaux.
+
+- **Filtrez** en tapant : chaque mot peut être dans la machine, les entrées ou les sorties. `<water` ne cherche que dans les entrées, et `>dust` que dans les sorties.
+- **Les boutons de machines** n'en gardent qu'une. Le nombre est celui de ses recettes.
+- **Up to** (jusqu'à) replie en fin de liste les recettes au-dessus d'un tier. C'est le **Max unlocked tier** du plan.
+- **Place at** (poser en) est le tier des machines que vous ajoutez, voir [Choisir un tier](Machines-et-courant#choisir-un-tier).
+- **L'étoile** marque votre recette préférée pour cet objet ou ce fluide, dans tous vos plans. Elle passe en premier, puis viennent les recettes que vos plans utilisent déjà.
+- **Au clavier :** `↑` et `↓` choisissent une recette, `Entrée` l'ajoute, `←` et `→` changent de machine quand le filtre est vide, `Échap` ferme.
+
+**Gardez `Ctrl` enfoncé en lâchant un lien** pour ajouter votre recette préférée sans ouvrir la fenêtre, ou la seule recette possible. S'il y a un choix à faire, la fenêtre s'ouvre.
 
 ### Partager une sortie entre plusieurs liens
 

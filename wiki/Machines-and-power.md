@@ -11,7 +11,8 @@ Click a machine to see its settings in the details panel. Only the settings that
 - **Voltage tier** sets the tier of a single-block machine. Multiblocks get theirs from their [energy hatches](#energy-hatches).
 - **Tier options** lists every tier the machine can use, with the machines, average EU/t and amps for the current rate. `▲ machines` marks the fewest machines, and `▼ energy` the lowest energy. Click a row to use it.
 - **Suggest tiers for every machine**, in the plan's settings, applies **Fewest machines** or **Lowest energy** to the whole plan. Click an empty part of the canvas to see the plan's settings.
-- **Max unlocked tier**, in the same place, limits both to what you can build.
+- **Max unlocked tier**, in the same place, limits both to what you can build. It also folds the recipes above it in the recipe window.
+- **Place machines at**, in the same place, is the tier of the machines you add from then on, or higher when their recipe needs it. **Recipe's tier** takes the lowest one that works. Generators stop at the highest tier they exist in. Machines already in the plan keep theirs, and a new plan starts with the same two settings.
 
 ## Overclocking
 

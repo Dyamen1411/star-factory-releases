@@ -23,7 +23,7 @@ Elle se relie seule à l'objectif. Le nœud affiche maintenant **13 × MV · 96.
 
 Les deux points rouges du four sont des entrées que rien n'alimente.
 
-1. Appuyez sur le point rouge à côté d'**Oxygen**, tirez-le vers une zone vide et relâchez. Le panneau de gauche affiche les recettes qui font de l'oxygène.
+1. Appuyez sur le point rouge à côté d'**Oxygen**, tirez-le vers une zone vide et relâchez. Une fenêtre s'ouvre à cet endroit avec les recettes qui font de l'oxygène.
 2. Cliquez sur **Electrolyzer**. La machine est ajoutée et reliée : 8 électrolyseurs LV.
 
 ## 4. Fournir le reste
