@@ -53,12 +53,12 @@ Some inputs accept several items, such as any iron dust. The link decides which 
 
 It opens where you let go of the link, and also from the buttons of the side panels.
 
-- **Filter** by typing: each word can be in the machine, the inputs or the outputs. `<water` looks only in the inputs, and `>dust` only in the outputs.
+- **Inputs** and **Outputs** keep the recipes that use or make what you choose. Click a suggestion, or type a few letters and press `Enter`. You can choose several on each side: a recipe must have them all. The number is how many recipes are left. Click a chosen one to remove it.
 - **The machine buttons** keep one machine. The number is how many recipes it has.
 - **Up to** folds the recipes above a tier at the end of the list. It is the plan's **Max unlocked tier**.
 - **Place at** is the tier of the machines you add, see [Choosing a tier](Machines-and-power#choosing-a-tier).
 - **The star** marks your preferred recipe for this item or fluid, in all your plans. It comes first, then the recipes your plans already use.
-- **With the keyboard:** `↑` and `↓` choose a recipe, `Enter` adds it, `←` and `→` switch machine while the filter is empty, `Esc` closes.
+- **With the keyboard:** `↑` and `↓` choose a recipe, `Enter` adds it, `Tab` goes from the inputs to the outputs, `Backspace` removes the last filter, `←` and `→` switch machine while nothing is typed, `Esc` closes.
 
 **Hold `Ctrl` when you let go of a link** to add your starred recipe without opening the window, or the only recipe there is. If there is a choice to make, the window opens.
 

@@ -53,12 +53,12 @@ Certaines entrées acceptent plusieurs objets, par exemple n'importe quelle poud
 
 Elle s'ouvre là où vous lâchez le lien, et aussi depuis les boutons des panneaux.
 
-- **Filtrez** en tapant : chaque mot peut être dans la machine, les entrées ou les sorties. `<water` ne cherche que dans les entrées, et `>dust` que dans les sorties.
+- **Inputs** (entrées) et **Outputs** (sorties) gardent les recettes qui utilisent ou produisent ce que vous choisissez. Cliquez sur une suggestion, ou tapez quelques lettres puis `Entrée`. Vous pouvez en choisir plusieurs de chaque côté : une recette doit les avoir toutes. Le nombre est celui des recettes restantes. Cliquez sur un filtre choisi pour l'enlever.
 - **Les boutons de machines** n'en gardent qu'une. Le nombre est celui de ses recettes.
 - **Up to** (jusqu'à) replie en fin de liste les recettes au-dessus d'un tier. C'est le **Max unlocked tier** du plan.
 - **Place at** (poser en) est le tier des machines que vous ajoutez, voir [Choisir un tier](Machines-et-courant#choisir-un-tier).
 - **L'étoile** marque votre recette préférée pour cet objet ou ce fluide, dans tous vos plans. Elle passe en premier, puis viennent les recettes que vos plans utilisent déjà.
-- **Au clavier :** `↑` et `↓` choisissent une recette, `Entrée` l'ajoute, `←` et `→` changent de machine quand le filtre est vide, `Échap` ferme.
+- **Au clavier :** `↑` et `↓` choisissent une recette, `Entrée` l'ajoute, `Tab` passe des entrées aux sorties, `Retour arrière` enlève le dernier filtre, `←` et `→` changent de machine quand rien n'est tapé, `Échap` ferme.
 
 **Gardez `Ctrl` enfoncé en lâchant un lien** pour ajouter votre recette préférée sans ouvrir la fenêtre, ou la seule recette possible. S'il y a un choix à faire, la fenêtre s'ouvre.
 
