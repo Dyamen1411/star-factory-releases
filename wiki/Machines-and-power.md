@@ -51,6 +51,8 @@ A yellow percentage, such as `~10 %`, marks an output that isn't made every time
 - **Not linked,** it is listed under **Expected byproducts** and nothing depends on it.
 - **Linked,** it counts at its average rate, and the app adds enough machines to reach what you asked for.
 
+An input can have a percentage too, such as the bone meal of the Crop Greenhouse: it isn't used up every time. It counts at its average rate. In Star Technology, higher tiers often use up less.
+
 ## Generators
 
 Generators are recipes like any other: search for a fuel, or for a generator by name.
