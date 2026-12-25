@@ -33,7 +33,7 @@ L'application remplace ses deux scripts quand elle les met à jour : ne les modi
 ## Bon à savoir
 
 - **Sur un serveur**, la commande demande les droits d'opérateur. `recipes.json` est écrit sur le serveur, donc votre jeu ne peut pas créer les icônes. Utilisez plutôt un monde solo avec le même pack.
-- **Les icônes** sont dessinées par votre propre jeu, avec vos packs de ressources.
+- **Les icônes** des objets, des fluides et des machines sont dessinées par votre propre jeu, avec vos packs de ressources. Une machine montre le bloc de son niveau de tension, et un multibloc son contrôleur. Si les machines n'ont pas d'icône, vos fichiers viennent d'un script plus ancien : relancez `/starfactory dump`.
 - Les scripts ne font rien tant que vous ne lancez pas la commande. Vous pouvez les laisser installés.
 - **⚠ Old recipe file** en haut de la fenêtre signale un fichier créé par un ancien script. Il fonctionne quand même. Cliquez dessus pour voir ce qui manque et comment le renouveler. Le fichier d'exemple affiche toujours cet avertissement.
 - Après un import, la page indique le nombre de recettes, d'objets, de fluides, de machines et d'icônes. Si les nouvelles recettes cassent le plan ouvert, elle dit quels nœuds sont touchés.
