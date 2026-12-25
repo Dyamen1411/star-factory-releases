@@ -57,7 +57,7 @@ It opens where you let go of the link, and also from the buttons of the side pan
 - **The machine buttons** keep one machine. The number is how many recipes it has.
 - **Up to** folds the recipes above a tier at the end of the list. It is the plan's **Max unlocked tier**.
 - **Place at** is the tier of the machines you add, see [Choosing a tier](Machines-and-power#choosing-a-tier).
-- **The star** marks your preferred recipe for this item or fluid, in all your plans. It comes first, then the recipes your plans already use.
+- **The star** marks your preferred recipe for this item or fluid, in every plan of the modpack. It comes first, then the recipes your plans already use.
 - **With the keyboard:** `↑` and `↓` choose a recipe, `Enter` adds it, `Tab` goes from the inputs to the outputs, `Backspace` removes the last filter, `←` and `→` switch machine while nothing is typed, `Esc` closes.
 
 **Hold `Ctrl` when you let go of a link** to add your starred recipe without opening the window, or the only recipe there is. If there is a choice to make, the window opens.

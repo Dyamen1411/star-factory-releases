@@ -30,6 +30,16 @@ The app replaces its own two scripts when it updates them, so don't edit them. I
 3. Follow steps 3 to 5 above.
 4. In the app, open **Import recipes** and pick both files from `<instance>/kubejs/exported/starfactory/`: `recipes.json`, and `icons.json` if you want icons. You can also drop them on the page.
 
+## Several modpacks
+
+Each modpack has its own recipes, icons, plans and factory. The first import creates one. Its name is at the top of the window, on every screen.
+
+- **Add one:** open **Import recipes** and import the other pack's files. The app asks where they go: **Update** the open modpack, or **New modpack**. In the desktop app, use **Change…** to choose the other pack's folder. Each modpack keeps its own folder.
+- **Switch:** click the name at the top and pick another. Your plan is saved, and the app reopens the plan you last had open there. In the web version, each browser tab can have a different modpack open.
+- **Rename…** and **Delete…** are in the same menu. Deleting a modpack also deletes its plans from the app for good. The app tells you how many first.
+
+If you used the app before it had modpacks, everything you had is in one modpack. Rename it if you like.
+
 ## Good to know
 
 - **On a server**, the command needs operator rights. `recipes.json` is written on the server, so your game can't make the icons. Use a single-player world with the same pack instead.
@@ -37,7 +47,7 @@ The app replaces its own two scripts when it updates them, so don't edit them. I
 - The scripts do nothing until you run the command. You can leave them installed.
 - **⚠ Old recipe file** at the top of the window means the file was made by an older script. It still works. Click it to see what is missing and how to renew it. The sample file always shows it.
 - After an import, the page lists the number of recipes, items, fluids, machines and icons. If the new recipes break the open plan, it says which nodes are affected.
-- **Remove from browser** deletes the imported recipes from the app. Your plans stay.
+- **Remove from browser** deletes the open modpack's recipes and icons from the app. Its plans and factory stay, ready for the next import.
 
 ## Next step
 

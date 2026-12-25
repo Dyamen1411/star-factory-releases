@@ -30,6 +30,16 @@ L'application remplace ses deux scripts quand elle les met à jour : ne les modi
 3. Suivez les étapes 3 à 5 ci-dessus.
 4. Dans l'application, ouvrez **Import recipes** et choisissez les fichiers de `<instance>/kubejs/exported/starfactory/` : `recipes.json`, et `icons.json` si vous voulez les icônes. Vous pouvez aussi les déposer sur la page.
 
+## Plusieurs modpacks
+
+Chaque modpack a ses recettes, ses icônes, ses plans et son usine. Le premier import en crée un. Son nom s'affiche en haut de la fenêtre, sur tous les écrans.
+
+- **En ajouter un :** ouvrez **Import recipes** et importez les fichiers de l'autre pack. L'application demande où les mettre : **Update** met à jour le modpack ouvert, **New modpack** en crée un nouveau. Dans l'application de bureau, choisissez le dossier de l'autre pack avec **Change…**. Chaque modpack garde son propre dossier.
+- **Passer de l'un à l'autre :** cliquez sur le nom en haut et choisissez-en un autre. Votre plan est enregistré, et l'application rouvre le dernier plan ouvert dans ce modpack. Dans la version web, chaque onglet peut avoir un modpack différent.
+- **Rename…** (renommer) et **Delete…** (supprimer) sont dans le même menu. Supprimer un modpack supprime aussi ses plans de l'application, définitivement. L'application vous dit d'abord combien.
+
+Si vous utilisiez déjà l'application avant l'arrivée des modpacks, tout ce que vous aviez se trouve dans un seul modpack. Vous pouvez le renommer.
+
 ## Bon à savoir
 
 - **Sur un serveur**, la commande demande les droits d'opérateur. `recipes.json` est écrit sur le serveur, donc votre jeu ne peut pas créer les icônes. Utilisez plutôt un monde solo avec le même pack.
@@ -37,7 +47,7 @@ L'application remplace ses deux scripts quand elle les met à jour : ne les modi
 - Les scripts ne font rien tant que vous ne lancez pas la commande. Vous pouvez les laisser installés.
 - **⚠ Old recipe file** en haut de la fenêtre signale un fichier créé par un ancien script. Il fonctionne quand même. Cliquez dessus pour voir ce qui manque et comment le renouveler. Le fichier d'exemple affiche toujours cet avertissement.
 - Après un import, la page indique le nombre de recettes, d'objets, de fluides, de machines et d'icônes. Si les nouvelles recettes cassent le plan ouvert, elle dit quels nœuds sont touchés.
-- **Remove from browser** supprime de l'application les recettes importées. Vos plans restent.
+- **Remove from browser** supprime de l'application les recettes et les icônes du modpack ouvert. Ses plans et son usine restent, prêts pour le prochain import.
 
 ## Étape suivante
 
