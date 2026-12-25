@@ -14,6 +14,13 @@ Click a machine to see its settings in the details panel. Only the settings that
 - **Max unlocked tier**, in the same place, limits both to what you can build. It also folds the recipes above it in the recipe window.
 - **Place machines at**, in the same place, is the tier of the machines you add from then on, or higher when their recipe needs it. **Recipe's tier** takes the lowest one that works. Generators stop at the highest tier they exist in. Machines already in the plan keep theirs, and a new plan starts with the same two settings.
 
+When a machine runs several recipes, its settings have to suit all of them:
+
+- **Choices that don't work are grayed out**, with the reason, such as `needs EV`. Tiers marked `not unlocked` are above your **Max unlocked tier**. You can still pick them, to plan ahead.
+- **What depends on a change follows it.** If a lower tier leaves the coil too cold, or fewer hatches are too weak, the coil or the hatch tier goes up. Nothing you chose is ever lowered.
+- **What can't work is written in red** on the machine and in its details. A saved plan opens exactly as it was, so an older one can show such a problem. Changing any setting of the machine fixes what can be fixed.
+- **If one of its recipes is no longer in your recipe file**, its settings are locked until you remove that recipe from the machine or import a file that has it.
+
 ## Overclocking
 
 A machine above the recipe's tier overclocks. Each step costs 4 times the EU/t and halves the time, or quarters it on machines with perfect overclocks. ULV recipes get one overclock fewer.
@@ -32,7 +39,7 @@ The coils of your pack are read from the recipe file.
 
 For multiblocks, enter the number of hatches **per machine**, their tier and their amperage (2, 4, 16 or 64 A). The app then says which recipes the machine accepts, how far it overclocks, and how many amps it can draw.
 
-Example: two LV 2 A hatches run an MV recipe, and draw up to 4 A of LV.
+Example: two LV 2 A hatches run an MV recipe, and draw up to 4 A of LV. When a tier is too low but more hatches would do, the list says how many: `needs EV, or 2 × HV`.
 
 ## Parallels
 
@@ -42,7 +49,7 @@ Example: two LV 2 A hatches run an MV recipe, and draw up to 4 A of LV.
 
 Many recipes can run on a multiblock of your pack, such as smelting on the Multi Smelter. When there is a choice, a **Machine** list appears.
 
-A **⚠** on a node means the machine has a rule the app doesn't know or doesn't count. Hover over it to read which. Set the tier, overclock and parallels by hand if needed.
+A **⚠** on a node means the machine has a rule the app doesn't know or doesn't count. Hover over it to read which. It also marks a machine that can't run one of its recipes. For an unknown rule, set the tier, overclock and parallels by hand if needed.
 
 ## Chance outputs
 

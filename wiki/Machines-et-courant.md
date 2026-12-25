@@ -14,6 +14,13 @@ Cliquez sur une machine pour voir ses réglages dans le panneau de détails. Seu
 - **Max unlocked tier**, au même endroit, limite ces deux outils à ce que vous pouvez construire. Il replie aussi les recettes au-dessus dans la fenêtre des recettes.
 - **Place machines at** (poser les machines en), au même endroit, est le tier des machines que vous ajoutez ensuite, ou plus haut si leur recette l'exige. **Recipe's tier** prend le plus bas possible. Les générateurs s'arrêtent au plus haut tier où ils existent. Les machines déjà dans le plan gardent le leur, et un nouveau plan reprend ces deux réglages.
 
+Quand une machine fait plusieurs recettes, ses réglages doivent convenir à toutes :
+
+- **Les choix qui ne marchent pas sont grisés**, avec la raison, comme `needs EV` (il faut EV). Les tiers marqués `not unlocked` (pas débloqué) dépassent votre **Max unlocked tier**. Vous pouvez quand même les choisir, pour prévoir la suite.
+- **Ce qui dépend d'un changement s'adapte.** Si un tier plus bas rend la bobine trop froide, ou si moins de trappes ne suffisent plus, la bobine ou le tier des trappes monte. Ce que vous avez choisi ne baisse jamais.
+- **Ce qui ne peut pas marcher est écrit en rouge** sur la machine et dans ses détails. Un plan enregistré s'ouvre exactement comme il était, donc un ancien plan peut montrer un tel problème. Changer n'importe quel réglage de la machine corrige ce qui peut l'être.
+- **Si une de ses recettes n'est plus dans votre fichier de recettes**, ses réglages sont bloqués jusqu'à ce que vous retiriez cette recette de la machine ou importiez un fichier qui la contient.
+
 ## Overclock
 
 Une machine au-dessus du tier de la recette fait des overclocks. Chacun multiplie les EU/t par 4 et divise le temps par 2, ou par 4 sur les machines à overclock parfait. Les recettes ULV ont un overclock de moins.
@@ -32,7 +39,7 @@ Les bobines de votre pack sont lues dans le fichier de recettes.
 
 Pour les multiblocs, indiquez le nombre de trappes **par machine**, leur tier et leur ampérage (2, 4, 16 ou 64 A). L'application dit alors quelles recettes la machine accepte, jusqu'où elle fait des overclocks et combien d'ampères elle peut tirer.
 
-Exemple : deux trappes LV 2 A font tourner une recette MV, et tirent jusqu'à 4 A de LV.
+Exemple : deux trappes LV 2 A font tourner une recette MV, et tirent jusqu'à 4 A de LV. Quand un tier est trop bas mais que plus de trappes suffiraient, la liste dit combien : `needs EV, or 2 × HV` (il faut EV, ou 2 × HV).
 
 ## Parallèles
 
@@ -42,7 +49,7 @@ Exemple : deux trappes LV 2 A font tourner une recette MV, et tirent jusqu'à 4 
 
 Beaucoup de recettes peuvent tourner sur un multibloc de votre pack, comme la fonte sur le Multi Smelter. S'il y a un choix, une liste **Machine** apparaît.
 
-Un **⚠** sur un nœud signale une règle de la machine que l'application ne connaît pas ou ne compte pas. Passez la souris dessus pour la lire. Au besoin, réglez le tier, l'overclock et les parallèles à la main.
+Un **⚠** sur un nœud signale une règle de la machine que l'application ne connaît pas ou ne compte pas. Passez la souris dessus pour la lire. Il signale aussi une machine qui ne peut pas faire une de ses recettes. Pour une règle inconnue, réglez le tier, l'overclock et les parallèles à la main.
 
 ## Sorties aléatoires
 
