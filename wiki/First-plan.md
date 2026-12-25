@@ -23,7 +23,7 @@ It links itself to the target. The node now shows **13 × MV · 96.15 %**: you n
 
 The two red dots on the furnace are inputs that nothing provides.
 
-1. Press the red dot next to **Oxygen**, drag it into empty space and let go. The left panel lists the recipes that make oxygen.
+1. Press the red dot next to **Oxygen**, drag it into empty space and let go. A window opens there with the recipes that make oxygen.
 2. Click **Electrolyzer**. It is added and linked: 8 LV electrolyzers.
 
 ## 4. Supply the rest

@@ -22,6 +22,7 @@ Press `?` in the planner to see this list in the app. On macOS, `Cmd` works in p
 | Drag the background | Move around |
 | `F` | Fit the plan in view |
 | `L` | Tidy the layout |
+| `Ctrl` while dropping a link | Add the starred recipe, or the only one, without opening the window |
 | Shift-click | Add a node to the selection |
 | Shift-drag | Select a box |
 | `G` | Frame the selected nodes in a region, or draw one |

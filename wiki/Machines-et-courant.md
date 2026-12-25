@@ -11,7 +11,8 @@ Cliquez sur une machine pour voir ses réglages dans le panneau de détails. Seu
 - **Voltage tier** règle le tier d'une machine d'un seul bloc. Celui des multiblocs vient de leurs [trappes d'énergie](#trappes-dénergie).
 - **Tier options** montre tous les tiers possibles, avec le nombre de machines, les EU/t moyens et les ampères pour le débit actuel. `▲ machines` signale le moins de machines, et `▼ energy` le moins d'énergie. Cliquez sur une ligne pour l'utiliser.
 - **Suggest tiers for every machine**, dans les réglages du plan, applique **Fewest machines** (moins de machines) ou **Lowest energy** (moins d'énergie) à tout le plan. Cliquez sur une zone vide du canevas pour voir les réglages du plan.
-- **Max unlocked tier**, au même endroit, limite ces deux outils à ce que vous pouvez construire.
+- **Max unlocked tier**, au même endroit, limite ces deux outils à ce que vous pouvez construire. Il replie aussi les recettes au-dessus dans la fenêtre des recettes.
+- **Place machines at** (poser les machines en), au même endroit, est le tier des machines que vous ajoutez ensuite, ou plus haut si leur recette l'exige. **Recipe's tier** prend le plus bas possible. Les générateurs s'arrêtent au plus haut tier où ils existent. Les machines déjà dans le plan gardent le leur, et un nouveau plan reprend ces deux réglages.
 
 ## Overclock
 
