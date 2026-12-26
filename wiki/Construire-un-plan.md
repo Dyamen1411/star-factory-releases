@@ -94,3 +94,9 @@ Une région est un cadre nommé et coloré, pour distinguer les parties d'une li
 ![Une région autour de deux machines](images/region-and-energy.png)
 
 Sélectionnez des nœuds et appuyez sur `G` pour les encadrer, ou appuyez sur `G` seul et dessinez-la. Tirez son titre ou sa bordure pour la déplacer **avec son contenu**. Double-cliquez sur le titre pour la renommer. Le panneau de détails contient sa couleur, **Fit to nodes** (ajuster aux nœuds) et **Select nodes** (sélectionner les nœuds). Supprimer une région conserve ses nœuds.
+
+### Notes
+
+Notez à quoi sert un plan, ou comment le construire : cliquez sur une partie vide du canevas, puis écrivez dans **Notes**, dans le panneau de détails. Le début des notes s'affiche sous le nom du plan dans **Plans**.
+
+Les notes sont du texte simple. Elles sont enregistrées avec le plan, dans son fichier et dans son texte de partage, et ne changent rien aux résultats.
