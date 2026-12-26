@@ -8,7 +8,7 @@ Just want to look around? Import [sample-recipes.json](https://github.com/Dyamen
 
 ## With the desktop app (recommended)
 
-1. Open **Import recipes** and click **Choose the instance folder…**.
+1. Open **Import recipes**, at the top right, and click **Choose the instance folder…**.
 2. Pick your modpack's folder, the one that holds `mods` and `kubejs`. The folder above it works too with launchers such as Prism. The app installs its two scripts there.
 3. Start the game (restart it if it was running) and open a world.
 4. **Return to the title screen and open the world again.** The first time a world opens after launch, some boiler fuels, such as planks and logs, are not ready yet. `/reload` does not help.
@@ -28,7 +28,7 @@ The app replaces its own two scripts when it updates them, so don't edit them. I
 1. Download `starfactory_dump.js` from the [latest release](https://github.com/Dyamen1411/star-factory-releases/releases/latest) into `<instance>/kubejs/server_scripts/`.
 2. For icons (optional), download `starfactory_icons.js` into `<instance>/kubejs/client_scripts/`. Note the different folder.
 3. Follow steps 3 to 5 above.
-4. In the app, open **Import recipes** and pick both files from `<instance>/kubejs/exported/starfactory/`: `recipes.json`, and `icons.json` if you want icons. You can also drop them on the page.
+4. In the app, open **Import recipes**, at the top right, and pick both files from `<instance>/kubejs/exported/starfactory/`: `recipes.json`, and `icons.json` if you want icons. You can also drop them on the page.
 
 ## Several modpacks
 

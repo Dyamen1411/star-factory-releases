@@ -8,7 +8,7 @@ Vous voulez juste essayer ? Importez [sample-recipes.json](https://github.com/Dy
 
 ## Avec l'application de bureau (recommandé)
 
-1. Ouvrez **Import recipes** et cliquez sur **Choose the instance folder…**.
+1. Ouvrez **Import recipes**, en haut à droite, et cliquez sur **Choose the instance folder…**.
 2. Choisissez le dossier de votre modpack, celui qui contient `mods` et `kubejs`. Avec un lanceur comme Prism, le dossier du dessus convient aussi. L'application y installe ses deux scripts.
 3. Lancez le jeu (redémarrez-le s'il tournait déjà) et ouvrez un monde.
 4. **Revenez à l'écran titre, puis rouvrez le monde.** À la première ouverture d'un monde après le lancement, certains combustibles de chaudière, comme les planches et les bûches, ne sont pas encore prêts. `/reload` n'y change rien.
@@ -28,7 +28,7 @@ L'application remplace ses deux scripts quand elle les met à jour : ne les modi
 1. Téléchargez `starfactory_dump.js` depuis la [dernière version](https://github.com/Dyamen1411/star-factory-releases/releases/latest) et placez-le dans `<instance>/kubejs/server_scripts/`.
 2. Pour les icônes (facultatif), placez `starfactory_icons.js` dans `<instance>/kubejs/client_scripts/`. Attention, ce n'est pas le même dossier.
 3. Suivez les étapes 3 à 5 ci-dessus.
-4. Dans l'application, ouvrez **Import recipes** et choisissez les fichiers de `<instance>/kubejs/exported/starfactory/` : `recipes.json`, et `icons.json` si vous voulez les icônes. Vous pouvez aussi les déposer sur la page.
+4. Dans l'application, ouvrez **Import recipes**, en haut à droite, et choisissez les fichiers de `<instance>/kubejs/exported/starfactory/` : `recipes.json`, et `icons.json` si vous voulez les icônes. Vous pouvez aussi les déposer sur la page.
 
 ## Plusieurs modpacks
 
