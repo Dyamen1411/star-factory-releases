@@ -55,6 +55,7 @@ Some inputs accept several items, such as any iron dust. The link decides which 
 
 It opens where you let go of the link, and also from the buttons of the side panels.
 
+- **The four tabs** are those of the left panel, for this item or fluid only: every recipe, the generators, the boilers, and your plans that make or use it. The number is how many match your filters. In **Power** and **Steam**, the machine buttons choose the machine that is placed.
 - **Inputs** and **Outputs** keep the recipes that use or make what you choose. Click a suggestion, or type a few letters and press `Enter`. You can choose several on each side: a recipe must have them all. The number is how many recipes are left. Click a chosen one to remove it.
 - **The machine buttons** keep one machine. The number is how many recipes your filters leave it; a machine with none is dimmed.
 - **Up to** folds the recipes above a tier at the end of the list. It is the plan's **Max unlocked tier**. If every match is above it, the window says so: click the folded line to see them.
