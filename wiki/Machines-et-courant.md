@@ -62,7 +62,7 @@ Une entrée peut aussi avoir un pourcentage, comme la poudre d'os de la Crop Gre
 
 ## Générateurs
 
-Les générateurs sont des recettes comme les autres : cherchez un combustible, ou un générateur par son nom.
+Quand la recherche est vide, le panneau de gauche liste toutes les machines qui produisent du courant sous **Make power**, et les chaudières sous **Make steam**. Cliquez sur l'une d'elles, puis sur son combustible. Vous pouvez aussi chercher un combustible, ou un générateur par son nom.
 
 - **Combien :** laissez **Generators running** vide pour en avoir assez pour la consommation moyenne du plan. Tapez un nombre pour en faire tourner exactement autant.
 - **Grandes turbines :** choisissez le porte-rotor, et recopiez la puissance et l'efficacité du rotor depuis son infobulle en jeu. L'application suppose qu'il tourne à pleine vitesse.
@@ -74,7 +74,7 @@ L'onglet **Energy** compare alors, pour chaque tier, les EU produits et consomm�
 
 ## Dynamos lapidaires
 
-Cherchez `lapidary`, puis choisissez la gemme à brûler. Un nœud brûle une seule sorte de gemme, que vous pouvez relier à votre propre production. Les dynamos demandent des recettes exportées avec un script récent : s'il n'y en a pas, [refaites l'export](Importer-les-recettes).
+Cliquez sur **Lapidary Dynamo** sous **Make power**, puis choisissez la gemme à brûler. Un nœud brûle une seule sorte de gemme, que vous pouvez relier à votre propre production. Les dynamos demandent des recettes exportées avec un script récent : s'il n'y en a pas, [refaites l'export](Importer-les-recettes).
 
 - **Augments** (améliorations) : remplissez les emplacements comme en jeu. Toutes les dynamos du nœud reçoivent les mêmes. Seule la meilleure amélioration **× power** compte. Les effets des autres se cumulent.
 - **Combien :** laissez **Dynamos running** vide pour couvrir la consommation moyenne du plan, ou tapez un nombre.

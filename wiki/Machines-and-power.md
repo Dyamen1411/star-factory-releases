@@ -62,7 +62,7 @@ An input can have a percentage too, such as the bone meal of the Crop Greenhouse
 
 ## Generators
 
-Generators are recipes like any other: search for a fuel, or for a generator by name.
+With nothing searched, the left panel lists every machine that makes power under **Make power**, and the boilers under **Make steam**. Click one, then its fuel. You can also search for a fuel, or for a generator by name.
 
 - **How many:** leave **Generators running** empty to get enough for what the plan draws on average. Type a number to run exactly that many.
 - **Large turbines:** choose the rotor holder, and copy the rotor's power and efficiency from its tooltip in game. The app assumes full speed.
@@ -74,7 +74,7 @@ The **Energy** tab then compares, for each tier, the EU made and used. Only the 
 
 ## Lapidary Dynamos
 
-Search for `lapidary`, then pick the gem it burns. One node burns one kind of gem, which you can link to your own production. Dynamos need recipes exported with a recent script: if they are missing, [export again](Importing-recipes).
+Click **Lapidary Dynamo** under **Make power**, then pick the gem it burns. One node burns one kind of gem, which you can link to your own production. Dynamos need recipes exported with a recent script: if they are missing, [export again](Importing-recipes).
 
 - **Augments:** fill the slots as in game. Every Dynamo of the node gets the same ones. Only the best **× power** Augment counts. The effects of the others are combined.
 - **How many:** leave **Dynamos running** empty to cover what the plan draws on average, or type a number.
