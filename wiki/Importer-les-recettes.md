@@ -46,6 +46,7 @@ Si vous utilisiez déjà l'application avant l'arrivée des modpacks, tout ce qu
 - **Les icônes** des objets, des fluides et des machines sont dessinées par votre propre jeu, avec vos packs de ressources. Une machine montre le bloc de son niveau de tension, et un multibloc son contrôleur. Si les machines n'ont pas d'icône, vos fichiers viennent d'un script plus ancien : relancez `/starfactory dump`.
 - Les scripts ne font rien tant que vous ne lancez pas la commande. Vous pouvez les laisser installés.
 - **⚠ Old recipe file** en haut de la fenêtre signale un fichier créé par un ancien script. Il fonctionne quand même. Cliquez dessus pour voir ce qui manque et comment le renouveler. Le fichier d'exemple affiche toujours cet avertissement.
+- **⚠ Incomplete recipe file** signale un script à jour qui n'a pas pu tout lire dans votre pack, comme les [limites de trappes](Machines-et-courant#limites-de-trappes). L'application fonctionne quand même. Refaire le dump n'y changera rien : [signalez-le](Questions-et-solutions#signaler-un-problème) avec les avertissements `[starfactory]` du journal du jeu.
 - Après un import, la page indique le nombre de recettes, d'objets, de fluides, de machines et d'icônes. Si les nouvelles recettes cassent le plan ouvert, elle dit quels nœuds sont touchés.
 - **Remove from browser** supprime de l'application les recettes et les icônes du modpack ouvert. Ses plans et son usine restent, prêts pour le prochain import.
 

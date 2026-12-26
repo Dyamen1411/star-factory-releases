@@ -47,6 +47,7 @@
 - **La pollution** qui ralentit les machines, et les EU que certaines utilisent pour lancer une recette.
 - **Certaines machines spéciales de Star Technology :** trappes de parallélisme absolu, *throughput boosting*, *bulking*, *threading*, parallèles de chaleur de la Hellforge et overclocks supplémentaires des réflecteurs de fusion.
 - **Les parallèles des multiblocs à vapeur,** et les chaudières solaires.
+- **Au-delà des [limites de trappes](Machines-et-courant#limites-de-trappes) :** les parallèles limités par la place dans les bus, les mB que contient une trappe, les objets qui s'empilent par moins de 64, les bus et trappes de sortie, et les ampérages de trappes d'énergie qu'un multibloc accepte.
 
 ## Signaler un problème
 
