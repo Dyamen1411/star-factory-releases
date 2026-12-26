@@ -32,7 +32,7 @@ L'écran **Factory** contient ce que vous avez vraiment construit, sous forme de
 
 ### Ajouter une ligne
 
-Cliquez sur **Add a line…**, ou sur **Add to factory…** au-dessus d'un plan. Choisissez combien d'exemplaires identiques vous avez construits, et comment la ligne tourne :
+Cliquez sur **Add a line…**, ou sur **Add to factory…** au-dessus d'un plan. Choisissez combien il y a d'exemplaires identiques, s'ils sont déjà construits, et comment la ligne tourne :
 
 | Runs | Signification |
 |---|---|
@@ -44,7 +44,21 @@ Cliquez sur le nom d'une ligne pour voir ses détails. **Sets its pace** marque 
 
 Un même plan peut servir à plusieurs lignes, chacune avec son nom et ses réglages.
 
-**Modifier un plan ne modifie pas l'usine.** La ligne garde le plan tel que vous l'avez construit et affiche **Plan changed**. Une fois les machines changées dans le jeu, cliquez sur **I built the change**.
+### Prévoir avant de construire
+
+Une nouvelle ligne, ou un exemplaire ajouté avec **+**, est prévu (**Planned**) : il ne change aucun chiffre. Cochez **Count what is planned** pour voir ce que ferait l'usine avec lui, alertes comprises. Une fois qu'il existe dans le jeu, ouvrez la ligne et cliquez sur **I built it**.
+
+**Modifier un plan ne modifie pas l'usine** non plus. La ligne garde le plan tel que vous l'avez construit et affiche **Plan changed**. **See changes** compare les machines, la capacité et le courant que vous avez avec ceux du plan actuel. De là :
+
+- **Try it in the factory** coche **Count what is planned** ;
+- **I built the change** fait compter la nouvelle version pour de bon ;
+- **Later** laisse tout en l'état.
+
+![Ce qui a changé dans un plan depuis sa construction](images/changes.png)
+
+Dans le planner, **changed since**, au-dessus du plan, ouvre la même comparaison.
+
+### Composants dans l'usine
 
 Si un plan est déjà un composant du plan d'une autre ligne, ne l'ajoutez que si vous le construisez aussi à part. Sinon, il compte deux fois.
 
@@ -54,12 +68,20 @@ La charge (**Load**) compare ce qui est demandé à une ligne avec ce que ses ma
 
 Tout ce qu'il faut savoir est en haut, et l'onglet **Factory** affiche le nombre de problèmes :
 
-- **Overloaded** (surchargée) : la ligne reçoit, ou on lui demande, plus que ce qu'elle peut faire. **Make it ×2** règle le nombre d'exemplaires qui suffirait. Cliquez dessus une fois qu'ils sont construits.
+- **Overloaded** (surchargée) : la ligne reçoit, ou on lui demande, plus que ce qu'elle peut faire. **Make it ×2** prévoit les exemplaires qui manquent.
 - **Slowed** (ralentie) : il manque une entrée à la ligne, et le message dit laquelle. Ce qu'elle ne produit plus peut ralentir d'autres lignes.
 - **Not enough power** (pas assez de courant) : vos générateurs produisent moins que ce que les lignes consomment. Dans les chiffres, cela ne ralentit pas les lignes.
 - **To set up in the game** (à régler en jeu) : plusieurs lignes se partagent une ressource. Réglez la même répartition dans vos tuyaux. Les lignes qui ont besoin d'une quantité précise sont servies d'abord, et celles qui absorbent se partagent le reste.
 
 Sur l'image, *Ore crushing* reçoit 11 items par seconde et peut en traiter 5, et *Steel* tourne à 66,7 % parce qu'il lui manque de l'oxygène. Ce qu'aucune ligne ne prend est considéré comme stocké, et n'arrête rien.
+
+### Carte
+
+**Map**, à côté de la recherche, montre les lignes sous forme de boîtes et ce qui circule entre elles. Les flèches vont de la ligne qui produit à celle qui utilise. Une flèche rouge transporte une ressource qui manque, et une flèche en pointillés relie des lignes qui ne s'envoient rien pour l'instant, par exemple une ligne prévue.
+
+![La carte d'une usine](images/map.png)
+
+Cliquez sur une boîte pour voir ses détails et seulement ses propres flèches. Faites glisser le fond pour vous déplacer, utilisez la molette pour zoomer, et **Fit** pour tout voir. Une recherche estompe les lignes qui ne correspondent pas.
 
 ### Resources
 
@@ -84,7 +106,7 @@ Dépliez un tier pour voir ce que chaque ligne y consomme ou produit, puis une l
 
 ### Build list
 
-Liste toutes les machines de vos lignes, par type et par tier, et les améliorations (*Augments*) à mettre dans vos dynamos. Dépliez une machine pour voir combien chaque ligne en a. Cherchez par machine et par tier, par exemple `macerator hv`.
+Liste les machines que vous avez construites, par type et par tier, et les améliorations (*Augments*) à mettre dans vos dynamos. Ce qui est prévu a ses propres listes : **To build** (à construire), et **To take away** (à retirer) quand un plan modifié n'a plus besoin d'une machine. Dépliez une machine pour voir combien chaque ligne en a. Cherchez par machine et par tier, par exemple `macerator hv`.
 
 **Copy as text** place la liste dans le presse-papiers. Pendant une recherche, seules les machines affichées sont copiées.
 
