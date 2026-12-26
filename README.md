@@ -13,7 +13,7 @@
 - **Your pack's recipes.** They are exported from your own game, with your pack's changes and icons.
 - **Backward or forward.** Start from what you want, or from what you have. Loops work too.
 - **Machines sized for you.** Tiers, overclocks, coils, energy hatches and parallels, with a table to compare tiers.
-- **Power.** EU/t and amps per tier, generators and boilers, in EU, RF or FE.
+- **Power.** EU/t and amps per tier, generators, Thermal's Lapidary Dynamos and boilers, in EU, RF or FE.
 - **Answers when it doesn't work.** **Why?** names what blocks the plan and offers fixes.
 - **Big projects.** Reuse a plan inside others, add up the whole factory, and copy the list of machines to build.
 - **Private.** Plans are files on your computer. No account. The app only goes online to look for updates.

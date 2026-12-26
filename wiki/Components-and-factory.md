@@ -43,11 +43,11 @@ If a plan is already used as a component of another ticked plan, tick it only if
 
 ### Power
 
-Compares the power used and made by all ticked plans, per tier.
+Compares the power used and made by all ticked plans, per tier. Dynamos have no tier, so they get a line of their own.
 
 ### Build list
 
-Lists every machine to build, by type and tier. **Copy as text** puts the list in your clipboard.
+Lists every machine to build, by type and tier, and the Augments to put in your Dynamos. **Copy as text** puts the list in your clipboard.
 
 ![The build list](images/build-list.png)
 

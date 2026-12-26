@@ -45,11 +45,11 @@ Si un plan sert déjà de composant à un autre plan coché, ne le cochez que si
 
 ### Power
 
-Compare le courant consommé et produit par tous les plans cochés, par tier.
+Compare le courant consommé et produit par tous les plans cochés, par tier. Les dynamos n'en ont pas : elles ont leur propre ligne.
 
 ### Build list
 
-Liste toutes les machines à construire, par type et par tier. **Copy as text** place la liste dans le presse-papiers.
+Liste toutes les machines à construire, par type et par tier, et les améliorations (*Augments*) à mettre dans vos dynamos. **Copy as text** place la liste dans le presse-papiers.
 
 ![La liste de construction](images/build-list.png)
 

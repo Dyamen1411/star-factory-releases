@@ -68,8 +68,19 @@ Generators are recipes like any other: search for a fuel, or for a generator by 
 - **Large turbines:** choose the rotor holder, and copy the rotor's power and efficiency from its tooltip in game. The app assumes full speed.
 - **Combustion engines and the pack's own generators:** choose a boost, such as oxygen. Lubricant and boost fluids become inputs of the node.
 - **Compound Generator** (Star Technology): choose the number of slices.
+- **Lapidary Dynamo** (Thermal): see [below](#lapidary-dynamos).
 
 The **Energy** tab then compares, for each tier, the EU made and used. Only the total has to balance, since transformers move power between tiers.
+
+## Lapidary Dynamos
+
+Search for `lapidary`, then pick the gem it burns. One node burns one kind of gem, which you can link to your own production. Dynamos need recipes exported with a recent script: if they are missing, [export again](Importing-recipes).
+
+- **Augments:** fill the slots as in game. Every Dynamo of the node gets the same ones. Only the best **× power** Augment counts. The effects of the others are combined.
+- **How many:** leave **Dynamos running** empty to cover what the plan draws on average, or type a number.
+- **One Dynamo** and **One fuel item** show the EU/t it makes, what one gem gives and how long it lasts. A Dynamo burns at most one gem per tick, which limits its power.
+
+Dynamos have no tier, so the **Energy** tab gives them a line of their own. They make RF, shown in EU at your pack's rate. Converting it in game is up to you.
 
 ## Boilers
 
