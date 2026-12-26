@@ -15,7 +15,7 @@
 - **Machines sized for you.** Tiers, overclocks, coils, energy hatches and parallels, with a table to compare tiers.
 - **Power.** EU/t and amps per tier, generators, Thermal's Lapidary Dynamos and boilers, in EU, RF or FE.
 - **Answers when it doesn't work.** **Why?** names what blocks the plan and offers fixes.
-- **Big projects.** Reuse a plan inside others, add up the whole factory, and copy the list of machines to build.
+- **Big projects.** Reuse a plan inside others, see which line of your factory falls behind, and copy the list of machines to build.
 - **Private.** Plans are files on your computer. No account. The app only goes online to look for updates.
 
 ## Install

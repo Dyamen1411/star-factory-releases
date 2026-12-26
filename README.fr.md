@@ -17,7 +17,7 @@ L'interface de l'application est en anglais. Le wiki est en français et en angl
 - **Des machines bien dimensionnées.** Tiers, overclocks, bobines, trappes d'énergie et parallèles, avec un tableau pour comparer les tiers.
 - **Le courant.** EU/t et ampères par tier, générateurs, dynamos lapidaires de Thermal et chaudières, en EU, RF ou FE.
 - **Des réponses quand ça bloque.** **Why?** dit ce qui bloque le plan et propose des solutions.
-- **Les grands projets.** Réutilisez un plan dans d'autres, additionnez toute l'usine et copiez la liste des machines à construire.
+- **Les grands projets.** Réutilisez un plan dans d'autres, voyez quelle ligne de l'usine ne suit plus et copiez la liste des machines à construire.
 - **Privée.** Les plans sont des fichiers sur votre ordinateur. Aucun compte. L'application ne va en ligne que pour chercher des mises à jour.
 
 ## Installer

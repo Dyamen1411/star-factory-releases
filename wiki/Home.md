@@ -25,7 +25,7 @@ It reads the recipes from **your** modpack, so it follows your pack's version an
 | [Building a plan](Building-a-plan) | Finding recipes, linking machines, supplies, targets, splits, regions |
 | [Machines and power](Machines-and-power) | Tiers, overclocks, coils, energy hatches, hatch limits, parallels, generators, boilers |
 | [Results and modes](Results-and-modes) | Limits on supplies and targets, the results panel, **Why?**, surplus |
-| [Components and factory](Components-and-factory) | Reusing a plan inside others, adding up your whole factory, build list |
+| [Components and factory](Components-and-factory) | Reusing a plan inside others, the lines you built and how they keep up, build list |
 | [Saving and sharing](Saving-and-sharing) | Where plans are kept, files, sharing as text |
 | [Keyboard shortcuts](Keyboard-shortcuts) | Every key and mouse action |
 | [Troubleshooting](Troubleshooting) | Common problems, and what the planner does not count |
