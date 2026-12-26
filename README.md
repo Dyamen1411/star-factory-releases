@@ -35,7 +35,7 @@ More in [Installation](https://github.com/Dyamen1411/star-factory-releases/wiki/
 
 ## Get started
 
-1. In the app, open **Import recipes** and choose your modpack's folder. The pack needs the KubeJS mod.
+1. In the app, open **⚙ → Import recipes** and choose your modpack's folder. The pack needs the KubeJS mod.
 2. Start the game and open a world. Return to the title screen, open the world again, and type `/starfactory dump` in chat.
 3. Go back to the app: your recipes are there.
 4. Follow [Your first plan](https://github.com/Dyamen1411/star-factory-releases/wiki/First-plan).
