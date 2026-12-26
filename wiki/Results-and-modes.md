@@ -4,23 +4,37 @@
 
 The app recalculates the plan after every change.
 
-## Backward or Forward
+<a name="limits"></a>
 
-The two buttons in the top bar decide which question the plan answers.
+## What you ask of supplies and targets
 
-| | **Backward** | **Forward** |
-|---|---|---|
-| Question | "I want this much. What do I need?" | "I have this much. What can I make?" |
-| You set | Rates on the targets | Rates on the supplies |
-| A target without a rate | Takes whatever arrives | Gets as much as possible |
-| A target with a rate | Gets that rate | Its rate is a proportion: all targets with a rate grow together |
-| Unlinked inputs | Listed as missing | Need a supply |
+Click a supply or a target to choose what it asks for. You can set both ends of a line at once: "I bring exactly 10 iron, and I want at least 2 steel."
 
-In forward mode, give at least one supply a rate, or fix a machine count. Otherwise nothing limits the plan.
+| Supply | What it means |
+|---|---|
+| **No limit** | The plan takes what it needs |
+| **At most** | The plan can't take more than this rate |
+| **Exactly** | All of this rate has to be used up |
 
-**For a plan made for its power**, use forward mode without a target: its generators make as much as they can. In backward mode they only cover what the plan draws, unless you type how many run.
+| Target | What it means |
+|---|---|
+| **At least** | This rate, or more when the supplies bring more |
+| **Exactly** | This rate, never more |
+| **As much as possible** | Up to what the supplies allow |
+| **Only the surplus** | What the other links leave |
 
-Loops work in both modes, such as a solvent that comes back to the start of the line.
+![A supply that has to be used up, and a target that gets more than it asks for](images/limits.png)
+
+The title of each node sums it up: `≤` at most, `≥` at least, `=` exactly. A target that gets more than it asks for shows the extra, like **(+8)**.
+
+- **Keep proportions** between several targets set to **As much as possible** with their **Share**: shares of 2 and 1 give twice as much of the first.
+- **As much as possible needs a limit somewhere:** give a supply a rate, or fix a machine count. The machines of such a target need a supply on each input.
+- **When you ask for too much,** targets with a rate come first, then the supplies to use up. **Why?** names what can't go together.
+- **Without any target,** or with only surplus ones, the plan uses its limited supplies as far as they go. Its generators then make as much power as they can. Otherwise they only cover what the plan draws, unless you type how many run.
+
+Loops work too, such as a solvent that comes back to the start of the line.
+
+**Plans made before this version** open with the same figures. The **Backward** and **Forward** buttons are gone: what they meant is now set on each target.
 
 ## The top bar
 
@@ -53,9 +67,10 @@ Click **Why?** in the top bar. The app names what gets in the way, shows it in r
 
 ![Why a target is not met](images/why.png)
 
-Here, oxygen is held back because the electrolyzer also makes hydrogen, and too little hydrogen is wanted. You can:
+Here, oxygen is held back because the electrolyzer also makes hydrogen, and exactly 50 mB/s of hydrogen is wanted. You can:
 
 - keep the extra hydrogen as an output, or trash it;
+- set the hydrogen target to **At least**;
 - raise the hydrogen target or lower the oxygen one, with **Apply**.
 
 ## Surplus: the most common cause
@@ -67,6 +82,6 @@ Two boxes in the **Ports** list of a linked output solve this. They only take wh
 - **Trash surplus** throws it away.
 - **Surplus to a target** keeps it as an output of the plan.
 
-Both show the rate and the share of the output they take. A target can also be set to **Only take the surplus**.
+Both show the rate and the share of the output they take. A target can also be set to **Only the surplus**.
 
 In the same way, a linked input only gets what its links bring. If a loop loses a little each time, link a supply to it as well.

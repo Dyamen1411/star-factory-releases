@@ -18,8 +18,8 @@ Tirez les bordures entre les panneaux pour changer leur taille.
 | Nœud | Ce que c'est |
 |---|---|
 | **Recipe** (recette) | Un groupe de machines qui font une recette |
-| **Supply** (apport) | Une ressource que vous avez déjà. Donnez-lui un débit maximal ou laissez-la illimitée |
-| **Target** (objectif) | Ce que vous voulez obtenir. Donnez un débit ou laissez vide (voir les [modes](Lire-le-bilan#backward-ou-forward)) |
+| **Supply** (apport) | Une ressource que vous avez déjà. Laissez-la sans limite, ou réglez combien le plan [peut ou doit en prendre](Lire-le-bilan#limits) |
+| **Target** (objectif) | Ce que vous voulez obtenir. Donnez un débit, ou demandez [le plus possible ou seulement le surplus](Lire-le-bilan#limits) |
 | **Trash** (poubelle) | Jette ce qui y est relié. **Add trash node** est dans le panneau des recettes |
 | **Component** (composant) | Un autre de vos plans, posé comme un seul nœud (voir [Composants](Composants-et-usine#composants)) |
 

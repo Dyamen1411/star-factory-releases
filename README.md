@@ -11,7 +11,7 @@
 ## What it does
 
 - **Your pack's recipes.** They are exported from your own game, with your pack's changes and icons.
-- **Backward or forward.** Start from what you want, or from what you have. Loops work too.
+- **From both ends.** Set what you want, what you have, or both at once. Loops work too.
 - **Machines sized for you.** Tiers, overclocks, coils, energy hatches and parallels, with a table to compare tiers.
 - **Power.** EU/t and amps per tier, generators, Thermal's Lapidary Dynamos and boilers, in EU, RF or FE.
 - **Answers when it doesn't work.** **Why?** names what blocks the plan and offers fixes.

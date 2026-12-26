@@ -20,7 +20,7 @@
 
 **Un objectif ne reçoit rien, ou moins que demandé.** Cliquez sur **Why?** dans la barre du haut. Le plus souvent, une machine est freinée par un sous-produit qui n'a nulle part où aller : voir [Le surplus](Lire-le-bilan#le-surplus-cause-la-plus-fréquente).
 
-**Une machine affiche « idle » (à l'arrêt).** Rien ne demande ce qu'elle produit. Reliez-la à un objectif qui a un débit, ou passez en mode **Forward** avec un apport limité.
+**Une machine affiche « idle » (à l'arrêt).** Rien ne demande ce qu'elle produit. Reliez-la à un objectif qui a un débit, ou donnez un débit à un apport et réglez-le sur **Exactly**.
 
 **Le nombre de machines diffère du jeu.** Vérifiez le tier, les trappes d'énergie, la bobine et le mode d'overclock, et cherchez un **⚠** sur le nœud. Lisez aussi la liste plus bas.
 
