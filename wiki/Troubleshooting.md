@@ -47,6 +47,7 @@
 - **Pollution** slowing machines down, and the EU some machines use to start a recipe.
 - **Some special machines of Star Technology:** absolute parallel hatches, throughput boosting, bulking, threading, the Hellforge's heat parallels, and the extra overclocks of fusion reflectors.
 - **Parallels of steam multiblocks,** and solar boilers.
+- **Beyond [hatch limits](Machines-and-power#hatch-limits):** parallels cut short by the room in the buses, how many mB a hatch holds, items that stack to less than 64, output buses and hatches, and which energy hatch amperages a multiblock takes.
 
 ## Reporting a problem
 

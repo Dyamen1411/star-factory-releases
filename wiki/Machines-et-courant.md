@@ -41,6 +41,30 @@ Pour les multiblocs, indiquez le nombre de trappes **par machine**, leur tier et
 
 Exemple : deux trappes LV 2 A font tourner une recette MV, et tirent jusqu'à 4 A de LV. Quand un tier est trop bas mais que plus de trappes suffiraient, la liste dit combien : `needs EV, or 2 × HV` (il faut EV, ou 2 × HV).
 
+Le nombre de trappes s'arrête à ce que la structure accepte, souvent 2 : voir [Limites de trappes](#limites-de-trappes). Un plan enregistré qui en a plus les garde et montre un problème.
+
+## Limites de trappes
+
+La structure d'un multibloc n'accepte qu'un certain nombre de bus d'entrée, de trappes d'entrée de fluide et de trappes d'énergie. L'application lit ces limites dans votre fichier de recettes et vérifie chaque recette de la machine, en comptant les plus grandes pièces permises. Les générateurs et les chaudières sont vérifiés aussi, avec le lubrifiant, le boost ou l'eau qu'ils ajoutent. Les machines d'un seul bloc ne sont jamais vérifiées.
+
+Ce qu'il faut à une recette :
+
+- **Fluides :** un par fluide d'entrée différent, consommé ou non.
+- **Emplacements d'objets :** un par tranche de 64 de chaque objet différent, arrondi au-dessus : 100 plaques prennent 2 emplacements. Les moules, lentilles et autres objets non consommés prennent un emplacement. Pas les circuits programmés : ils vont dans l'emplacement de circuit du bus.
+- **Tags :** une entrée donnée par un tag compte une fois, pas une fois par objet qu'il accepte.
+
+**Quand une recette ne rentre pas**, la machine affiche **problem**, et ses détails disent ce qu'il faut et ce que la structure accepte, comme `Needs 2 fluid inputs; its hatches hold 1 at most (biggest part: HV Input Hatch)` (il faut 2 fluides, ses trappes en tiennent 1 au plus) ou `Has 3 energy hatches; its structure takes 2 at most` (3 trappes d'énergie, la structure en prend 2 au plus). La recette ne peut tourner sur ce multibloc à aucun tier, donc **Tier options** n'en propose aucun.
+
+**Hatch limits of the structure**, dans les détails d'un multibloc, montre **Input buses** (bus d'entrée), **Fluid input hatches** (trappes de fluide) et **Energy hatches** (trappes d'énergie), par exemple `exactly 1` (exactement 1) ou `at most 2; biggest part: HV Input Bus (16 slots), 32 slots in all` (au plus 2 ; plus grande pièce : HV Input Bus, 16 emplacements, 32 en tout). Une ligne peut aussi indiquer :
+
+- **unlimited** (illimité) : autant qu'on veut. Ce n'est jamais un problème.
+- **unknown** (inconnu) : l'application ne connaît pas la limite, donc elle ne la vérifie pas. Elle n'en devine jamais une.
+- **none** (aucune) : la structure n'en accepte pas.
+
+Une limite est inconnue quand la structure garde ses entrées dans le contrôleur, quand elle est fixée par couche, ou quand une pièce permise à cet endroit n'a pas de taille fixe. Avec Applied Energistics 2, les ME pattern buffers vont à beaucoup d'endroits et contiennent des patterns entiers, donc ces endroits sont inconnus : dans Star Technology, la trappe de fluide de la Distillation Tower en fait partie.
+
+Si votre fichier de recettes est plus ancien que cette vérification, **⚠ Old recipe file** le signale et rien n'est vérifié : relancez `/starfactory dump`. Si le fichier est à jour mais que **⚠ Incomplete recipe file** apparaît, le script n'a pas pu lire les limites de votre pack. Refaire le dump n'y changera rien : [signalez-le](Questions-et-solutions#signaler-un-problème) avec les avertissements `[starfactory]` du journal du jeu.
+
 ## Parallèles
 
 **Parallels per machine** est le réglage d'une trappe de parallélisme, ou les parallèles propres à un multibloc. Le nombre réel peut être plus bas, car la tension et les ressources qui arrivent le limitent. Le panneau le signale alors.
@@ -48,6 +72,8 @@ Exemple : deux trappes LV 2 A font tourner une recette MV, et tirent jusqu'à 4 
 ## Utiliser une autre machine
 
 Beaucoup de recettes peuvent tourner sur un multibloc de votre pack, comme la fonte sur le Multi Smelter. S'il y a un choix, une liste **Machine** apparaît.
+
+Les multiblocs qui ne peuvent pas accueillir les recettes de la machine, ou son nombre de trappes d'énergie, sont marqués, comme `Distillation Tower (doesn't fit: Needs 2 fluid inputs; …)` (ne rentre pas). Vous pouvez quand même les choisir. Voir [Limites de trappes](#limites-de-trappes).
 
 Un **⚠** sur un nœud signale une règle de la machine que l'application ne connaît pas ou ne compte pas. Passez la souris dessus pour la lire. Il signale aussi une machine qui ne peut pas faire une de ses recettes. Pour une règle inconnue, réglez le tier, l'overclock et les parallèles à la main.
 

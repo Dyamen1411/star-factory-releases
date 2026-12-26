@@ -46,6 +46,7 @@ If you used the app before it had modpacks, everything you had is in one modpack
 - **Icons** of items, fluids and machines are drawn by your own game, with your resource packs. A machine shows the block of its tier, and a multiblock its controller. If machines have no icon, your files are from an older script: run `/starfactory dump` again.
 - The scripts do nothing until you run the command. You can leave them installed.
 - **⚠ Old recipe file** at the top of the window means the file was made by an older script. It still works. Click it to see what is missing and how to renew it. The sample file always shows it.
+- **⚠ Incomplete recipe file** means the script is up to date but couldn't read everything in your pack, such as [hatch limits](Machines-and-power#hatch-limits). The app still works. Dumping again won't change it: [report it](Troubleshooting#reporting-a-problem) with the `[starfactory]` warnings from the game log.
 - After an import, the page lists the number of recipes, items, fluids, machines and icons. If the new recipes break the open plan, it says which nodes are affected.
 - **Remove from browser** deletes the open modpack's recipes and icons from the app. Its plans and factory stay, ready for the next import.
 

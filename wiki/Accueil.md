@@ -25,7 +25,7 @@ L'interface de l'application est en anglais. Ce wiki cite les boutons tels qu'il
 | Page | Contenu |
 |---|---|
 | [Construire un plan](Construire-un-plan) | Trouver des recettes, relier les machines, apports, objectifs, partages, régions |
-| [Machines et courant](Machines-et-courant) | Tiers, overclocks, bobines, trappes d'énergie, parallèles, générateurs, chaudières |
+| [Machines et courant](Machines-et-courant) | Tiers, overclocks, bobines, trappes d'énergie, limites de trappes, parallèles, générateurs, chaudières |
 | [Lire le bilan](Lire-le-bilan) | Modes **Backward** et **Forward**, panneau de résultats, **Why?**, surplus |
 | [Composants et usine](Composants-et-usine) | Réutiliser un plan dans d'autres, additionner toute l'usine, liste de construction |
 | [Enregistrer et partager](Enregistrer-et-partager) | Où sont gardés les plans, fichiers, partage en texte |
