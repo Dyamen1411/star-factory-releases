@@ -30,6 +30,8 @@ L'écran **Factory** additionne plusieurs plans, comme s'ils partageaient un mê
 
 ![Deux plans additionnés dans l'usine](images/factory.png)
 
+**Resources**, **Power** et **Build list** ont chacun leur recherche, qui ne fait que masquer des lignes : les totaux comptent toujours toute l'usine. Cliquez sur la flèche d'une ligne pour voir les plans concernés, et sur le nom d'un plan pour l'ouvrir.
+
 ### Resources
 
 Pour chaque ressource, le tableau montre ce qui est produit (**Made**), utilisé (**Used**) et le bilan (**Balance**) :
@@ -39,17 +41,25 @@ Pour chaque ressource, le tableau montre ce qui est produit (**Made**), utilisé
 - **left over :** produit mais pas utilisé ;
 - **Covered :** les autres plans en font assez.
 
-Ici, *Oxygen maker* donne 150 mB/s et *Steel ingots* en demande 200 : il en manque 50. Cliquez sur une ressource pour voir toutes les lignes qui la produisent ou l'utilisent. **Open**, à côté d'un plan, l'ouvre, et les totaux suivent vos modifications.
+Ici, *Oxygen maker* donne 150 mB/s et *Steel ingots* en demande 200 : il en manque 50. Cliquez sur une ressource pour voir toutes les lignes qui la produisent ou l'utilisent, et dans quel plan. **Open**, à côté d'un plan, l'ouvre, et les totaux suivent vos modifications.
 
 Si un plan sert déjà de composant à un autre plan coché, ne le cochez que si vous le construisez aussi à part. Sinon, il compte deux fois. **All** les laisse de côté.
+
+Cherchez un item ou un fluide par son nom ou son id. Pendant une recherche, **Made inside plans** montre aussi ce qu'un plan fabrique et consomme lui-même, que les totaux ne comptent pas.
 
 ### Power
 
 Compare le courant consommé et produit par tous les plans cochés, par tier. Les dynamos n'en ont pas : elles ont leur propre ligne.
 
+Dépliez un tier pour voir ce que chaque plan y consomme ou produit, puis un plan pour voir ses machines et ses générateurs. Dépliez **Total** pour comparer les plans entiers, du plus gourmand au moins gourmand. Cherchez un tier, un plan, une machine ou un générateur : ce qui est trouvé se déplie tout seul.
+
+![Courant par tier, plan et machine](images/power.png)
+
 ### Build list
 
-Liste toutes les machines à construire, par type et par tier, et les améliorations (*Augments*) à mettre dans vos dynamos. **Copy as text** place la liste dans le presse-papiers.
+Liste toutes les machines à construire, par type et par tier, et les améliorations (*Augments*) à mettre dans vos dynamos. Dépliez une machine pour voir combien chaque plan en demande. Cherchez par machine et par tier, par exemple `macerator hv`.
+
+**Copy as text** place la liste dans le presse-papiers. Pendant une recherche, seules les machines affichées sont copiées.
 
 ![La liste de construction](images/build-list.png)
 
