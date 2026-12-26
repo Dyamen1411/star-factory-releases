@@ -20,6 +20,7 @@ A component is one of your plans, placed inside another plan as a single node. B
 - Its machines are sized for each place it is used. The rates of the inner plan's supplies and targets are ignored, but fixed machine counts and set link rates still apply.
 - **Open to edit** opens the inner plan, and **← Back to …** returns. A change applies **everywhere** the component is used.
 - **Unpack here** replaces the node with a copy of its machines, to change them in this place only.
+- Its [notes](Building-a-plan#notes) are those of the inner plan. A ✎ on the node says that there are some: point at it to read them, or select the node to edit them.
 - A port drawn in red no longer exists in the component. Delete its link.
 
 ## Factory
@@ -40,7 +41,9 @@ Click **Add a line…**, or **Add to factory…** above a plan. Choose how many 
 
 Click a line's name to see its details. **Sets its pace** marks the inputs an absorbing line follows, or the outputs a line on demand answers for.
 
-The same plan can be several lines, each with its own name and settings.
+The same plan can be several lines, each with its own name, settings and notes.
+
+**Notes of this line**, in its details, is for what concerns this line only: where it stands, or what is left to do. The start of it shows in the list. The notes of its plan are shown below it.
 
 ### Planning before you build
 

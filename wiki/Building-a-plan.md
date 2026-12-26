@@ -94,3 +94,9 @@ A region is a named, colored frame, to tell the parts of a line apart. It doesn'
 ![A region around two machines](images/region-and-energy.png)
 
 Select nodes and press `G` to frame them, or press `G` alone and draw one. Drag its title or border to move it **with what is inside**. Double-click the title to rename it. The details panel has its color, **Fit to nodes** and **Select nodes**. Deleting a region keeps its nodes.
+
+### Notes
+
+Write down what a plan is for, or how to build it: click an empty part of the canvas, then type in **Notes** in the details panel. The start of the notes shows under the plan's name in **Plans**.
+
+Notes are plain text. They are saved with the plan, in its file and in its share string, and don't change the results.

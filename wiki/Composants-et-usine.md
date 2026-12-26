@@ -20,6 +20,7 @@ Un composant est un de vos plans, posé dans un autre comme un seul nœud. Const
 - Ses machines sont comptées pour chaque endroit où il sert. Les débits des apports et des objectifs du plan intérieur sont ignorés, mais les nombres de machines fixés et les débits réglés sur les liens s'appliquent toujours.
 - **Open to edit** ouvre le plan intérieur, et **← Back to …** revient. Une modification s'applique **partout** où le composant est utilisé.
 - **Unpack here** remplace le nœud par une copie de ses machines, pour ne les modifier qu'à cet endroit.
+- Ses [notes](Construire-un-plan#notes) sont celles du plan intérieur. Un ✎ sur le nœud indique qu'il y en a : passez la souris dessus pour les lire, ou sélectionnez le nœud pour les modifier.
 - Un port dessiné en rouge n'existe plus dans le composant. Supprimez son lien.
 
 <a name="factory"></a>
@@ -42,7 +43,9 @@ Cliquez sur **Add a line…**, ou sur **Add to factory…** au-dessus d'un plan.
 
 Cliquez sur le nom d'une ligne pour voir ses détails. **Sets its pace** marque les entrées que suit une ligne qui absorbe, ou les sorties auxquelles répond une ligne à la demande.
 
-Un même plan peut servir à plusieurs lignes, chacune avec son nom et ses réglages.
+Un même plan peut servir à plusieurs lignes, chacune avec son nom, ses réglages et ses notes.
+
+**Notes of this line**, dans ses détails, sert à ce qui ne concerne que cette ligne : où elle se trouve, ou ce qu'il reste à faire. Le début s'affiche dans la liste. Les notes de son plan apparaissent juste en dessous.
 
 ### Prévoir avant de construire
 
