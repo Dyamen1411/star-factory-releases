@@ -112,10 +112,24 @@ Liste les machines que vous avez construites, par type et par tier, et les amél
 
 ![La liste de construction](images/build-list.png)
 
+### Plusieurs usines
+
+Un modpack peut avoir plusieurs usines, par exemple une par base. Elles utilisent toutes les mêmes plans, et chacune a ses lignes, ses totaux et ses ressources qui ne manquent jamais. Rien ne circule d'une usine à l'autre.
+
+Le menu qui porte le nom de l'usine, en haut de la fenêtre, permet de passer de l'une à l'autre. Il sert aussi à en créer, à les renommer et à les supprimer. Supprimer une usine supprime ses lignes, jamais un plan.
+
+![Le menu des usines](images/factories.png)
+
+Pour utiliser une ligne ailleurs, ouvrez ses détails et cliquez sur **To another factory…**. **Copy it** laisse la ligne ici, et la copie est prévue dans l'autre usine. **Move it** y déplace la ligne telle quelle.
+
 ### Usines des versions précédentes
 
 Les plans que vous aviez cochés deviennent des lignes, construites une fois chacune, à débit fixe. Ce que leurs apports fournissaient et qu'aucun plan coché ne produisait est marqué **Never runs out**. Décochez-le dans **Resources** pour ce que votre usine doit produire.
 
 ### Enregistrer l'usine (application de bureau)
 
-**Save** (`Ctrl+S` sur cet écran) écrit les lignes, leurs réglages et les plans tels que vous les avez construits dans un fichier `.sffactory.json`, et enregistre aussi les plans. Chacun va dans son propre fichier, ou à côté de l'usine s'il n'en a pas encore. **Open…** les rouvre tous. Pour déplacer ou partager l'usine, gardez ses plans dans le même dossier et copiez le dossier entier. Les fichiers des versions précédentes s'ouvrent toujours.
+**Save…** (`Ctrl+S` sur cet écran) écrit les lignes, leurs réglages et les plans tels que vous les avez construits dans un fichier `.sffactory.json`, et enregistre aussi les plans. Chacun va dans son propre fichier, ou à côté de l'usine s'il n'en a pas encore.
+
+Vous n'enregistrez qu'une fois. **Ensuite, chaque changement est écrit tout seul**, dans le fichier de l'usine et dans ceux des plans que ses lignes utilisent. Si un fichier ne peut pas être écrit, l'écran le dit. Vos changements restent dans l'application, qui réessaie au changement suivant. Ce que vous modifiez dans ces fichiers en dehors de l'application est écrasé.
+
+**Open…** ouvre un fichier d'usine dans l'usine d'où il vient, ou dans une nouvelle. Pour déplacer ou partager l'usine, gardez ses plans dans le même dossier et copiez le dossier entier. Les fichiers des versions précédentes s'ouvrent toujours.

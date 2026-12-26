@@ -110,10 +110,24 @@ Lists the machines you built, by type and tier, and the Augments to put in your 
 
 ![The build list](images/build-list.png)
 
+### Several factories
+
+A modpack can have several factories, such as one per base. They all use the same plans, and each has its own lines, totals and resources that never run out. Nothing flows from one factory to another.
+
+The menu with the factory's name, at the top of the window, switches between them. It also makes, renames and deletes them. Deleting a factory deletes its lines, never a plan.
+
+![The menu of the factories](images/factories.png)
+
+To use a line elsewhere, open its details and click **To another factory…**. **Copy it** leaves the line here, and the copy is planned in the other factory. **Move it** takes the line there as it stands.
+
 ### Factories from older versions
 
 The plans you had ticked become lines, each built once at a fixed rate. What their supplies brought and no ticked plan made is marked **Never runs out**. Untick it in **Resources** for what your factory should make.
 
 ### Saving the factory (desktop app)
 
-**Save** (`Ctrl+S` on this screen) writes the lines, their settings and the plans as you built them to a `.sffactory.json` file, and saves the plans too. Each goes to its own file, or next to the factory if it has none yet. **Open…** brings them all back. To move or share the factory, keep its plans in the same folder and copy the whole folder. Files from older versions still open.
+**Save…** (`Ctrl+S` on this screen) writes the lines, their settings and the plans as you built them to a `.sffactory.json` file, and saves the plans too. Each goes to its own file, or next to the factory if it has none yet.
+
+You only save once. **From then on, every change is written by itself**, to the factory's file and to the files of the plans its lines use. If a file can't be written, the screen says so. Your changes stay in the app, which tries again on the next change. Changes made to these files outside the app are overwritten.
+
+**Open…** opens a factory file in the factory it was saved from, or in a new one. To move or share the factory, keep its plans in the same folder and copy the whole folder. Files from older versions still open.
