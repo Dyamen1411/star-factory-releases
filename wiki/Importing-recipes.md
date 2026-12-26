@@ -8,7 +8,7 @@ Just want to look around? Import [sample-recipes.json](https://github.com/Dyamen
 
 ## With the desktop app (recommended)
 
-1. Open **Import recipes** and click **Choose the instance folder…**.
+1. Open the **⚙** menu at the top right, choose **Import recipes…**, and click **Choose the instance folder…**.
 2. Pick your modpack's folder, the one that holds `mods` and `kubejs`. The folder above it works too with launchers such as Prism. The app installs its two scripts there.
 3. Start the game (restart it if it was running) and open a world.
 4. **Return to the title screen and open the world again.** The first time a world opens after launch, some boiler fuels, such as planks and logs, are not ready yet. `/reload` does not help.
@@ -28,13 +28,13 @@ The app replaces its own two scripts when it updates them, so don't edit them. I
 1. Download `starfactory_dump.js` from the [latest release](https://github.com/Dyamen1411/star-factory-releases/releases/latest) into `<instance>/kubejs/server_scripts/`.
 2. For icons (optional), download `starfactory_icons.js` into `<instance>/kubejs/client_scripts/`. Note the different folder.
 3. Follow steps 3 to 5 above.
-4. In the app, open **Import recipes** and pick both files from `<instance>/kubejs/exported/starfactory/`: `recipes.json`, and `icons.json` if you want icons. You can also drop them on the page.
+4. In the app, open **⚙ → Import recipes…** and pick both files from `<instance>/kubejs/exported/starfactory/`: `recipes.json`, and `icons.json` if you want icons. You can also drop them on the page.
 
 ## Several modpacks
 
 Each modpack has its own recipes, icons, plans and factory. The first import creates one. Its name is at the top of the window, on every screen.
 
-- **Add one:** open **Import recipes** and import the other pack's files. The app asks where they go: **Update** the open modpack, or **New modpack**. In the desktop app, use **Change…** to choose the other pack's folder. Each modpack keeps its own folder.
+- **Add one:** open **⚙ → Import recipes…** and import the other pack's files. The app asks where they go: **Update** the open modpack, or **New modpack**. In the desktop app, use **Change…** to choose the other pack's folder. Each modpack keeps its own folder.
 - **Switch:** click the name at the top and pick another. Your plan is saved, and the app reopens the plan you last had open there. In the web version, each browser tab can have a different modpack open.
 - **Rename…** and **Delete…** are in the same menu. Deleting a modpack also deletes its plans from the app for good. The app tells you how many first.
 

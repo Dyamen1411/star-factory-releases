@@ -11,7 +11,7 @@
 
 Tirez les bordures entre les panneaux pour changer leur taille.
 
-**Help**, en haut à droite, ouvre ce wiki dans votre navigateur. Les petits **?** ronds ouvrent la page qui explique ce qui se trouve à côté. Si votre système est en français, ce sont les pages françaises qui s'ouvrent.
+**Help**, dans le menu **⚙** en haut à droite, ouvre ce wiki dans votre navigateur. Les petits **?** ronds ouvrent la page qui explique ce qui se trouve à côté. Si votre système est en français, ce sont les pages françaises qui s'ouvrent.
 
 ## Les nœuds
 
