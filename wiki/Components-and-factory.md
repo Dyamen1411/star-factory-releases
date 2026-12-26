@@ -28,6 +28,8 @@ The **Factory** screen adds up several plans, as if they shared one storage. Tic
 
 ![Two plans added up in the factory](images/factory.png)
 
+**Resources**, **Power** and **Build list** each have their own search, which only hides rows: the totals always count the whole factory. Click the arrow of a row to see the plans behind it, and the name of a plan to open it.
+
 ### Resources
 
 For each resource, the table shows what is **made**, what is **used** and the **balance**:
@@ -37,17 +39,25 @@ For each resource, the table shows what is **made**, what is **used** and the **
 - **left over:** made but not used;
 - **Covered:** other plans make enough.
 
-Here, *Oxygen maker* gives 150 mB/s and *Steel ingots* needs 200, so 50 are short. Click a resource to see every line that makes or uses it. **Open** next to a plan takes you to it, and the totals follow your changes.
+Here, *Oxygen maker* gives 150 mB/s and *Steel ingots* needs 200, so 50 are short. Click a resource to see every line that makes or uses it, and in which plan. **Open** next to a plan takes you to it, and the totals follow your changes.
 
 If a plan is already used as a component of another ticked plan, tick it only if you also build it on its own. Otherwise it counts twice. **All** leaves these out.
+
+Search by the name or id of an item or fluid. While you search, **Made inside plans** also lists what a plan makes and uses up itself, which the totals don't count.
 
 ### Power
 
 Compares the power used and made by all ticked plans, per tier. Dynamos have no tier, so they get a line of their own.
 
+Unfold a tier to see what each plan draws or makes there, then a plan to see its machines and generators. Unfold **Total** to compare whole plans, the hungriest first. Search a tier, a plan, a machine or a generator: what is found unfolds by itself.
+
+![Power per tier, plan and machine](images/power.png)
+
 ### Build list
 
-Lists every machine to build, by type and tier, and the Augments to put in your Dynamos. **Copy as text** puts the list in your clipboard.
+Lists every machine to build, by type and tier, and the Augments to put in your Dynamos. Unfold a machine to see how many each plan needs. Search by machine and tier, such as `macerator hv`.
+
+**Copy as text** puts the list in your clipboard. During a search, it copies only the machines shown.
 
 ![The build list](images/build-list.png)
 
