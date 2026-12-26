@@ -13,7 +13,7 @@ L'interface de l'application est en anglais. Le wiki est en français et en angl
 ## Ce qu'elle fait
 
 - **Les recettes de votre pack.** Elles sont exportées depuis votre propre jeu, avec les modifications et les icônes de votre pack.
-- **Dans les deux sens.** Partez de ce que vous voulez, ou de ce que vous avez. Les boucles fonctionnent aussi.
+- **Par les deux bouts.** Fixez ce que vous voulez, ce que vous avez, ou les deux à la fois. Les boucles fonctionnent aussi.
 - **Des machines bien dimensionnées.** Tiers, overclocks, bobines, trappes d'énergie et parallèles, avec un tableau pour comparer les tiers.
 - **Le courant.** EU/t et ampères par tier, générateurs, dynamos lapidaires de Thermal et chaudières, en EU, RF ou FE.
 - **Des réponses quand ça bloque.** **Why?** dit ce qui bloque le plan et propose des solutions.

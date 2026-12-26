@@ -18,8 +18,8 @@ Drag the borders between the panels to resize them.
 | Node | What it is |
 |---|---|
 | **Recipe** | A group of machines that run a recipe |
-| **Supply** | Something you already have. Give it a maximum rate, or leave it unlimited |
-| **Target** | Something you want. Give it a rate, or leave it empty (see [modes](Results-and-modes#backward-or-forward)) |
+| **Supply** | Something you already have. Leave it without a limit, or set how much of it the plan [may or must take](Results-and-modes#limits) |
+| **Target** | Something you want. Give it a rate, or ask for [as much as possible or only the surplus](Results-and-modes#limits) |
 | **Trash** | Throws away what is linked into it. **Add trash node** is in the recipe panel |
 | **Component** | Another of your plans, placed as one node (see [Components](Components-and-factory#components)) |
 

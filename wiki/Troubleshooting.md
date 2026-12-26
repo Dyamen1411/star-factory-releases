@@ -20,7 +20,7 @@
 
 **A target gets nothing, or less than I asked for.** Click **Why?** in the top bar. Most often a machine is held back by a byproduct with nowhere to go: see [Surplus](Results-and-modes#surplus-the-most-common-cause).
 
-**A machine says "idle".** Nothing asks for what it makes. Link it to a target with a rate, or switch to forward mode with a limited supply.
+**A machine says "idle".** Nothing asks for what it makes. Link it to a target with a rate, or give a supply a rate and set it to **Exactly**.
 
 **A machine count differs from the game.** Check the tier, energy hatches, coil and overclock mode, and look for a **⚠** on the node. Also read the list below.
 

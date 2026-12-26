@@ -4,23 +4,37 @@
 
 L'application recalcule le plan après chaque modification.
 
-## Backward ou Forward
+<a name="limits"></a>
 
-Les deux boutons de la barre du haut choisissent la question à laquelle le plan répond.
+## Ce que vous demandez aux apports et aux objectifs
 
-| | **Backward** | **Forward** |
-|---|---|---|
-| Question | « J'en veux tant. Que me faut-il ? » | « J'ai tant. Que puis-je produire ? » |
-| Vous réglez | Les débits des objectifs | Les débits des apports |
-| Un objectif sans débit | Prend ce qui arrive | Reçoit le plus possible |
-| Un objectif avec un débit | Reçoit ce débit | Son débit est une proportion : tous les objectifs qui en ont un augmentent ensemble |
-| Entrées non reliées | Listées comme manquantes | Ont besoin d'un apport |
+Cliquez sur un apport ou un objectif pour choisir ce qu'il demande. Vous pouvez régler les deux bouts d'une ligne à la fois : « J'apporte exactement 10 fers, et je veux au moins 2 aciers. »
 
-En mode **Forward**, donnez un débit à au moins un apport, ou fixez un nombre de machines. Sinon, rien ne limite le plan.
+| Apport | Signification |
+|---|---|
+| **No limit** (sans limite) | Le plan prend ce qu'il lui faut |
+| **At most** (au plus) | Le plan ne peut pas dépasser ce débit |
+| **Exactly** (exactement) | Tout ce débit doit être consommé |
 
-**Pour un plan fait pour produire du courant**, utilisez le mode **Forward** sans objectif : ses générateurs produisent le plus possible. En mode **Backward**, ils couvrent seulement ce que le plan consomme, sauf si vous tapez combien en faire tourner.
+| Objectif | Signification |
+|---|---|
+| **At least** (au moins) | Ce débit, ou plus si les apports donnent plus |
+| **Exactly** (exactement) | Ce débit, jamais plus |
+| **As much as possible** (le plus possible) | Autant que les apports le permettent |
+| **Only the surplus** (seulement le surplus) | Ce que laissent les autres liens |
 
-Les boucles fonctionnent dans les deux modes, par exemple un solvant qui revient au début de la ligne.
+![Un apport à consommer entièrement, et un objectif qui reçoit plus que demandé](images/limits.png)
+
+Le titre de chaque nœud le résume : `≤` au plus, `≥` au moins, `=` exactement. Un objectif qui reçoit plus que demandé affiche le supplément, par exemple **(+8)**.
+
+- **Pour garder des proportions** entre plusieurs objectifs réglés sur **As much as possible**, donnez-leur une part (**Share**) : des parts de 2 et 1 donnent deux fois plus du premier.
+- **As much as possible a besoin d'une limite quelque part :** donnez un débit à un apport, ou fixez un nombre de machines. Les machines d'un tel objectif ont besoin d'un apport sur chaque entrée.
+- **Quand vous en demandez trop,** les objectifs qui ont un débit passent d'abord, puis les apports à consommer entièrement. **Why?** dit ce qui est incompatible.
+- **Sans objectif,** ou avec seulement des objectifs de surplus, le plan utilise ses apports limités au maximum. Ses générateurs produisent alors le plus de courant possible. Sinon, ils couvrent seulement ce que le plan consomme, sauf si vous tapez combien en faire tourner.
+
+Les boucles fonctionnent aussi, par exemple un solvant qui revient au début de la ligne.
+
+**Les plans faits avant cette version** s'ouvrent avec les mêmes chiffres. Les boutons **Backward** et **Forward** ont disparu : leur rôle se règle maintenant sur chaque objectif.
 
 ## La barre du haut
 
@@ -53,9 +67,10 @@ Cliquez sur **Why?** dans la barre du haut. L'application dit ce qui bloque, le 
 
 ![Pourquoi un objectif n'est pas atteint](images/why.png)
 
-Ici, l'oxygène est freiné parce que l'électrolyseur fait aussi de l'hydrogène, et que trop peu d'hydrogène est demandé. Vous pouvez :
+Ici, l'oxygène est freiné parce que l'électrolyseur fait aussi de l'hydrogène, et que l'objectif demande exactement 50 mB/s d'hydrogène. Vous pouvez :
 
 - garder l'hydrogène en trop comme sortie (**Keep it as an output**) ou le jeter (**Trash the surplus**) ;
+- régler l'objectif d'hydrogène sur **At least** ;
 - augmenter l'objectif d'hydrogène ou baisser celui d'oxygène, avec **Apply**.
 
 ## Le surplus, cause la plus fréquente
@@ -67,6 +82,6 @@ Deux cases, dans la liste **Ports** d'une sortie reliée, règlent ce problème.
 - **Trash surplus** le jette.
 - **Surplus to a target** le garde comme sortie du plan.
 
-Les deux affichent le débit et la part de la sortie qu'elles prennent. Un objectif peut aussi être réglé sur **Only take the surplus** (ne prendre que le surplus).
+Les deux affichent le débit et la part de la sortie qu'elles prennent. Un objectif peut aussi être réglé sur **Only the surplus** (seulement le surplus).
 
 De même, une entrée reliée ne reçoit que ce que ses liens apportent. Si une boucle perd un peu à chaque tour, reliez-lui aussi un apport.
