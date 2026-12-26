@@ -32,7 +32,7 @@ The app replaces its own two scripts when it updates them, so don't edit them. I
 
 ## Several modpacks
 
-Each modpack has its own recipes, icons, plans and factory. The first import creates one. Its name is at the top of the window, on every screen.
+Each modpack has its own recipes, icons, plans and factories. The first import creates one. Its name is at the top of the window, on every screen.
 
 - **Add one:** open **⚙ → Import recipes…** and import the other pack's files. The app asks where they go: **Update** the open modpack, or **New modpack**. In the desktop app, use **Change…** to choose the other pack's folder. Each modpack keeps its own folder.
 - **Switch:** click the name at the top and pick another. Your plan is saved, and the app reopens the plan you last had open there. In the web version, each browser tab can have a different modpack open.
@@ -48,7 +48,7 @@ If you used the app before it had modpacks, everything you had is in one modpack
 - **⚠ Old recipe file** at the top of the window means the file was made by an older script. It still works. Click it to see what is missing and how to renew it. The sample file always shows it.
 - **⚠ Incomplete recipe file** means the script is up to date but couldn't read everything in your pack, such as [hatch limits](Machines-and-power#hatch-limits). The app still works. Dumping again won't change it: [report it](Troubleshooting#reporting-a-problem) with the `[starfactory]` warnings from the game log.
 - After an import, the page lists the number of recipes, items, fluids, machines and icons. If the new recipes break the open plan, it says which nodes are affected.
-- **Remove from browser** deletes the open modpack's recipes and icons from the app. Its plans and factory stay, ready for the next import.
+- **Remove from browser** deletes the open modpack's recipes and icons from the app. Its plans and factories stay, ready for the next import.
 
 ## Next step
 
