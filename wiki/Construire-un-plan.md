@@ -29,6 +29,8 @@ En dézoomant, les nœuds n'affichent plus que leur produit, le nombre de machin
 
 ## Trouver une recette
 
+Le panneau de gauche a quatre onglets, chacun avec sa recherche : **Recipes** pour tout, **Power** pour les [générateurs](Machines-et-courant#générateurs), **Steam** pour les chaudières et **Plans** pour vos autres plans. Dans **Recipes** :
+
 - **Cherchez** par nom ou par identifiant (`N` place le curseur dans le champ), puis cliquez sur un objet, un fluide ou une machine. Pour un objet ou un fluide, **Made by** montre les recettes qui le produisent et **Used in** celles qui l'utilisent.
 - **Inputs** (entrées) et **Outputs** (sorties) gardent les recettes qui utilisent ou produisent ce que vous choisissez, plusieurs éléments à la fois. Ils marchent comme dans [la fenêtre des recettes](#la-fenêtre-des-recettes), et aussi sans recherche.
 - Quand plusieurs machines apparaissent, une liste permet de n'en garder qu'une. Le nombre est celui des recettes que les filtres lui laissent.

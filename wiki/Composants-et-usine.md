@@ -10,7 +10,7 @@ Un composant est un de vos plans, posé dans un autre comme un seul nœud. Const
 
 **Pour en ajouter un :**
 
-- choisissez-le sous **Your plans, as components** dans le panneau des recettes ; ou
+- choisissez-le dans l'onglet **Plans** du panneau de gauche ; ou
 - tirez depuis un port : les composants adaptés apparaissent avec les recettes ; ou
 - sélectionnez des machines dans un plan et cliquez sur **Make a component**. Elles passent dans un nouveau plan, et un nœud prend leur place. Les apports et les objectifs restent à l'extérieur.
 

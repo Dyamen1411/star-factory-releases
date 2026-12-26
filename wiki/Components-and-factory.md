@@ -10,7 +10,7 @@ A component is one of your plans, placed inside another plan as a single node. B
 
 **To add one:**
 
-- choose it under **Your plans, as components** in the recipe panel; or
+- choose it in the **Plans** tab of the left panel; or
 - drag from a port: the components that fit are listed with the recipes; or
 - select machines in a plan and click **Make a component**. They move into a new plan, and one node takes their place. Supplies and targets stay outside.
 

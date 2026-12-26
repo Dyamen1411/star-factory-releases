@@ -29,6 +29,8 @@ When you zoom out, nodes only show their product, machine count and tier.
 
 ## Finding a recipe
 
+The left panel has four tabs, each with its own search: **Recipes** for everything, **Power** for [generators](Machines-and-power#generators), **Steam** for boilers and **Plans** for your other plans. In **Recipes**:
+
 - **Search** by name or id (`N` jumps to the field), then click an item, a fluid or a machine. For an item or fluid, **Made by** lists the recipes that make it and **Used in** those that use it.
 - **Inputs** and **Outputs** keep the recipes that use or make what you choose, several at once. They work as in [the recipe window](#the-recipe-window), and also without a search.
 - When several machines appear, a list lets you keep only one. The number is how many recipes the filters leave it.
