@@ -18,6 +18,8 @@ The two buttons in the top bar decide which question the plan answers.
 
 In forward mode, give at least one supply a rate, or fix a machine count. Otherwise nothing limits the plan.
 
+**For a plan made for its power**, use forward mode without a target: its generators make as much as they can. In backward mode they only cover what the plan draws, unless you type how many run.
+
 Loops work in both modes, such as a solvent that comes back to the start of the line.
 
 ## The top bar

@@ -15,7 +15,7 @@ L'interface de l'application est en anglais. Le wiki est en français et en angl
 - **Les recettes de votre pack.** Elles sont exportées depuis votre propre jeu, avec les modifications et les icônes de votre pack.
 - **Dans les deux sens.** Partez de ce que vous voulez, ou de ce que vous avez. Les boucles fonctionnent aussi.
 - **Des machines bien dimensionnées.** Tiers, overclocks, bobines, trappes d'énergie et parallèles, avec un tableau pour comparer les tiers.
-- **Le courant.** EU/t et ampères par tier, générateurs et chaudières, en EU, RF ou FE.
+- **Le courant.** EU/t et ampères par tier, générateurs, dynamos lapidaires de Thermal et chaudières, en EU, RF ou FE.
 - **Des réponses quand ça bloque.** **Why?** dit ce qui bloque le plan et propose des solutions.
 - **Les grands projets.** Réutilisez un plan dans d'autres, additionnez toute l'usine et copiez la liste des machines à construire.
 - **Privée.** Les plans sont des fichiers sur votre ordinateur. Aucun compte. L'application ne va en ligne que pour chercher des mises à jour.

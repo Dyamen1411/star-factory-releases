@@ -62,18 +62,29 @@ An input can have a percentage too, such as the bone meal of the Crop Greenhouse
 
 ## Generators
 
-Generators are recipes like any other: search for a fuel, or for a generator by name.
+The **Power** tab of the left panel lists every machine that makes power. Search it by machine or by fuel, click a machine, then its fuel.
 
 - **How many:** leave **Generators running** empty to get enough for what the plan draws on average. Type a number to run exactly that many.
 - **Large turbines:** choose the rotor holder, and copy the rotor's power and efficiency from its tooltip in game. The app assumes full speed.
 - **Combustion engines and the pack's own generators:** choose a boost, such as oxygen. Lubricant and boost fluids become inputs of the node.
 - **Compound Generator** (Star Technology): choose the number of slices.
+- **Lapidary Dynamo** (Thermal): see [below](#lapidary-dynamos).
 
 The **Energy** tab then compares, for each tier, the EU made and used. Only the total has to balance, since transformers move power between tiers.
 
+## Lapidary Dynamos
+
+Click **Lapidary Dynamo** in the **Power** tab, then pick the gem it burns. One node burns one kind of gem, which you can link to your own production. Dynamos need recipes exported with a recent script: if they are missing, [export again](Importing-recipes).
+
+- **Augments:** fill the slots as in game. Every Dynamo of the node gets the same ones. Only the best **× power** Augment counts. The effects of the others are combined.
+- **How many:** leave **Dynamos running** empty to cover what the plan draws on average, or type a number.
+- **One Dynamo** and **One fuel item** show the EU/t it makes, what one gem gives and how long it lasts. A Dynamo burns at most one gem per tick, which limits its power.
+
+Dynamos have no tier, so the **Energy** tab gives them a line of their own. They make RF, shown in EU at your pack's rate. Converting it in game is up to you.
+
 ## Boilers
 
-Search for `steam`, or for a fuel. The node takes the fuel and water and makes steam, following your pack's settings. Boilers count as hot and at full throttle.
+Pick a boiler in the **Steam** tab of the left panel, then its fuel. The node takes the fuel and water and makes steam, following your pack's settings. Boilers count as hot and at full throttle.
 
 ## Reading the energy figures
 

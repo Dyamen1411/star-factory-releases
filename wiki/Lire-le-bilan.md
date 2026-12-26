@@ -18,6 +18,8 @@ Les deux boutons de la barre du haut choisissent la question à laquelle le plan
 
 En mode **Forward**, donnez un débit à au moins un apport, ou fixez un nombre de machines. Sinon, rien ne limite le plan.
 
+**Pour un plan fait pour produire du courant**, utilisez le mode **Forward** sans objectif : ses générateurs produisent le plus possible. En mode **Backward**, ils couvrent seulement ce que le plan consomme, sauf si vous tapez combien en faire tourner.
+
 Les boucles fonctionnent dans les deux modes, par exemple un solvant qui revient au début de la ligne.
 
 ## La barre du haut

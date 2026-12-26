@@ -12,7 +12,7 @@
 
 **"No modpack found in this folder".** Pick the folder that holds `mods` and `kubejs`. If the app says the pack does not have KubeJS, add that mod: the script needs it.
 
-**The command fails.** Create the file `kubejs/exported/starfactory/dump.flag` containing `{}`, then run `/reload`. This makes a dump without the command, but with GregTech machine recipes only: no furnace smelting. Delete the file afterwards.
+**The command fails.** Create the file `kubejs/exported/starfactory/dump.flag` containing `{}`, then run `/reload`. This makes a dump without the command, but with GregTech machine recipes only: no furnace smelting and no Lapidary Dynamos. Delete the file afterwards.
 
 **"This recipe file is too old" or "too new".** Too old: update the script and dump again. Too new: update the app.
 
@@ -43,6 +43,7 @@
 
 - **Cables, pipes and conveyors:** no losses, no limits. The app works out quantities, not the layout of your base.
 - **Starting up and wear:** boilers heating up, turbines gaining speed, rotor durability, the ash boilers leave.
+- **Thermal's other dynamos and machines**, and the gems a Lapidary Dynamo still burns when nothing uses its power.
 - **Pollution** slowing machines down, and the EU some machines use to start a recipe.
 - **Some special machines of Star Technology:** absolute parallel hatches, throughput boosting, bulking, threading, the Hellforge's heat parallels, and the extra overclocks of fusion reflectors.
 - **Parallels of steam multiblocks,** and solar boilers.

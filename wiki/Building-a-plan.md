@@ -29,6 +29,8 @@ When you zoom out, nodes only show their product, machine count and tier.
 
 ## Finding a recipe
 
+The left panel has four tabs, each with its own search and its own **Inputs** and **Outputs** filters: **Recipes** for everything, **Power** for [generators](Machines-and-power#generators), **Steam** for boilers and **Plans** for your other plans. In **Recipes**:
+
 - **Search** by name or id (`N` jumps to the field), then click an item, a fluid or a machine. For an item or fluid, **Made by** lists the recipes that make it and **Used in** those that use it.
 - **Inputs** and **Outputs** keep the recipes that use or make what you choose, several at once. They work as in [the recipe window](#the-recipe-window), and also without a search.
 - When several machines appear, a list lets you keep only one. The number is how many recipes the filters leave it.
@@ -53,6 +55,7 @@ Some inputs accept several items, such as any iron dust. The link decides which 
 
 It opens where you let go of the link, and also from the buttons of the side panels.
 
+- **The four tabs** are those of the left panel, for this item or fluid only: every recipe, the generators, the boilers, and your plans that make or use it. The number is how many match your filters. In **Power** and **Steam**, the machine buttons choose the machine that is placed.
 - **Inputs** and **Outputs** keep the recipes that use or make what you choose. Click a suggestion, or type a few letters and press `Enter`. You can choose several on each side: a recipe must have them all. The number is how many recipes are left. Click a chosen one to remove it.
 - **The machine buttons** keep one machine. The number is how many recipes your filters leave it; a machine with none is dimmed.
 - **Up to** folds the recipes above a tier at the end of the list. It is the plan's **Max unlocked tier**. If every match is above it, the window says so: click the folded line to see them.

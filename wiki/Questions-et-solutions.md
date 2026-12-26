@@ -12,7 +12,7 @@
 
 **« No modpack found in this folder ».** Choisissez le dossier qui contient `mods` et `kubejs`. Si l'application dit que le pack n'a pas KubeJS, ajoutez ce mod : le script en a besoin.
 
-**La commande échoue.** Créez le fichier `kubejs/exported/starfactory/dump.flag` contenant `{}`, puis lancez `/reload`. L'export se fait alors sans la commande, mais seulement avec les recettes des machines GregTech, sans la cuisson au four. Supprimez ensuite ce fichier.
+**La commande échoue.** Créez le fichier `kubejs/exported/starfactory/dump.flag` contenant `{}`, puis lancez `/reload`. L'export se fait alors sans la commande, mais seulement avec les recettes des machines GregTech, sans la cuisson au four ni les dynamos lapidaires. Supprimez ensuite ce fichier.
 
 **« This recipe file is too old » ou « too new ».** Trop ancien : mettez le script à jour et refaites l'export. Trop récent : mettez l'application à jour.
 
@@ -43,6 +43,7 @@
 
 - **Câbles, tuyaux et convoyeurs :** ni pertes, ni limites. L'application calcule des quantités, pas l'agencement de votre base.
 - **Démarrage et usure :** chaudières qui chauffent, turbines qui prennent de la vitesse, durabilité des rotors, cendres laissées par les chaudières.
+- **Les autres dynamos et machines de Thermal**, et les gemmes qu'une dynamo lapidaire brûle encore quand son courant ne sert pas.
 - **La pollution** qui ralentit les machines, et les EU que certaines utilisent pour lancer une recette.
 - **Certaines machines spéciales de Star Technology :** trappes de parallélisme absolu, *throughput boosting*, *bulking*, *threading*, parallèles de chaleur de la Hellforge et overclocks supplémentaires des réflecteurs de fusion.
 - **Les parallèles des multiblocs à vapeur,** et les chaudières solaires.

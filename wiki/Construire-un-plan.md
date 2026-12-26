@@ -29,6 +29,8 @@ En dézoomant, les nœuds n'affichent plus que leur produit, le nombre de machin
 
 ## Trouver une recette
 
+Le panneau de gauche a quatre onglets, chacun avec sa recherche et ses filtres **Inputs** et **Outputs** : **Recipes** pour tout, **Power** pour les [générateurs](Machines-et-courant#générateurs), **Steam** pour les chaudières et **Plans** pour vos autres plans. Dans **Recipes** :
+
 - **Cherchez** par nom ou par identifiant (`N` place le curseur dans le champ), puis cliquez sur un objet, un fluide ou une machine. Pour un objet ou un fluide, **Made by** montre les recettes qui le produisent et **Used in** celles qui l'utilisent.
 - **Inputs** (entrées) et **Outputs** (sorties) gardent les recettes qui utilisent ou produisent ce que vous choisissez, plusieurs éléments à la fois. Ils marchent comme dans [la fenêtre des recettes](#la-fenêtre-des-recettes), et aussi sans recherche.
 - Quand plusieurs machines apparaissent, une liste permet de n'en garder qu'une. Le nombre est celui des recettes que les filtres lui laissent.
@@ -53,6 +55,7 @@ Certaines entrées acceptent plusieurs objets, par exemple n'importe quelle poud
 
 Elle s'ouvre là où vous lâchez le lien, et aussi depuis les boutons des panneaux.
 
+- **Les quatre onglets** sont ceux du panneau de gauche, pour cet objet ou ce fluide seulement : toutes les recettes, les générateurs, les chaudières, et vos plans qui le produisent ou l'utilisent. Le nombre indique combien correspondent à vos filtres. Dans **Power** et **Steam**, les boutons de machines choisissent celle qui est posée.
 - **Inputs** (entrées) et **Outputs** (sorties) gardent les recettes qui utilisent ou produisent ce que vous choisissez. Cliquez sur une suggestion, ou tapez quelques lettres puis `Entrée`. Vous pouvez en choisir plusieurs de chaque côté : une recette doit les avoir toutes. Le nombre est celui des recettes restantes. Cliquez sur un filtre choisi pour l'enlever.
 - **Les boutons de machines** n'en gardent qu'une. Le nombre est celui des recettes que vos filtres lui laissent ; une machine qui n'en a plus est grisée.
 - **Up to** (jusqu'à) replie en fin de liste les recettes au-dessus d'un tier. C'est le **Max unlocked tier** du plan. Si toutes les recettes trouvées sont au-dessus, la fenêtre le dit : cliquez sur la ligne repliée pour les voir.

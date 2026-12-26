@@ -10,8 +10,8 @@ Un composant est un de vos plans, posé dans un autre comme un seul nœud. Const
 
 **Pour en ajouter un :**
 
-- choisissez-le sous **Your plans, as components** dans le panneau des recettes ; ou
-- tirez depuis un port : les composants adaptés apparaissent avec les recettes ; ou
+- choisissez-le dans l'onglet **Plans** du panneau de gauche ; ou
+- tirez depuis un port : les composants adaptés apparaissent dans l'onglet **Plans** de la fenêtre ; ou
 - sélectionnez des machines dans un plan et cliquez sur **Make a component**. Elles passent dans un nouveau plan, et un nœud prend leur place. Les apports et les objectifs restent à l'extérieur.
 
 **Son fonctionnement :**
@@ -45,11 +45,11 @@ Si un plan sert déjà de composant à un autre plan coché, ne le cochez que si
 
 ### Power
 
-Compare le courant consommé et produit par tous les plans cochés, par tier.
+Compare le courant consommé et produit par tous les plans cochés, par tier. Les dynamos n'en ont pas : elles ont leur propre ligne.
 
 ### Build list
 
-Liste toutes les machines à construire, par type et par tier. **Copy as text** place la liste dans le presse-papiers.
+Liste toutes les machines à construire, par type et par tier, et les améliorations (*Augments*) à mettre dans vos dynamos. **Copy as text** place la liste dans le presse-papiers.
 
 ![La liste de construction](images/build-list.png)
 

@@ -62,18 +62,29 @@ Une entrée peut aussi avoir un pourcentage, comme la poudre d'os de la Crop Gre
 
 ## Générateurs
 
-Les générateurs sont des recettes comme les autres : cherchez un combustible, ou un générateur par son nom.
+L'onglet **Power** du panneau de gauche liste toutes les machines qui produisent du courant. Cherchez-y une machine ou un combustible, cliquez sur la machine, puis sur son combustible.
 
 - **Combien :** laissez **Generators running** vide pour en avoir assez pour la consommation moyenne du plan. Tapez un nombre pour en faire tourner exactement autant.
 - **Grandes turbines :** choisissez le porte-rotor, et recopiez la puissance et l'efficacité du rotor depuis son infobulle en jeu. L'application suppose qu'il tourne à pleine vitesse.
 - **Moteurs à combustion et générateurs propres au pack :** choisissez un boost, comme l'oxygène. Le lubrifiant et les fluides de boost deviennent des entrées du nœud.
 - **Compound Generator** (Star Technology) : choisissez le nombre de tranches (*slices*).
+- **Lapidary Dynamo** (Thermal) : voir [plus bas](#dynamos-lapidaires).
 
 L'onglet **Energy** compare alors, pour chaque tier, les EU produits et consommés. Seul le total doit s'équilibrer, car les transformateurs déplacent le courant entre les tiers.
 
+## Dynamos lapidaires
+
+Cliquez sur **Lapidary Dynamo** dans l'onglet **Power**, puis choisissez la gemme à brûler. Un nœud brûle une seule sorte de gemme, que vous pouvez relier à votre propre production. Les dynamos demandent des recettes exportées avec un script récent : s'il n'y en a pas, [refaites l'export](Importer-les-recettes).
+
+- **Augments** (améliorations) : remplissez les emplacements comme en jeu. Toutes les dynamos du nœud reçoivent les mêmes. Seule la meilleure amélioration **× power** compte. Les effets des autres se cumulent.
+- **Combien :** laissez **Dynamos running** vide pour couvrir la consommation moyenne du plan, ou tapez un nombre.
+- **One Dynamo** et **One fuel item** donnent les EU/t d'une dynamo, ce que rapporte une gemme et combien de temps elle dure. Une dynamo brûle au plus une gemme par tick, ce qui limite sa puissance.
+
+Les dynamos n'ont pas de tier : l'onglet **Energy** leur donne une ligne à part. Elles produisent des RF, affichés en EU au taux de votre pack. La conversion en jeu reste à votre charge.
+
 ## Chaudières
 
-Cherchez `steam` ou un combustible. Le nœud prend le combustible et l'eau et fait de la vapeur, selon les réglages de votre pack. Les chaudières sont comptées chaudes et à plein régime.
+Choisissez une chaudière dans l'onglet **Steam** du panneau de gauche, puis son combustible. Le nœud prend le combustible et l'eau et fait de la vapeur, selon les réglages de votre pack. Les chaudières sont comptées chaudes et à plein régime.
 
 ## Lire les chiffres d'énergie
 
