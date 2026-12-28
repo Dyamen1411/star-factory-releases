@@ -43,10 +43,10 @@ Before, each plan and each factory had its own file. The app keeps its own versi
 
 | Command | File |
 |---|---|
-| **Export…** in the **Plan** or **Component** menu, or in the **⋯** menu of the [Library](Library) | `.sfplan.json`: the plan, with the components it uses |
+| **Export…** in the **Plan** or **Component** menu, or in the **⋯** menu of the [Library](Library) | `.sfplan.json`: the plan, component or template, with the components and templates it uses |
 | **Export…** in the menu of the factory | `.sffactory.json`: the lines, with every plan they use |
 
-To bring one in, use **Import…** in the same menus, or `Ctrl+O` anywhere. A factory always comes in as another factory of the modpack.
+To bring one in, use **Import…** in the Library or in the menu of the plan or factory, **Import from a file…** in the **Components** tab, or `Ctrl+O` anywhere. A factory always comes in as another factory of the modpack.
 
 What you bring in is copied into your modpack. You can then move or delete the file.
 

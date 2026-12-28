@@ -20,7 +20,7 @@ Un composant est une partie d'une ligne de production que vous utilisez dans plu
 - **Plan → New component** en commence un vide ; ou
 - **Plan → Make a component** copie tout le plan dans un composant. Le plan reste.
 
-**Pour en poser un,** choisissez-le dans l'onglet **Components** du panneau de gauche, ou tirez depuis un port : les composants adaptés sont dans l'onglet **Components** de la fenêtre. Un plan ne va pas dans un autre plan : l'onglet propose donc d'en faire un composant.
+**Pour en poser un,** choisissez-le dans l'onglet **Components** du panneau de gauche, ou tirez depuis un port : les composants adaptés sont dans l'onglet **Components** de la fenêtre. Un plan ne va pas dans un autre plan : l'onglet propose donc d'en faire un composant. Son template, lui, peut y aller.
 
 **Son fonctionnement :**
 
@@ -48,6 +48,42 @@ Sélectionnez le nœud pour choisir :
 | **Adapts** (s'adapte) | Chaque machine autant de fois que ce plan en a besoin |
 | **Whole copies** (copies entières) | Le composant exactement comme simulé, autant de fois qu'il le faut. Par exemple pour un module que vous posez d'un bloc |
 | **Fixed number** (nombre fixe) | Ce nombre de copies, jamais plus. S'il est trop bas, le plan ralentit et le nœud dit combien il en faudrait. **Set …** les autorise |
+
+<a name="templates"></a>
+
+## Templates
+
+Un template (**T**) est un composant ou un plan fait pour un matériau, que vous pouvez utiliser pour d'autres. Construisez une fois la ligne du minerai de fer, du minerai broyé à la poudre, puis utilisez-la pour le cuivre, l'or ou l'étain : l'application trouve les recettes de chaque matériau.
+
+Il faut un fichier de recettes qui dit de quoi les objets sont faits. Si l'application affiche **⚠ Old recipe file**, relancez `/starfactory dump`.
+
+**Pour en créer un,** ouvrez une ligne qui marche et choisissez **Make a template…** dans son menu **Component** ou **Plan**. L'application montre ce qu'elle a trouvé : le matériau qui varie, les sous-produits qui le suivent, et ce qui reste identique. Si plusieurs matériaux parcourent la ligne, choisissez celui qui varie. Un composant ou un plan déjà utilisé reste tel quel, et le template en est une copie. Vous pouvez aussi commencer un template vide avec **+** dans la [bibliothèque](Bibliotheque).
+
+Le matériau avec lequel vous l'avez construit reste l'**exemple** : c'est avec lui que vous modifiez et simulez le template. Le bouton de la barre violette en montre un autre. Ce qui change avec le matériau est écrit en violet.
+
+### Poser un template dans un plan
+
+Choisissez-le sous **Templates**, dans l'onglet **Components** du panneau de gauche. Les templates de composants et de plans y sont tous. L'application demande ses matériaux :
+
+![Choix des matériaux d'un template](images/template-materials.png)
+
+- **Every step exists** (toutes les étapes existent) vient en premier. Les autres matériaux restent utilisables : ce qui manque est en rouge.
+- *1 link cut* (1 lien coupé) signifie que le sous-produit de ce matériau ne convient pas à la machine suivante. La machine reste, sans ce lien, et le nœud dit pourquoi.
+- **Plusieurs matériaux** peuvent partager les mêmes machines, chacun à son débit. Le nombre de machines vient du temps qu'ils prennent tous ensemble.
+- Sans débit, un matériau tourne autant que ses liens le demandent.
+- **Base tier** règle le niveau de tension des machines, ici seulement.
+
+![Le fer et le cuivre sur les mêmes machines](images/template.png)
+
+Le nœud regroupe ses ports par matériau. Cliquez sur le nom d'un matériau pour les replier sur une ligne ; ses liens restent visibles. Sélectionnez le nœud pour changer les débits, ajouter un matériau ou en retirer un : les liens des autres restent.
+
+Une modification du template s'applique partout où il est utilisé. **Detach** (détacher) remplace le nœud par sa propre copie des machines. Un template ne va pas dans un autre template.
+
+### Créer un plan depuis un template de plan
+
+**Create a plan from it…**, dans le menu du template, demande les matériaux et crée un plan qui **suit** le template. Vous pouvez aussi appuyer sur **+** dans la bibliothèque et choisir le template sous **Start from**, ou le choisir dans **Add a line…** pour mettre tout de suite le plan dans l'usine.
+
+Le plan dit quel template il suit, et ses machines se modifient là-bas. **Materials and rates…** change ce qu'il produit, et **Detach** en fait un plan ordinaire. Quand le template change, les lignes construites depuis ses plans affichent **Plan changed**. Un template lui-même ne compte jamais dans l'usine.
 
 <a name="factory"></a>
 
