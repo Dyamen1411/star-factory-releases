@@ -71,6 +71,7 @@ Choose it under **Templates**, in the **Components** tab of the left panel. Temp
 - *1 link cut* means that the byproduct of this material doesn't suit the machine after it. The machine stays, without that link, and the node says why.
 - **Several materials** can share the same machines, each at its own rate. The number of machines comes from the time they all take together.
 - Without a rate, a material runs as much as its links ask for.
+- **Share** says how several materials without a rate share the machines when a target takes *as much as possible*. With 1 everywhere, as it is at first, the same amount of each is handled; 2 and 1 handle twice as much of the first. When one runs short, the others take over its time. Empty the shares to give the machines to whatever makes the targets the most, which is often a single material.
 - **Base tier** sets the tier of the machines, here only.
 
 ![Iron and copper on the same machines](images/template.png)
