@@ -115,6 +115,6 @@ Sélectionnez des nœuds et appuyez sur `G` pour les encadrer, ou appuyez sur `G
 
 ### Notes
 
-Notez à quoi sert un plan, ou comment le construire : cliquez sur une partie vide du canevas, puis écrivez dans **Notes**, dans le panneau de détails. Le début des notes s'affiche sous le nom du plan dans **Plan → All plans and components…**.
+Notez à quoi sert un plan, ou comment le construire : cliquez sur une partie vide du canevas, puis écrivez dans **Notes**, dans le panneau de détails. Elles s'affichent aussi dans ses détails, dans la [bibliothèque](Bibliotheque).
 
 Les notes sont du texte simple. Elles sont enregistrées avec le plan, dans son fichier et dans son texte de partage, et ne changent rien aux résultats.

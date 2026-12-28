@@ -38,6 +38,19 @@ Appuyez sur `?` dans le planificateur pour voir cette liste (en anglais) dans l'
 | `Ctrl+Z` | Annuler |
 | `Ctrl+Maj+Z` | Rétablir |
 
+## Bibliothèque
+
+| Touche ou souris | Action |
+|---|---|
+| `N` ou `Ctrl+N` | Nouveau dossier, plan ou composant (seulement `N` dans un navigateur) |
+| `F2` | Renommer le dossier ou l'élément |
+| `Suppr` | Supprimer le dossier ou l'élément |
+| `↑` `↓` | Précédent, suivant |
+| `←` `→` | Fermer, ouvrir un dossier |
+| `Entrée` | Ouvrir l'élément |
+| Glisser sur un dossier | Déplacer un élément ou un dossier |
+| `Ctrl+Z`, `Ctrl+Maj+Z` | Annuler, rétablir |
+
 ## Fichiers
 
 | Touche | Action |

@@ -115,6 +115,6 @@ Select nodes and press `G` to frame them, or press `G` alone and draw one. Drag 
 
 ### Notes
 
-Write down what a plan is for, or how to build it: click an empty part of the canvas, then type in **Notes** in the details panel. The start of the notes shows under the plan's name in **Plan → All plans and components…**.
+Write down what a plan is for, or how to build it: click an empty part of the canvas, then type in **Notes** in the details panel. They also show in its details in the [Library](Library).
 
 Notes are plain text. They are saved with the plan, in its file and in its share string, and don't change the results.

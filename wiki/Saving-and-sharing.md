@@ -4,11 +4,7 @@
 
 ## Plans kept in the app
 
-The app keeps every plan and component, and saves them as you work. **Plan → All plans and components…**, above the canvas, lists them all.
-
-![The list of plans](images/plans.png)
-
-You can open, rename, duplicate or delete them there. Deleting is final, even with `Ctrl+Z`. To open one quickly, press `Ctrl+P`: see [Moving between plans](Building-a-plan#moving-between-plans). **Plan → New plan** and **New component** start an empty one.
+The app keeps every plan and component, and saves them as you work. The [**Library**](Library) screen shows them all: search them, put them in folders, rename, duplicate or delete them. To open one quickly, press `Ctrl+P`: see [Moving between plans](Building-a-plan#moving-between-plans). **Plan → New plan** and **New component** start an empty one.
 
 These plans live in the app's own storage. Save the important ones to files as a backup.
 

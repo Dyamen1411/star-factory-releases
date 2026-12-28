@@ -38,6 +38,19 @@ Press `?` in the planner to see this list in the app. On macOS, `Cmd` works in p
 | `Ctrl+Z` | Undo |
 | `Ctrl+Shift+Z` | Redo |
 
+## Library
+
+| Key or mouse | Action |
+|---|---|
+| `N` or `Ctrl+N` | New folder, plan or component (`N` only in a browser) |
+| `F2` | Rename the folder or item |
+| `Delete` | Delete the folder or item |
+| `↑` `↓` | Previous, next |
+| `←` `→` | Close, open a folder |
+| `Enter` | Open the item |
+| Drag onto a folder | Move an item or a folder |
+| `Ctrl+Z`, `Ctrl+Shift+Z` | Undo, redo |
+
 ## Files
 
 | Key | Action |
