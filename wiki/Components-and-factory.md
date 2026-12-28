@@ -4,24 +4,50 @@
 
 ## Components
 
-A component is one of your plans, placed inside another plan as a single node. Build "Oxygen maker" once, then use it everywhere.
+A component is a part of a production line that you use in several plans. Build "Oxygen maker" once, then place it as a single node wherever you need oxygen.
+
+| | Plan (**P**) | Component (**C**) |
+|---|---|---|
+| What it is | A line that meets goals | A part to reuse |
+| Its rates | What you want | Only a trial, to see it work |
+| Where it goes | In the factory | In plans and in other components |
 
 ![An oxygen component feeding a blast furnace](images/component.png)
 
-**To add one:**
+**To make one:**
 
-- choose it in the **Plans** tab of the left panel; or
-- drag from a port: the components that fit are in the **Plans** tab of the window; or
-- select machines in a plan and click **Make a component**. They move into a new plan, and one node takes their place. Supplies and targets stay outside.
+- select machines in a plan and click **Make a component**: they move into a new component, and one node takes their place. Supplies and targets stay outside; or
+- **Plan → New component** starts an empty one; or
+- **Plan → Make a component** copies the whole plan as a component. The plan stays.
+
+**To place one,** choose it in the **Components** tab of the left panel, or drag from a port: the components that fit are in the **Components** tab of the window. A plan can't go into another plan, so the tab offers to make a component of it.
 
 **How it behaves:**
 
-- Its inputs are the inner plan's supplies and missing inputs. Its outputs are the inner plan's targets and byproducts.
-- Its machines are sized for each place it is used. The rates of the inner plan's supplies and targets are ignored, but fixed machine counts and set link rates still apply.
-- **Open to edit** opens the inner plan in its own tab, and **← Back to …** returns. A change applies **everywhere** the component is used.
+- Its inputs are its **Input** nodes and what its machines miss. Its outputs are its **Output** nodes and its byproducts.
+- The plan around it decides how much it runs. Its own trial rates are ignored there, but fixed machine counts and set link rates still apply.
+- A change to a component applies **everywhere** it is used.
 - **Unpack here** replaces the node with a copy of its machines, to change them in this place only.
-- Its [notes](Building-a-plan#notes) are those of the inner plan. A ✎ on the node says that there are some: point at it to read them, or select the node to edit them.
+- Its [notes](Building-a-plan#notes) are the same everywhere. A ✎ on the node says that there are some: point at it to read them, or select the node to edit them.
 - A port drawn in red no longer exists in the component. Delete its link.
+
+### Why it doesn't have the machines you simulated
+
+The node shows `27 machines  reference: 9`. The **reference** is what the component needs in its own trial. The first number is what this plan needs, in yellow when it differs. The line below says what decides it, such as *set by the Steel Ingot target, 1/s*. Point at it to see every reason.
+
+To see the details, select the node and click **Open as it runs here**. The component opens with the rates and machines it has in this plan, and *trial: 8* next to each machine whose count differs. **Its own trial** switches to the component alone, and **← Back to …** returns to the plan. In both views, your edits change the component everywhere.
+
+![The component as it runs in the plan](images/component-as-it-runs.png)
+
+### How many copies
+
+Select the node to choose:
+
+| Choice | What it does |
+|---|---|
+| **Adapts** | Each machine as many times as this plan needs |
+| **Whole copies** | The component exactly as simulated, as many times as needed. For a module you build with a blueprint, for example |
+| **Fixed number** | That many copies, never more. When it's too few, the plan slows down, and the node says how many it needs. **Set …** allows them |
 
 ## Factory
 
@@ -61,7 +87,9 @@ In the planner, **changed since** above the plan opens the same comparison.
 
 ### Components in the factory
 
-If a plan is already a component of another line's plan, add it only if you also build it on its own. Otherwise it counts twice.
+Only plans go in the factory. To build a component on its own, use **Component → Create a plan with it**, or choose it in **Add a line…**: the app makes a plan that holds it. Do it only if you build it apart from the lines that already use it. Otherwise it counts twice.
+
+If a plan of yours was both in the factory and inside other plans, it became a component, and its line has a new plan around it, such as *Steel plan*. No figure changes.
 
 ### Load and alerts
 

@@ -21,7 +21,7 @@ Drag the borders between the panels to resize them.
 | **Supply** | Something you already have. Leave it without a limit, or set how much of it the plan [may or must take](Results-and-modes#limits) |
 | **Target** | Something you want. Give it a rate, or ask for [as much as possible or only the surplus](Results-and-modes#limits) |
 | **Trash** | Throws away what is linked into it. **Add trash node** is in the recipe panel |
-| **Component** | Another of your plans, placed as one node (see [Components](Components-and-factory#components)) |
+| **Component** | A part you reuse in several plans, placed as one node (see [Components](Components-and-factory#components)) |
 
 On a recipe node, inputs are on the left and outputs on the right. `13 × MV · 96.15 %` reads: 13 machines at MV, 96 % busy. `1 OC` is one overclock, and `C2` a programmed circuit set to 2. A line such as *needs … (per machine)* lists what the machine keeps, such as a mold. Machine counts are always rounded up.
 
@@ -29,7 +29,7 @@ When you zoom out, nodes only show their product, machine count and tier.
 
 ## Finding a recipe
 
-The left panel has four tabs, each with its own search and its own **Inputs** and **Outputs** filters: **Recipes** for everything, **Power** for [generators](Machines-and-power#generators), **Steam** for boilers and **Plans** for your other plans. In **Recipes**:
+The left panel has four tabs, each with its own search and its own **Inputs** and **Outputs** filters: **Recipes** for everything, **Power** for [generators](Machines-and-power#generators), **Steam** for boilers and **Components** for your components. In **Recipes**:
 
 - **Search** by name or id (`N` jumps to the field), then click an item, a fluid or a machine. For an item or fluid, **Made by** lists the recipes that make it and **Used in** those that use it.
 - **Inputs** and **Outputs** keep the recipes that use or make what you choose, several at once. They work as in [the recipe window](#the-recipe-window), and also without a search.
@@ -55,7 +55,7 @@ Some inputs accept several items, such as any iron dust. The link decides which 
 
 It opens where you let go of the link, and also from the buttons of the side panels.
 
-- **The four tabs** are those of the left panel, for this item or fluid only: every recipe, the generators, the boilers, and your plans that make or use it. The number is how many match your filters. In **Power** and **Steam**, the machine buttons choose the machine that is placed.
+- **The four tabs** are those of the left panel, for this item or fluid only: every recipe, the generators, the boilers, and your components that make or use it. The number is how many match your filters. In **Power** and **Steam**, the machine buttons choose the machine that is placed.
 - **Inputs** and **Outputs** keep the recipes that use or make what you choose. Click a suggestion, or type a few letters and press `Enter`. You can choose several on each side: a recipe must have them all. The number is how many recipes are left. Click a chosen one to remove it.
 - **The machine buttons** keep one machine. The number is how many recipes your filters leave it; a machine with none is dimmed.
 - **Up to** folds the recipes above a tier at the end of the list. It is the plan's **Max unlocked tier**. If every match is above it, the window says so: click the folded line to see them.
@@ -100,9 +100,9 @@ For tiers, coils and the rest, see [Machines and power](Machines-and-power).
 
 Plans open in tabs, above the canvas. Each tab keeps its zoom, its position and its selection, and your tabs are back the next time you start the app.
 
-- `Ctrl+P`, or **+** after the tabs, searches your plans by name or by what they make. The last changed come first. Type a name that doesn't exist yet to start a new plan with it. It also works from the other screens, with the magnifier at the top.
+- `Ctrl+P`, or **+** after the tabs, searches your plans (**P**) and components (**C**) by name or by what they make. The last changed come first. Type a name that doesn't exist yet to start a new plan or component with it. It also works from the other screens, with the magnifier at the top.
 - Choose with the arrow keys and `Enter`, or click.
-- A component opened from a plan has its own tab, which says where it comes from.
+- A component opened from a plan has its own tab, which says where it comes from. It first shows [how it runs in that plan](Components-and-factory#why-it-doesnt-have-the-machines-you-simulated).
 - **×** or a middle click closes a tab. The plan stays in the app, with all your changes.
 
 ### Regions
@@ -115,6 +115,6 @@ Select nodes and press `G` to frame them, or press `G` alone and draw one. Drag 
 
 ### Notes
 
-Write down what a plan is for, or how to build it: click an empty part of the canvas, then type in **Notes** in the details panel. The start of the notes shows under the plan's name in **Plans**.
+Write down what a plan is for, or how to build it: click an empty part of the canvas, then type in **Notes** in the details panel. The start of the notes shows under the plan's name in **Plan → All plans and components…**.
 
 Notes are plain text. They are saved with the plan, in its file and in its share string, and don't change the results.
