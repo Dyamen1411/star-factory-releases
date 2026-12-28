@@ -26,7 +26,7 @@ Cliquez sur **+**, ou appuyez sur `N` ou `Ctrl+N` (seulement `N` dans un navigat
 
 - **Déplacer :** faites glisser un élément ou un dossier sur un dossier. Restez un instant sur un dossier fermé pour l'ouvrir. `Échap` annule. Le dossier d'un élément se change aussi dans ses détails.
 - **Renommer :** double-cliquez sur un dossier, ou appuyez sur `F2`.
-- **Supprimer :** appuyez sur `Suppr`. Si le dossier n'est pas vide, l'application dit d'abord ce qui va remonter dans le dossier au-dessus. Vos plans ne sont jamais supprimés avec lui.
+- **Supprimer :** appuyez sur `Suppr`. Si le dossier n'est pas vide, l'application demande quoi faire. **Delete only the folder** (supprimer seulement le dossier) remonte ce qu'il contient dans le dossier au-dessus. **Delete it with everything in it** (le supprimer avec tout son contenu) supprime aussi les dossiers, les plans et les composants qui s'y trouvent, après avoir dit ce qui les utilise encore. `Ctrl+Z` ramène tout, jusqu'à ce que vous fermiez l'application ou changiez de modpack.
 
 Un élément est dans un seul dossier, ou aucun. Les dossiers n'existent que dans l'application, pas sur votre disque.
 

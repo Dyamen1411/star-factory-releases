@@ -51,6 +51,16 @@ Press `?` in the planner to see this list in the app. On macOS, `Cmd` works in p
 | Drag onto a folder | Move an item or a folder |
 | `Ctrl+Z`, `Ctrl+Shift+Z` | Undo, redo |
 
+## Factory
+
+| Key or mouse | Action |
+|---|---|
+| `N` or `Ctrl+N` | New folder (`N` only in a browser) |
+| `F2` | Rename the folder or line |
+| `Delete` | Delete the folder, or take the line out of the factory |
+| Drag onto a folder | Move a line or a folder |
+| `Ctrl+Z`, `Ctrl+Shift+Z` | Undo, redo what you did to folders, and adding, renaming or removing a line |
+
 ## Files
 
 | Key | Action |
