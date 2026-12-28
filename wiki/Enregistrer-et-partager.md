@@ -6,24 +6,62 @@
 
 L'application garde tous vos plans et composants, et les enregistre au fur et à mesure. L'écran [**Library**](Bibliotheque) les montre tous : cherchez-les, rangez-les dans des dossiers, renommez-les, dupliquez-les ou supprimez-les. Pour en ouvrir un rapidement, faites `Ctrl+P` : voir [Passer d'un plan à l'autre](Construire-un-plan#passer-dun-plan-à-lautre). **Plan → New plan** et **New component** en commencent un vide.
 
-Ces plans sont dans le stockage interne de l'application. Enregistrez les plus importants dans des fichiers pour en garder une copie.
+## Un fichier par modpack
 
-## Fichiers
+Un fichier `.sfmodpack.json` contient tout ce que vous avez fait dans un modpack : plans, composants, dossiers, étiquettes, et les usines avec leurs lignes. Il n'a besoin d'aucun autre fichier : vous pouvez le déplacer, en faire une copie ou l'ouvrir sur un autre ordinateur.
 
-| Dans le menu **Plan** | Effet |
+![Le menu des modpacks](images/modpack-menu.png)
+
+Dans le menu qui porte le nom du modpack, en haut de la fenêtre :
+
+| Commande | Effet |
 |---|---|
-| **Save** (`Ctrl+S`) | Écrit le plan dans un fichier `.sfplan.json`, avec les composants qu'il utilise |
-| **Save as…** (`Ctrl+Maj+S`) | L'écrit dans un autre fichier |
-| **Open a file…** (`Ctrl+O`) | Ajoute le plan d'un fichier à vos plans et l'ouvre |
+| **Save to a file…** (`Ctrl+S`) | Écrit tout le modpack dans un fichier |
+| **Save to another file…** (`Ctrl+Maj+S`) | L'écrit ailleurs, et continue avec ce fichier |
+| **Open a file…** (`Ctrl+O`) | Ouvre un fichier de modpack. Sert aussi à importer un plan ou une usine |
 
-- **Application de bureau :** chaque plan retient son fichier, même après un redémarrage. Enregistrer à nouveau met ce fichier à jour.
-- **Version web :** Chrome et Edge peuvent réécrire le même fichier tant que la page reste ouverte. Firefox télécharge une nouvelle copie à chaque fois.
+- **Application de bureau :** vous ne choisissez le fichier qu'une fois. **Ensuite, chaque changement y est enregistré tout seul**, même après un redémarrage.
+- **Version web :** chaque enregistrement écrit une copie. Enregistrez à nouveau quand vous en voulez une plus récente.
 
-Pour enregistrer toute une usine, voir [Composants et usine](Composants-et-usine#enregistrer-lusine-application-de-bureau).
+Le fichier ne contient ni les recettes, ni les icônes, ni vos recettes favorites. Sur un autre ordinateur, importez aussi les recettes du même modpack.
+
+### En cas de problème avec le fichier
+
+Le haut de la fenêtre l'indique en rouge. Cliquez dessus pour choisir quoi faire. Votre travail reste toujours aussi dans l'application.
+
+- **Le fichier a été modifié en dehors de l'application**, par exemple sur un autre ordinateur qui le partage. L'application demande quelle version garder et montre les différences. Elle n'écrit rien avant votre réponse.
+- **Le fichier a disparu.** Si vous l'avez déplacé, ouvrez-le là où il est. Sinon, écrivez-le à nouveau.
+- **Il ne peut pas être écrit**, par exemple parce que le disque est plein. Le fichier reste tel qu'il était, et l'application réessaie au changement suivant.
+
+Si vous ouvrez un fichier de modpack dont l'application a une autre version, vous choisissez : utiliser le fichier, ou l'ajouter comme un autre modpack.
+
+### Si vos plans avaient leurs propres fichiers
+
+Avant, chaque plan et chaque usine avait son fichier. L'application garde sa propre version de tout, et vous dit une fois quels fichiers contiennent autre chose. Elle ne modifie et ne supprime jamais ces fichiers.
+
+## Donner un plan ou une usine à quelqu'un
+
+| Commande | Fichier |
+|---|---|
+| **Export…** dans le menu **Plan** ou **Component**, ou dans le menu **⋯** de la [bibliothèque](Bibliotheque) | `.sfplan.json` : le plan, avec les composants qu'il utilise |
+| **Export…** dans le menu de l'usine | `.sffactory.json` : les lignes, avec tous les plans qu'elles utilisent |
+
+Pour en importer un, utilisez **Import…** dans les mêmes menus, ou `Ctrl+O` n'importe où. Une usine arrive toujours comme une usine de plus dans le modpack.
+
+Ce que vous importez est copié dans votre modpack. Vous pouvez ensuite déplacer ou supprimer le fichier.
+
+Si vous avez déjà certains de ces plans dans une autre version, l'application pose une seule question pour tous :
+
+![La question quand un plan est déjà là](images/import-question.png)
+
+- **Replace** met la nouvelle version partout où le plan est utilisé. Les lignes construites gardent ce qui se trouve dans votre base, et affichent **Plan changed**.
+- **Keep both** laisse les vôtres tels quels et ajoute la nouvelle version sous un autre nom.
+
+Les fichiers des versions précédentes de l'application peuvent toujours être importés.
 
 ## Partager en texte
 
-**Plan → Copy as text** place tout le plan dans le presse-papiers, sous forme d'un texte qui commence par `SFP1:`. Collez-le dans une discussion : l'autre personne l'ouvre avec **Plan → Paste plan…**. Pour ne partager que quelques machines, [copiez-les](Construire-un-plan#copier-couper-et-coller).
+**Plan → Copy as text** place tout le plan dans le presse-papiers, sous forme d'un texte qui commence par `SFP1:`. Collez-le dans une discussion : l'autre personne l'ouvre avec **Plan → Paste plan…**. Si elle a déjà ce plan, elle a la même question que pour un fichier. Pour ne partager que quelques machines, [copiez-les](Construire-un-plan#copier-couper-et-coller).
 
 Il lui faut les recettes du même modpack.
 

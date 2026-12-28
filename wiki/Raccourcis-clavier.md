@@ -55,9 +55,9 @@ Appuyez sur `?` dans le planificateur pour voir cette liste (en anglais) dans l'
 
 | Touche | Action |
 |---|---|
-| `Ctrl+S` | Enregistrer le plan, ou l'usine sur l'écran **Factory** |
-| `Ctrl+Maj+S` | Enregistrer sous |
+| `Ctrl+S` | Enregistrer le modpack dans son fichier |
+| `Ctrl+Maj+S` | L'enregistrer dans un autre fichier |
 | `Ctrl+P` | Chercher un plan à ouvrir, sur tous les écrans |
-| `Ctrl+O` | Ouvrir un fichier |
+| `Ctrl+O` | Ouvrir un fichier de modpack, ou importer un plan ou une usine |
 
-Sur l'écran **Factory**, ces trois raccourcis ne marchent que dans l'application de bureau.
+Ils marchent sur tous les écrans.

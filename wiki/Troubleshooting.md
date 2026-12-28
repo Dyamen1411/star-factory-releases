@@ -30,12 +30,12 @@
 
 **"The recipe storage could not be opened".** The app's data was usually written by a build with a newer web engine.
 
-1. Save your plans to files.
+1. Save each modpack to a file (`Ctrl+S`).
 2. Close the app and move its data folder somewhere else:
    - Windows: `%LOCALAPPDATA%\io.github.dyamen1411.starfactory`
    - macOS: `~/Library/WebKit/io.github.dyamen1411.starfactory`
    - Linux: `~/.local/share/io.github.dyamen1411.starfactory`
-3. Start the app and import your recipes again.
+3. Start the app, import your recipes again and open the files (`Ctrl+O`).
 
 **An update fails.** Click **Open the download page** and install the new version by hand. Your plans are kept.
 

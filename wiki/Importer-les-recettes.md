@@ -36,7 +36,7 @@ Chaque modpack a ses recettes, ses icônes, ses plans et ses usines. Le premier 
 
 - **En ajouter un :** ouvrez **⚙ → Import recipes…** et importez les fichiers de l'autre pack. L'application demande où les mettre : **Update** met à jour le modpack ouvert, **New modpack** en crée un nouveau. Dans l'application de bureau, choisissez le dossier de l'autre pack avec **Change…**. Chaque modpack garde son propre dossier.
 - **Passer de l'un à l'autre :** cliquez sur le nom en haut et choisissez-en un autre. Votre plan est enregistré, et l'application rouvre le dernier plan ouvert dans ce modpack. Dans la version web, chaque onglet peut avoir un modpack différent.
-- **Rename…** (renommer) et **Delete…** (supprimer) sont dans le même menu. Supprimer un modpack supprime aussi ses plans de l'application, définitivement. L'application vous dit d'abord combien.
+- **Rename…** (renommer) et **Delete…** (supprimer) sont dans le même menu. Supprimer un modpack supprime aussi ses plans de l'application, définitivement. L'application vous dit d'abord combien. [Son fichier](Enregistrer-et-partager#un-fichier-par-modpack) reste sur votre disque.
 
 Si vous utilisiez déjà l'application avant l'arrivée des modpacks, tout ce que vous aviez se trouve dans un seul modpack. Vous pouvez le renommer.
 
