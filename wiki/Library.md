@@ -2,14 +2,14 @@
 
 # Library
 
-The **Library** screen holds every plan (**P**) and component (**C**) of the modpack. Find them, put them away in folders, and see what each one does without opening it.
+The **Library** screen holds every plan (**P**), component (**C**) and [template](Components-and-factory#templates) (**T**) of the modpack. Find them, put them away in folders, and see what each one does without opening it.
 
 ![The library](images/library.png)
 
 ## Finding a plan
 
 - **Search** by name, folder or label.
-- **All**, **Plans** and **Components** keep one kind.
+- **All**, **Plans**, **Components** and **Templates** keep one kind.
 - **Inputs** and **Outputs** keep what takes or makes an item or fluid, with the same filters as for recipes.
 - A folder, on the left, shows what it holds, with the folders in it. **Everything** shows it all.
 - A label, below the folders, keeps the items that have it. Click it again to go back.
@@ -22,7 +22,7 @@ From the planner, **Plan → Show in Library** finds the open plan here.
 
 ## Folders
 
-Press **+**, `N` or `Ctrl+N` (`N` only in a browser) to make a folder, a plan or a component. The folder chosen on the left is proposed as its place.
+Press **+**, `N` or `Ctrl+N` (`N` only in a browser) to make a folder, a plan, a component or a template. A plan can start from a template. The folder chosen on the left is proposed as its place.
 
 - **Move:** drag an item or a folder onto a folder. Rest on a closed folder to open it. `Esc` cancels. You can also change an item's folder in its details.
 - **Rename:** double-click a folder, or press `F2`.
@@ -36,7 +36,7 @@ Write a label in the details of an item and press `Enter`. An item can have seve
 
 ## Actions
 
-The **⋯** button next to **Open** has the actions of the item: **Add to factory…** or **Create a plan with it**, **Make a component**, **Rename** (`F2`), **Duplicate** and **Delete** (`Delete`). A copy goes to the same folder, with the same labels.
+The **⋯** button next to **Open** has the actions of the item: **Add to factory…** or **Create a plan with it**, **Make a component**, **Make a template…**, **Rename** (`F2`), **Duplicate** and **Delete** (`Delete`). A copy goes to the same folder, with the same labels.
 
 If a plan is used in another one or in a factory, the app says where before it deletes it.
 

@@ -20,7 +20,7 @@ A component is a part of a production line that you use in several plans. Build 
 - **Plan → New component** starts an empty one; or
 - **Plan → Make a component** copies the whole plan as a component. The plan stays.
 
-**To place one,** choose it in the **Components** tab of the left panel, or drag from a port: the components that fit are in the **Components** tab of the window. A plan can't go into another plan, so the tab offers to make a component of it.
+**To place one,** choose it in the **Components** tab of the left panel, or drag from a port: the components that fit are in the **Components** tab of the window. A plan can't go into another plan, so the tab offers to make a component of it. Its template can.
 
 **How it behaves:**
 
@@ -48,6 +48,42 @@ Select the node to choose:
 | **Adapts** | Each machine as many times as this plan needs |
 | **Whole copies** | The component exactly as simulated, as many times as needed. For a module you build with a blueprint, for example |
 | **Fixed number** | That many copies, never more. When it's too few, the plan slows down, and the node says how many it needs. **Set …** allows them |
+
+<a name="templates"></a>
+
+## Templates
+
+A template (**T**) is a component or plan made for one material that you can use for others. Build the line of iron ore once, from crushed ore to dust, then use it for copper, gold or tin: the app finds the recipes of each material.
+
+It needs a recipe file that says what things are made of. If the app warns about an **⚠ Old recipe file**, run `/starfactory dump` again.
+
+**To make one,** open a line that works and choose **Make a template…** in its **Component** or **Plan** menu. The app shows what it found: the material that varies, the byproducts that follow it, and what stays the same. If several materials run through the line, choose which one varies. A component or plan that is already used stays as it is, and the template is a copy. You can also start an empty template with **+** in the [Library](Library).
+
+The material you built it with stays as the **example**: you edit and simulate the template with it. The button in the violet bar shows another one. What changes with the material is written in violet.
+
+### Placing a template in a plan
+
+Choose it under **Templates**, in the **Components** tab of the left panel. Templates of components and of plans are both there. The app asks for its materials:
+
+![Choosing the materials of a template](images/template-materials.png)
+
+- **Every step exists** comes first. The others can be used too: what is missing is in red.
+- *1 link cut* means that the byproduct of this material doesn't suit the machine after it. The machine stays, without that link, and the node says why.
+- **Several materials** can share the same machines, each at its own rate. The number of machines comes from the time they all take together.
+- Without a rate, a material runs as much as its links ask for.
+- **Base tier** sets the tier of the machines, here only.
+
+![Iron and copper on the same machines](images/template.png)
+
+The node groups its ports by material. Click the name of a material to fold them into one line; its links stay visible. Select the node to change the rates, or to add or remove a material: the links of the others stay.
+
+A change to the template applies everywhere it is used. **Detach** replaces the node with its own copy of the machines. A template can't be placed inside a template.
+
+### Making a plan from a plan template
+
+**Create a plan from it…**, in the menu of the template, asks for the materials and makes a plan that **follows** it. You can also press **+** in the Library and choose the template under **Start from**, or choose it in **Add a line…** to put the plan in the factory at once.
+
+The plan says which template it follows, and its machines are changed there. **Materials and rates…** changes what it makes, and **Detach** makes it an ordinary plan. When the template changes, the lines you built from its plans show **Plan changed**. A template itself never counts in the factory.
 
 ## Factory
 

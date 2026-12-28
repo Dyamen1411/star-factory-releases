@@ -43,10 +43,10 @@ Avant, chaque plan et chaque usine avait son fichier. L'application garde sa pro
 
 | Commande | Fichier |
 |---|---|
-| **Export…** dans le menu **Plan** ou **Component**, ou dans le menu **⋯** de la [bibliothèque](Bibliotheque) | `.sfplan.json` : le plan, avec les composants qu'il utilise |
+| **Export…** dans le menu **Plan** ou **Component**, ou dans le menu **⋯** de la [bibliothèque](Bibliotheque) | `.sfplan.json` : le plan, le composant ou le template, avec les composants et les templates qu'il utilise |
 | **Export…** dans le menu de l'usine | `.sffactory.json` : les lignes, avec tous les plans qu'elles utilisent |
 
-Pour en importer un, utilisez **Import…** dans les mêmes menus, ou `Ctrl+O` n'importe où. Une usine arrive toujours comme une usine de plus dans le modpack.
+Pour en importer un, utilisez **Import…** dans la bibliothèque ou dans le menu du plan ou de l'usine, **Import from a file…** dans l'onglet **Components**, ou `Ctrl+O` n'importe où. Une usine arrive toujours comme une usine de plus dans le modpack.
 
 Ce que vous importez est copié dans votre modpack. Vous pouvez ensuite déplacer ou supprimer le fichier.
 
