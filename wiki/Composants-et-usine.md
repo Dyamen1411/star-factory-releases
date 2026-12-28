@@ -57,7 +57,7 @@ Un template (**T**) est un composant ou un plan fait pour un matériau, que vous
 
 Il faut un fichier de recettes qui dit de quoi les objets sont faits. Si l'application affiche **⚠ Old recipe file**, relancez `/starfactory dump`.
 
-**Pour en créer un,** ouvrez une ligne qui marche et choisissez **Make a template…** dans son menu **Component** ou **Plan**. L'application montre ce qu'elle a trouvé : le matériau qui varie, les sous-produits qui le suivent, et ce qui reste identique. Si plusieurs matériaux parcourent la ligne, choisissez celui qui varie. Un composant ou un plan déjà utilisé reste tel quel, et le template en est une copie. Vous pouvez aussi commencer un template vide avec **+** dans la [bibliothèque](Bibliotheque).
+**Pour en créer un,** ouvrez une ligne qui marche et choisissez **Make a template…** dans son menu **Component** ou **Plan**. L'application montre ce qu'elle a trouvé : le matériau qui varie, les sous-produits qui le suivent, et ce qui reste identique. S'il y en a plusieurs, choisissez celui qui varie. Une seule recette suffit, comme une centrifugeuse qui décompose une poudre : le matériau de la poudre varie, et ce qui en sort le suit. Un composant ou un plan déjà utilisé reste tel quel, et le template en est une copie. Vous pouvez aussi commencer un template vide avec **+** dans la [bibliothèque](Bibliotheque).
 
 Le matériau avec lequel vous l'avez construit reste l'**exemple** : c'est avec lui que vous modifiez et simulez le template. Le bouton de la barre violette en montre un autre. Ce qui change avec le matériau est écrit en violet.
 
