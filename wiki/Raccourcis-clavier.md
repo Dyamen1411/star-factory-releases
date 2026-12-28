@@ -32,6 +32,7 @@ Appuyez sur `?` dans le planificateur pour voir cette liste (en anglais) dans l'
 | Touche | Action |
 |---|---|
 | `Ctrl+A` | Sélectionner tous les nœuds |
+| `Ctrl+C`, `Ctrl+X`, `Ctrl+V` | Copier, couper, coller les nœuds sélectionnés, aussi dans un autre plan ou une autre fenêtre |
 | `Ctrl+D` | Dupliquer les nœuds sélectionnés |
 | `Suppr` ou `Retour arrière` | Supprimer la sélection |
 | `Ctrl+Z` | Annuler |
@@ -43,6 +44,7 @@ Appuyez sur `?` dans le planificateur pour voir cette liste (en anglais) dans l'
 |---|---|
 | `Ctrl+S` | Enregistrer le plan, ou l'usine sur l'écran **Factory** |
 | `Ctrl+Maj+S` | Enregistrer sous |
+| `Ctrl+P` | Chercher un plan à ouvrir, sur tous les écrans |
 | `Ctrl+O` | Ouvrir un fichier |
 
 Sur l'écran **Factory**, ces trois raccourcis ne marchent que dans l'application de bureau.
