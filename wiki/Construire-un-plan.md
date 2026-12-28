@@ -21,7 +21,7 @@ Tirez les bordures entre les panneaux pour changer leur taille.
 | **Supply** (apport) | Une ressource que vous avez déjà. Laissez-la sans limite, ou réglez combien le plan [peut ou doit en prendre](Lire-le-bilan#limits) |
 | **Target** (objectif) | Ce que vous voulez obtenir. Donnez un débit, ou demandez [le plus possible ou seulement le surplus](Lire-le-bilan#limits) |
 | **Trash** (poubelle) | Jette ce qui y est relié. **Add trash node** est dans le panneau des recettes |
-| **Component** (composant) | Un autre de vos plans, posé comme un seul nœud (voir [Composants](Composants-et-usine#composants)) |
+| **Component** (composant) | Une partie que vous réutilisez dans plusieurs plans, posée comme un seul nœud (voir [Composants](Composants-et-usine#composants)) |
 
 Sur un nœud de recette, les entrées sont à gauche et les sorties à droite. `13 × MV · 96.15 %` se lit : 13 machines en MV, occupées à 96 %. `1 OC` signifie un overclock, et `C2` un circuit programmé réglé sur 2. Une ligne comme *needs … (per machine)* indique ce que la machine garde, par exemple un moule. Le nombre de machines est toujours arrondi au-dessus.
 
@@ -29,7 +29,7 @@ En dézoomant, les nœuds n'affichent plus que leur produit, le nombre de machin
 
 ## Trouver une recette
 
-Le panneau de gauche a quatre onglets, chacun avec sa recherche et ses filtres **Inputs** et **Outputs** : **Recipes** pour tout, **Power** pour les [générateurs](Machines-et-courant#générateurs), **Steam** pour les chaudières et **Plans** pour vos autres plans. Dans **Recipes** :
+Le panneau de gauche a quatre onglets, chacun avec sa recherche et ses filtres **Inputs** et **Outputs** : **Recipes** pour tout, **Power** pour les [générateurs](Machines-et-courant#générateurs), **Steam** pour les chaudières et **Components** pour vos composants. Dans **Recipes** :
 
 - **Cherchez** par nom ou par identifiant (`N` place le curseur dans le champ), puis cliquez sur un objet, un fluide ou une machine. Pour un objet ou un fluide, **Made by** montre les recettes qui le produisent et **Used in** celles qui l'utilisent.
 - **Inputs** (entrées) et **Outputs** (sorties) gardent les recettes qui utilisent ou produisent ce que vous choisissez, plusieurs éléments à la fois. Ils marchent comme dans [la fenêtre des recettes](#la-fenêtre-des-recettes), et aussi sans recherche.
@@ -55,7 +55,7 @@ Certaines entrées acceptent plusieurs objets, par exemple n'importe quelle poud
 
 Elle s'ouvre là où vous lâchez le lien, et aussi depuis les boutons des panneaux.
 
-- **Les quatre onglets** sont ceux du panneau de gauche, pour cet objet ou ce fluide seulement : toutes les recettes, les générateurs, les chaudières, et vos plans qui le produisent ou l'utilisent. Le nombre indique combien correspondent à vos filtres. Dans **Power** et **Steam**, les boutons de machines choisissent celle qui est posée.
+- **Les quatre onglets** sont ceux du panneau de gauche, pour cet objet ou ce fluide seulement : toutes les recettes, les générateurs, les chaudières, et vos composants qui le produisent ou l'utilisent. Le nombre indique combien correspondent à vos filtres. Dans **Power** et **Steam**, les boutons de machines choisissent celle qui est posée.
 - **Inputs** (entrées) et **Outputs** (sorties) gardent les recettes qui utilisent ou produisent ce que vous choisissez. Cliquez sur une suggestion, ou tapez quelques lettres puis `Entrée`. Vous pouvez en choisir plusieurs de chaque côté : une recette doit les avoir toutes. Le nombre est celui des recettes restantes. Cliquez sur un filtre choisi pour l'enlever.
 - **Les boutons de machines** n'en gardent qu'une. Le nombre est celui des recettes que vos filtres lui laissent ; une machine qui n'en a plus est grisée.
 - **Up to** (jusqu'à) replie en fin de liste les recettes au-dessus d'un tier. C'est le **Max unlocked tier** du plan. Si toutes les recettes trouvées sont au-dessus, la fenêtre le dit : cliquez sur la ligne repliée pour les voir.
@@ -100,9 +100,9 @@ Pour les tiers, les bobines et le reste, voir [Machines et courant](Machines-et-
 
 Les plans s'ouvrent dans des onglets, au-dessus du canevas. Chaque onglet garde son zoom, sa position et sa sélection, et vous retrouvez vos onglets au prochain démarrage.
 
-- `Ctrl+P`, ou **+** après les onglets, cherche dans vos plans par nom ou par ce qu'ils produisent. Les derniers modifiés viennent en premier. Tapez un nom qui n'existe pas encore pour commencer un nouveau plan. La recherche s'ouvre aussi depuis les autres écrans, avec la loupe en haut.
+- `Ctrl+P`, ou **+** après les onglets, cherche dans vos plans (**P**) et vos composants (**C**) par nom ou par ce qu'ils produisent. Les derniers modifiés viennent en premier. Tapez un nom qui n'existe pas encore pour commencer un nouveau plan ou un nouveau composant. La recherche s'ouvre aussi depuis les autres écrans, avec la loupe en haut.
 - Choisissez avec les flèches et `Entrée`, ou cliquez.
-- Un composant ouvert depuis un plan a son propre onglet, qui indique d'où il vient.
+- Un composant ouvert depuis un plan a son propre onglet, qui indique d'où il vient. Il montre d'abord [comment il tourne dans ce plan](Composants-et-usine#pourquoi-il-na-pas-les-machines-que-vous-avez-simulées).
 - **×** ou un clic du milieu ferme un onglet. Le plan reste dans l'application, avec toutes vos modifications.
 
 ### Régions
@@ -115,6 +115,6 @@ Sélectionnez des nœuds et appuyez sur `G` pour les encadrer, ou appuyez sur `G
 
 ### Notes
 
-Notez à quoi sert un plan, ou comment le construire : cliquez sur une partie vide du canevas, puis écrivez dans **Notes**, dans le panneau de détails. Le début des notes s'affiche sous le nom du plan dans **Plans**.
+Notez à quoi sert un plan, ou comment le construire : cliquez sur une partie vide du canevas, puis écrivez dans **Notes**, dans le panneau de détails. Le début des notes s'affiche sous le nom du plan dans **Plan → All plans and components…**.
 
 Les notes sont du texte simple. Elles sont enregistrées avec le plan, dans son fichier et dans son texte de partage, et ne changent rien aux résultats.

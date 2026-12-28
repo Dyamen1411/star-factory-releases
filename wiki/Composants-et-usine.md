@@ -4,24 +4,50 @@
 
 ## Composants
 
-Un composant est un de vos plans, posé dans un autre comme un seul nœud. Construisez « Oxygen maker » une fois, puis utilisez-le partout.
+Un composant est une partie d'une ligne de production que vous utilisez dans plusieurs plans. Construisez « Oxygen maker » une fois, puis posez-le comme un seul nœud partout où il vous faut de l'oxygène.
+
+| | Plan (**P**) | Composant (**C**) |
+|---|---|---|
+| Ce que c'est | Une ligne qui atteint des objectifs | Une partie à réutiliser |
+| Ses débits | Ce que vous voulez | Un simple essai, pour le voir tourner |
+| Où il va | Dans l'usine | Dans les plans et les autres composants |
 
 ![Un composant d'oxygène qui alimente un four](images/component.png)
 
-**Pour en ajouter un :**
+**Pour en créer un :**
 
-- choisissez-le dans l'onglet **Plans** du panneau de gauche ; ou
-- tirez depuis un port : les composants adaptés apparaissent dans l'onglet **Plans** de la fenêtre ; ou
-- sélectionnez des machines dans un plan et cliquez sur **Make a component**. Elles passent dans un nouveau plan, et un nœud prend leur place. Les apports et les objectifs restent à l'extérieur.
+- sélectionnez des machines dans un plan et cliquez sur **Make a component** : elles passent dans un nouveau composant, et un nœud prend leur place. Les apports et les objectifs restent à l'extérieur ; ou
+- **Plan → New component** en commence un vide ; ou
+- **Plan → Make a component** copie tout le plan dans un composant. Le plan reste.
+
+**Pour en poser un,** choisissez-le dans l'onglet **Components** du panneau de gauche, ou tirez depuis un port : les composants adaptés sont dans l'onglet **Components** de la fenêtre. Un plan ne va pas dans un autre plan : l'onglet propose donc d'en faire un composant.
 
 **Son fonctionnement :**
 
-- Ses entrées sont les apports et les entrées manquantes du plan intérieur. Ses sorties sont les objectifs et les sous-produits de ce plan.
-- Ses machines sont comptées pour chaque endroit où il sert. Les débits des apports et des objectifs du plan intérieur sont ignorés, mais les nombres de machines fixés et les débits réglés sur les liens s'appliquent toujours.
-- **Open to edit** ouvre le plan intérieur dans son propre onglet, et **← Back to …** revient. Une modification s'applique **partout** où le composant est utilisé.
+- Ses entrées sont ses nœuds **Input** et ce qui manque à ses machines. Ses sorties sont ses nœuds **Output** et ses sous-produits.
+- C'est le plan autour qui décide combien il tourne. Ses débits d'essai y sont ignorés, mais les nombres de machines fixés et les débits réglés sur les liens s'appliquent toujours.
+- Une modification d'un composant s'applique **partout** où il est utilisé.
 - **Unpack here** remplace le nœud par une copie de ses machines, pour ne les modifier qu'à cet endroit.
-- Ses [notes](Construire-un-plan#notes) sont celles du plan intérieur. Un ✎ sur le nœud indique qu'il y en a : passez la souris dessus pour les lire, ou sélectionnez le nœud pour les modifier.
+- Ses [notes](Construire-un-plan#notes) sont les mêmes partout. Un ✎ sur le nœud indique qu'il y en a : passez la souris dessus pour les lire, ou sélectionnez le nœud pour les modifier.
 - Un port dessiné en rouge n'existe plus dans le composant. Supprimez son lien.
+
+### Pourquoi il n'a pas les machines que vous avez simulées
+
+Le nœud affiche `27 machines  reference: 9`. La **référence** (*reference*) est ce que le composant demande dans son propre essai. Le premier nombre est ce que demande ce plan, en jaune s'il est différent. La ligne en dessous dit ce qui en décide, par exemple *set by the Steel Ingot target, 1/s* (fixé par l'objectif de lingots d'acier). Passez la souris dessus pour voir toutes les raisons.
+
+Pour voir les détails, sélectionnez le nœud et cliquez sur **Open as it runs here**. Le composant s'ouvre avec les débits et les machines qu'il a dans ce plan, et *trial: 8* à côté de chaque machine dont le nombre change. **Its own trial** montre le composant seul, et **← Back to …** revient au plan. Dans les deux vues, vos modifications changent le composant partout.
+
+![Le composant comme il tourne dans le plan](images/component-as-it-runs.png)
+
+### Combien de copies
+
+Sélectionnez le nœud pour choisir :
+
+| Choix | Effet |
+|---|---|
+| **Adapts** (s'adapte) | Chaque machine autant de fois que ce plan en a besoin |
+| **Whole copies** (copies entières) | Le composant exactement comme simulé, autant de fois qu'il le faut. Par exemple pour un module que vous posez d'un bloc |
+| **Fixed number** (nombre fixe) | Ce nombre de copies, jamais plus. S'il est trop bas, le plan ralentit et le nœud dit combien il en faudrait. **Set …** les autorise |
 
 <a name="factory"></a>
 
@@ -63,7 +89,9 @@ Dans le planner, **changed since**, au-dessus du plan, ouvre la même comparaiso
 
 ### Composants dans l'usine
 
-Si un plan est déjà un composant du plan d'une autre ligne, ne l'ajoutez que si vous le construisez aussi à part. Sinon, il compte deux fois.
+Seuls les plans vont dans l'usine. Pour construire un composant à part, utilisez **Component → Create a plan with it**, ou choisissez-le dans **Add a line…** : l'application crée un plan qui le contient. Ne le faites que si vous le construisez en plus des lignes qui l'utilisent déjà. Sinon, il compte deux fois.
+
+Si un de vos plans était à la fois dans l'usine et dans d'autres plans, il est devenu un composant, et sa ligne a un nouveau plan autour de lui, par exemple *Steel plan*. Aucun chiffre ne change.
 
 ### Charge et alertes
 

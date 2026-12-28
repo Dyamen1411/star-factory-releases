@@ -4,11 +4,11 @@
 
 ## Les plans gardés dans l'application
 
-L'application garde tous vos plans et les enregistre au fur et à mesure. **Plan → All plans…**, au-dessus du canevas, en donne la liste.
+L'application garde tous vos plans et composants, et les enregistre au fur et à mesure. **Plan → All plans and components…**, au-dessus du canevas, en donne la liste.
 
 ![La liste des plans](images/plans.png)
 
-Vous pouvez y ouvrir, renommer (**Rename**), dupliquer (**Duplicate**) ou supprimer (**Delete**) un plan. La suppression est définitive, même avec `Ctrl+Z`. Pour en ouvrir un rapidement, faites `Ctrl+P` : voir [Passer d'un plan à l'autre](Construire-un-plan#passer-dun-plan-à-lautre). **Plan → New plan** en commence un vide.
+Vous pouvez y ouvrir, renommer (**Rename**), dupliquer (**Duplicate**) ou supprimer (**Delete**) un plan ou un composant. La suppression est définitive, même avec `Ctrl+Z`. Pour en ouvrir un rapidement, faites `Ctrl+P` : voir [Passer d'un plan à l'autre](Construire-un-plan#passer-dun-plan-à-lautre). **Plan → New plan** et **New component** en commencent un vide.
 
 Ces plans sont dans le stockage interne de l'application. Enregistrez les plus importants dans des fichiers pour en garder une copie.
 
