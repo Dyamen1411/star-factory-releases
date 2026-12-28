@@ -71,6 +71,7 @@ Choisissez-le sous **Templates**, dans l'onglet **Components** du panneau de gau
 - *1 link cut* (1 lien coupé) signifie que le sous-produit de ce matériau ne convient pas à la machine suivante. La machine reste, sans ce lien, et le nœud dit pourquoi.
 - **Plusieurs matériaux** peuvent partager les mêmes machines, chacun à son débit. Le nombre de machines vient du temps qu'ils prennent tous ensemble.
 - Sans débit, un matériau tourne autant que ses liens le demandent.
+- **Share** (part) dit comment plusieurs matériaux sans débit se partagent les machines quand une cible prend *as much as possible* (autant que possible). Avec 1 partout, comme au départ, la même quantité de chacun est traitée ; 2 et 1 traitent deux fois plus du premier. Quand l'un vient à manquer, les autres prennent son temps. Videz les parts pour donner les machines à ce qui remplit le plus les cibles, souvent un seul matériau.
 - **Base tier** règle le niveau de tension des machines, ici seulement.
 
 ![Le fer et le cuivre sur les mêmes machines](images/template.png)
