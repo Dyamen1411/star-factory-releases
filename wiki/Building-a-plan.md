@@ -83,9 +83,27 @@ For tiers, coils and the rest, see [Machines and power](Machines-and-power).
 
 ## Arranging the canvas
 
-- **Shift-click** adds a node to the selection, and **Shift-drag** selects a box. You can then move, duplicate (`Ctrl+D`) or delete them together.
+- **Shift-click** adds a node to the selection, and **Shift-drag** selects a box. You can then move, duplicate (`Ctrl+D`), [copy](#copy-cut-and-paste) or delete them together.
 - `L` arranges the plan from left to right. `F` fits it in view.
-- `Ctrl+Z` undoes and `Ctrl+Shift+Z` redoes any change to the open plan. Opening another plan starts a new history.
+- `Ctrl+Z` undoes and `Ctrl+Shift+Z` redoes any change to the open plan. Each open tab keeps its own history until you close it.
+
+### Copy, cut and paste
+
+`Ctrl+C`, `Ctrl+X` and `Ctrl+V`, or the icons above the canvas, take the selected nodes to another place, another plan or a component.
+
+- Machine settings and the links between the copied nodes come along. A region comes too when you select it, or everything in it.
+- They land at the mouse. Without the mouse on the canvas, they land below the rest of the plan.
+- A component stays the same component: a change to it still applies everywhere. It can't be pasted inside itself.
+- The copy is plain text. You can paste it in another window, or send it to someone, who presses `Ctrl+V` in a plan. Components they don't have come with it.
+
+## Moving between plans
+
+Plans open in tabs, above the canvas. Each tab keeps its zoom, its position and its selection, and your tabs are back the next time you start the app.
+
+- `Ctrl+P`, or **+** after the tabs, searches your plans by name or by what they make. The last changed come first. Type a name that doesn't exist yet to start a new plan with it. It also works from the other screens, with the magnifier at the top.
+- Choose with the arrow keys and `Enter`, or click.
+- A component opened from a plan has its own tab, which says where it comes from.
+- **×** or a middle click closes a tab. The plan stays in the app, with all your changes.
 
 ### Regions
 

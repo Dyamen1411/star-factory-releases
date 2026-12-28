@@ -83,9 +83,27 @@ Pour les tiers, les bobines et le reste, voir [Machines et courant](Machines-et-
 
 ## Organiser le canevas
 
-- **Maj + clic** ajoute un nœud à la sélection, et **Maj + glisser** sélectionne un rectangle. Vous pouvez ensuite les déplacer, les dupliquer (`Ctrl+D`) ou les supprimer ensemble.
+- **Maj + clic** ajoute un nœud à la sélection, et **Maj + glisser** sélectionne un rectangle. Vous pouvez ensuite les déplacer, les dupliquer (`Ctrl+D`), les [copier](#copier-couper-et-coller) ou les supprimer ensemble.
 - `L` range le plan de gauche à droite. `F` le cadre dans la vue.
-- `Ctrl+Z` annule et `Ctrl+Maj+Z` rétablit toute modification du plan ouvert. Ouvrir un autre plan repart d'un historique vide.
+- `Ctrl+Z` annule et `Ctrl+Maj+Z` rétablit toute modification du plan ouvert. Chaque onglet garde son historique jusqu'à sa fermeture.
+
+### Copier, couper et coller
+
+`Ctrl+C`, `Ctrl+X` et `Ctrl+V`, ou les icônes au-dessus du canevas, emportent les nœuds sélectionnés à un autre endroit, dans un autre plan ou dans un composant.
+
+- Les réglages des machines et les liens entre les nœuds copiés suivent. Une région suit aussi si vous la sélectionnez, ou si vous sélectionnez tout ce qu'elle contient.
+- Les nœuds arrivent à la souris. Si elle n'est pas sur le canevas, ils arrivent sous le reste du plan.
+- Un composant reste le même composant : une modification s'applique toujours partout. Il ne peut pas être collé dans lui-même.
+- La copie est du simple texte. Vous pouvez la coller dans une autre fenêtre, ou l'envoyer à quelqu'un, qui fait `Ctrl+V` dans un plan. Les composants qui lui manquent viennent avec.
+
+## Passer d'un plan à l'autre
+
+Les plans s'ouvrent dans des onglets, au-dessus du canevas. Chaque onglet garde son zoom, sa position et sa sélection, et vous retrouvez vos onglets au prochain démarrage.
+
+- `Ctrl+P`, ou **+** après les onglets, cherche dans vos plans par nom ou par ce qu'ils produisent. Les derniers modifiés viennent en premier. Tapez un nom qui n'existe pas encore pour commencer un nouveau plan. La recherche s'ouvre aussi depuis les autres écrans, avec la loupe en haut.
+- Choisissez avec les flèches et `Entrée`, ou cliquez.
+- Un composant ouvert depuis un plan a son propre onglet, qui indique d'où il vient.
+- **×** ou un clic du milieu ferme un onglet. Le plan reste dans l'application, avec toutes vos modifications.
 
 ### Régions
 

@@ -54,7 +54,7 @@
 [Ouvrez une issue](https://github.com/Dyamen1411/star-factory-releases/issues/new) avec :
 
 - ce que vous avez fait et ce que vous attendiez ;
-- le plan, avec **File → Copy as text** ;
+- le plan, avec **Plan → Copy as text** ;
 - votre modpack, sa version et celle de l'application.
 
 Les issues sont publiques.

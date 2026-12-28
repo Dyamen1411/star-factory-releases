@@ -18,7 +18,7 @@ A component is one of your plans, placed inside another plan as a single node. B
 
 - Its inputs are the inner plan's supplies and missing inputs. Its outputs are the inner plan's targets and byproducts.
 - Its machines are sized for each place it is used. The rates of the inner plan's supplies and targets are ignored, but fixed machine counts and set link rates still apply.
-- **Open to edit** opens the inner plan, and **← Back to …** returns. A change applies **everywhere** the component is used.
+- **Open to edit** opens the inner plan in its own tab, and **← Back to …** returns. A change applies **everywhere** the component is used.
 - **Unpack here** replaces the node with a copy of its machines, to change them in this place only.
 - Its [notes](Building-a-plan#notes) are those of the inner plan. A ✎ on the node says that there are some: point at it to read them, or select the node to edit them.
 - A port drawn in red no longer exists in the component. Delete its link.
@@ -31,7 +31,7 @@ The **Factory** screen holds what you really built, as **lines**. A line is one 
 
 ### Adding a line
 
-Click **Add a line…**, or **Add to factory…** above a plan. Choose how many identical copies there are, whether they are already built, and how the line runs:
+Click **Add a line…**, or **Plan → Add to factory…** above a plan. Choose how many identical copies there are, whether they are already built, and how the line runs:
 
 | Runs | What it means |
 |---|---|
@@ -39,7 +39,7 @@ Click **Add a line…**, or **Add to factory…** above a plan. Choose how many 
 | **Absorbing** | Processes what the factory sends it, up to what its machines can take. For a dust or ore processing line, for example |
 | **On demand** | Makes what the other lines ask for |
 
-Click a line's name to see its details. **Sets its pace** marks the inputs an absorbing line follows, or the outputs a line on demand answers for.
+Click a line's name to see its details. **Open plan**, at the end of its row, opens its plan as it is now in the planner. **← Back to Factory** then returns to the same place, with your search and the line still selected. **Sets its pace** marks the inputs an absorbing line follows, or the outputs a line on demand answers for.
 
 The same plan can be several lines, each with its own name, settings and notes.
 

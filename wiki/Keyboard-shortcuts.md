@@ -32,6 +32,7 @@ Press `?` in the planner to see this list in the app. On macOS, `Cmd` works in p
 | Key | Action |
 |---|---|
 | `Ctrl+A` | Select all nodes |
+| `Ctrl+C`, `Ctrl+X`, `Ctrl+V` | Copy, cut, paste the selected nodes, also into another plan or window |
 | `Ctrl+D` | Duplicate the selected nodes |
 | `Delete` or `Backspace` | Delete the selection |
 | `Ctrl+Z` | Undo |
@@ -43,6 +44,7 @@ Press `?` in the planner to see this list in the app. On macOS, `Cmd` works in p
 |---|---|
 | `Ctrl+S` | Save the plan, or the factory on the **Factory** screen |
 | `Ctrl+Shift+S` | Save as |
+| `Ctrl+P` | Search a plan to open, on any screen |
 | `Ctrl+O` | Open a file |
 
 On the **Factory** screen, these three only work in the desktop app.

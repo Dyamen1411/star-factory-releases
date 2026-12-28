@@ -18,7 +18,7 @@ Un composant est un de vos plans, posé dans un autre comme un seul nœud. Const
 
 - Ses entrées sont les apports et les entrées manquantes du plan intérieur. Ses sorties sont les objectifs et les sous-produits de ce plan.
 - Ses machines sont comptées pour chaque endroit où il sert. Les débits des apports et des objectifs du plan intérieur sont ignorés, mais les nombres de machines fixés et les débits réglés sur les liens s'appliquent toujours.
-- **Open to edit** ouvre le plan intérieur, et **← Back to …** revient. Une modification s'applique **partout** où le composant est utilisé.
+- **Open to edit** ouvre le plan intérieur dans son propre onglet, et **← Back to …** revient. Une modification s'applique **partout** où le composant est utilisé.
 - **Unpack here** remplace le nœud par une copie de ses machines, pour ne les modifier qu'à cet endroit.
 - Ses [notes](Construire-un-plan#notes) sont celles du plan intérieur. Un ✎ sur le nœud indique qu'il y en a : passez la souris dessus pour les lire, ou sélectionnez le nœud pour les modifier.
 - Un port dessiné en rouge n'existe plus dans le composant. Supprimez son lien.
@@ -33,7 +33,7 @@ L'écran **Factory** contient ce que vous avez vraiment construit, sous forme de
 
 ### Ajouter une ligne
 
-Cliquez sur **Add a line…**, ou sur **Add to factory…** au-dessus d'un plan. Choisissez combien il y a d'exemplaires identiques, s'ils sont déjà construits, et comment la ligne tourne :
+Cliquez sur **Add a line…**, ou sur **Plan → Add to factory…** au-dessus d'un plan. Choisissez combien il y a d'exemplaires identiques, s'ils sont déjà construits, et comment la ligne tourne :
 
 | Runs | Signification |
 |---|---|
@@ -41,7 +41,7 @@ Cliquez sur **Add a line…**, ou sur **Add to factory…** au-dessus d'un plan.
 | **Absorbing** (absorbe) | Traite ce que l'usine lui envoie, dans la limite de ses machines. Par exemple pour une ligne de traitement de poudres ou de minerais |
 | **On demand** (à la demande) | Produit ce que les autres lignes demandent |
 
-Cliquez sur le nom d'une ligne pour voir ses détails. **Sets its pace** marque les entrées que suit une ligne qui absorbe, ou les sorties auxquelles répond une ligne à la demande.
+Cliquez sur le nom d'une ligne pour voir ses détails. **Open plan**, au bout de sa rangée, ouvre dans le planner son plan tel qu'il est maintenant. **← Back to Factory** ramène ensuite au même endroit, avec votre recherche et la ligne toujours sélectionnée. **Sets its pace** marque les entrées que suit une ligne qui absorbe, ou les sorties auxquelles répond une ligne à la demande.
 
 Un même plan peut servir à plusieurs lignes, chacune avec son nom, ses réglages et ses notes.
 
