@@ -42,6 +42,7 @@ Loops work too, such as a solvent that comes back to the start of the line.
 - **Solved:** everything works out.
 - **… missing:** some inputs come from nowhere. Click to list them.
 - **… not met · Why?:** a rate or machine count you set is impossible. See below.
+- **Not solved:** the plan could not be worked out, or took more than 5 seconds. The figures on screen are the ones from before your last change; hover over the message to see why.
 
 **Rate** switches between seconds, minutes and hours, and **Energy** between EU, RF and FE.
 
