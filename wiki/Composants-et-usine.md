@@ -59,7 +59,7 @@ L'écran **Factory** contient ce que vous avez vraiment construit, sous forme de
 
 ### Ajouter une ligne
 
-Cliquez sur **Add a line…**, ou sur **Plan → Add to factory…** au-dessus d'un plan. Choisissez combien il y a d'exemplaires identiques, s'ils sont déjà construits, et comment la ligne tourne :
+Cliquez sur **Add a line…** et choisissez un plan : cherchez-le par nom, dossier ou label, ou filtrez par ce qu'il consomme et produit. **Plan → Add to factory…**, au-dessus d'un plan, ajoute celui-là. Choisissez combien il y a d'exemplaires identiques, s'ils sont déjà construits, et comment la ligne tourne :
 
 | Runs | Signification |
 |---|---|
@@ -89,7 +89,7 @@ Dans le planner, **changed since**, au-dessus du plan, ouvre la même comparaiso
 
 ### Composants dans l'usine
 
-Seuls les plans vont dans l'usine. Pour construire un composant à part, utilisez **Component → Create a plan with it**, ou choisissez-le dans **Add a line…** : l'application crée un plan qui le contient. Ne le faites que si vous le construisez en plus des lignes qui l'utilisent déjà. Sinon, il compte deux fois.
+Seuls les plans vont dans l'usine. Pour construire un composant à part, utilisez **Component → Create a plan with it**, ou cherchez-le dans **Add a line…** : l'application crée un plan qui le contient. Ne le faites que si vous le construisez en plus des lignes qui l'utilisent déjà. Sinon, il compte deux fois.
 
 Si un de vos plans était à la fois dans l'usine et dans d'autres plans, il est devenu un composant, et sa ligne a un nouveau plan autour de lui, par exemple *Steel plan*. Aucun chiffre ne change.
 

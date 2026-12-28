@@ -57,7 +57,7 @@ The **Factory** screen holds what you really built, as **lines**. A line is one 
 
 ### Adding a line
 
-Click **Add a line…**, or **Plan → Add to factory…** above a plan. Choose how many identical copies there are, whether they are already built, and how the line runs:
+Click **Add a line…** and choose a plan: search it by name, folder or label, or filter by what it takes and makes. **Plan → Add to factory…**, above a plan, adds that one. Choose how many identical copies there are, whether they are already built, and how the line runs:
 
 | Runs | What it means |
 |---|---|
@@ -87,7 +87,7 @@ In the planner, **changed since** above the plan opens the same comparison.
 
 ### Components in the factory
 
-Only plans go in the factory. To build a component on its own, use **Component → Create a plan with it**, or choose it in **Add a line…**: the app makes a plan that holds it. Do it only if you build it apart from the lines that already use it. Otherwise it counts twice.
+Only plans go in the factory. To build a component on its own, use **Component → Create a plan with it**, or search it in **Add a line…**: the app makes a plan that holds it. Do it only if you build it apart from the lines that already use it. Otherwise it counts twice.
 
 If a plan of yours was both in the factory and inside other plans, it became a component, and its line has a new plan around it, such as *Steel plan*. No figure changes.
 
