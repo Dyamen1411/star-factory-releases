@@ -41,6 +41,7 @@ Les boucles fonctionnent aussi, par exemple un solvant qui revient au début de 
 - **Solved :** tout fonctionne.
 - **… missing :** des entrées ne viennent de nulle part. Cliquez pour les voir.
 - **… not met · Why? :** un débit ou un nombre de machines que vous avez réglé est impossible. Voir plus bas.
+- **Not solved :** le plan n'a pas pu être calculé, ou demandait plus de 5 secondes. Les chiffres affichés sont ceux d'avant votre dernière modification ; survolez le message pour savoir pourquoi.
 
 **Rate** choisit entre secondes, minutes et heures, et **Energy** entre EU, RF et FE.
 
