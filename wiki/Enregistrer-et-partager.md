@@ -8,7 +8,7 @@ L'application garde tous vos plans et composants, et les enregistre au fur et à
 
 ## Un fichier par modpack
 
-Un fichier `.sfmodpack.json` contient tout ce que vous avez fait dans un modpack : plans, composants, dossiers, étiquettes, et les usines avec leurs lignes. Il n'a besoin d'aucun autre fichier : vous pouvez le déplacer, en faire une copie ou l'ouvrir sur un autre ordinateur.
+Un fichier `.sfmodpack` contient tout ce que vous avez fait dans un modpack : plans, composants, dossiers, étiquettes, et les usines avec leurs lignes. Il n'a besoin d'aucun autre fichier : vous pouvez le déplacer, en faire une copie ou l'ouvrir sur un autre ordinateur.
 
 ![Le menu des modpacks](images/modpack-menu.png)
 
@@ -18,6 +18,7 @@ Dans le menu qui porte le nom du modpack, en haut de la fenêtre :
 |---|---|
 | **Save to a file…** (`Ctrl+S`) | Écrit tout le modpack dans un fichier |
 | **Save to another file…** (`Ctrl+Maj+S`) | L'écrit ailleurs, et continue avec ce fichier |
+| **Export as JSON…** | Écrit une copie en texte lisible, bien plus lourde, pour d'autres outils |
 | **Open a file…** (`Ctrl+O`) | Ouvre un fichier de modpack. Sert aussi à importer un plan ou une usine |
 
 - **Application de bureau :** vous ne choisissez le fichier qu'une fois. **Ensuite, chaque changement y est enregistré tout seul**, même après un redémarrage.
@@ -35,6 +36,10 @@ Le haut de la fenêtre l'indique en rouge. Cliquez dessus pour choisir quoi fair
 
 Si vous ouvrez un fichier de modpack dont l'application a une autre version, vous choisissez : utiliser le fichier, ou l'ajouter comme un autre modpack.
 
+### Si votre fichier se termine par `.sfmodpack.json`
+
+Il vient d'une version précédente de l'application. L'application de bureau continue dans un nouveau fichier `.sfmodpack`, bien plus léger, juste à côté. L'ancien fichier reste tel quel et sert de sauvegarde ; vous pouvez le supprimer quand vous voulez. Si vous partagez ce fichier entre plusieurs ordinateurs, mettez l'application à jour sur chacun : les versions précédentes ne lisent pas les nouveaux fichiers.
+
 ### Si vos plans avaient leurs propres fichiers
 
 Avant, chaque plan et chaque usine avait son fichier. L'application garde sa propre version de tout, et vous dit une fois quels fichiers contiennent autre chose. Elle ne modifie et ne supprime jamais ces fichiers.
@@ -43,8 +48,10 @@ Avant, chaque plan et chaque usine avait son fichier. L'application garde sa pro
 
 | Commande | Fichier |
 |---|---|
-| **Export…** dans le menu **Plan** ou **Component**, ou dans le menu **⋯** de la [bibliothèque](Bibliotheque) | `.sfplan.json` : le plan, le composant ou le template, avec les composants et les templates qu'il utilise |
-| **Export…** dans le menu de l'usine | `.sffactory.json` : les lignes, avec tous les plans qu'elles utilisent |
+| **Export…** dans le menu **Plan** ou **Component**, ou dans le menu **⋯** de la [bibliothèque](Bibliotheque) | `.sfplan` : le plan, le composant ou le template, avec les composants et les templates qu'il utilise |
+| **Export…** dans le menu de l'usine | `.sffactory` : les lignes, avec tous les plans qu'elles utilisent |
+
+**Export as JSON…**, juste en dessous, écrit la même chose en texte lisible. Choisissez-le pour d'autres outils, ou pour quelqu'un dont l'application n'est pas à jour.
 
 Pour en importer un, utilisez **Import…** dans la bibliothèque ou dans le menu du plan ou de l'usine, **Import from a file…** dans l'onglet **Components**, ou `Ctrl+O` n'importe où. Une usine arrive toujours comme une usine de plus dans le modpack.
 

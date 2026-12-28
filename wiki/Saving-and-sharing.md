@@ -8,7 +8,7 @@ The app keeps every plan and component, and saves them as you work. The [**Libra
 
 ## One file per modpack
 
-A `.sfmodpack.json` file holds everything you made in a modpack: plans, components, folders, labels, and the factories with their lines. It needs no other file, so you can move it, back it up or open it on another computer.
+A `.sfmodpack` file holds everything you made in a modpack: plans, components, folders, labels, and the factories with their lines. It needs no other file, so you can move it, back it up or open it on another computer.
 
 ![The menu of the modpacks](images/modpack-menu.png)
 
@@ -18,6 +18,7 @@ In the menu with the name of the modpack, at the top of the window:
 |---|---|
 | **Save to a file…** (`Ctrl+S`) | Writes the whole modpack to a file |
 | **Save to another file…** (`Ctrl+Shift+S`) | Writes it elsewhere, and goes on with that file |
+| **Export as JSON…** | Writes a copy as readable text, much bigger, for other tools |
 | **Open a file…** (`Ctrl+O`) | Opens a modpack file. It also brings in a plan or a factory |
 
 - **Desktop app:** you only choose the file once. **From then on, every change is saved to it by itself**, even after a restart.
@@ -35,6 +36,10 @@ The top of the window shows it in red. Click it to choose what to do. Your work 
 
 When you open a modpack file and the app has another version of that modpack, you choose: use the file, or add it as another modpack.
 
+### If your file ends in `.sfmodpack.json`
+
+It comes from an earlier version of the app. The desktop app goes on in a new `.sfmodpack` file, much smaller, right next to it. The old file stays as it is, as a backup; you can delete it whenever you want. If several computers share this file, update the app on each of them: earlier versions can't read the new files.
+
 ### If your plans had files of their own
 
 Before, each plan and each factory had its own file. The app keeps its own version of everything, and tells you once which files say something else. It never changes or deletes these files.
@@ -43,8 +48,10 @@ Before, each plan and each factory had its own file. The app keeps its own versi
 
 | Command | File |
 |---|---|
-| **Export…** in the **Plan** or **Component** menu, or in the **⋯** menu of the [Library](Library) | `.sfplan.json`: the plan, component or template, with the components and templates it uses |
-| **Export…** in the menu of the factory | `.sffactory.json`: the lines, with every plan they use |
+| **Export…** in the **Plan** or **Component** menu, or in the **⋯** menu of the [Library](Library) | `.sfplan`: the plan, component or template, with the components and templates it uses |
+| **Export…** in the menu of the factory | `.sffactory`: the lines, with every plan they use |
+
+**Export as JSON…**, right below, writes the same as readable text. Use it for other tools, or for someone whose app isn't up to date.
 
 To bring one in, use **Import…** in the Library or in the menu of the plan or factory, **Import from a file…** in the **Components** tab, or `Ctrl+O` anywhere. A factory always comes in as another factory of the modpack.
 
