@@ -8,8 +8,8 @@ Ce plan produit 0,5 lingot d'acier par seconde. Les chiffres viennent de [sample
 
 1. Ouvrez **Planner**.
 2. Dans le panneau de gauche, cherchez `steel` et cliquez sur **Steel Ingot**.
-3. Cliquez sur **+ Target**. Un nœud objectif apparaît, avec le curseur dans son champ de débit à droite.
-4. Tapez `0.5` et appuyez sur Entrée.
+3. Cliquez sur **+ Target**. Un nœud objectif apparaît. Il prend le plus possible tant que vous ne choisissez pas de débit.
+4. Dans le panneau de droite, choisissez **At least**, tapez `0.5` comme débit et appuyez sur Entrée.
 
 ## 2. Ajouter la machine
 
@@ -38,7 +38,7 @@ Les électrolyseurs font aussi 200 mB/s d'hydrogène. Dans l'onglet **Outputs**,
 
 ## 6. Ranger et lire le résultat
 
-Appuyez sur `L` pour ranger les nœuds.
+Appuyez sur `L` pour ranger les nœuds. Les apports et les objectifs s'alignent sur les ports auxquels ils sont reliés.
 
 ![Le plan terminé](images/planner.png)
 

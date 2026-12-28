@@ -8,8 +8,8 @@ This plan makes 0.5 steel ingots per second. The numbers below come from [sample
 
 1. Open **Planner**.
 2. In the left panel, search for `steel` and click **Steel Ingot**.
-3. Click **+ Target**. A target node appears, with the cursor in its rate field on the right.
-4. Type `0.5` and press Enter.
+3. Click **+ Target**. A target node appears. It takes as much as possible until you choose a rate.
+4. In the panel on the right, choose **At least**, type `0.5` as the rate and press Enter.
 
 ## 2. Add the machine
 
@@ -38,7 +38,7 @@ The electrolyzers also make 200 mB/s of hydrogen. In the **Outputs** tab, click 
 
 ## 6. Tidy up and read the result
 
-Press `L` to arrange the nodes.
+Press `L` to arrange the nodes. Supplies and targets line up with the ports they are linked to.
 
 ![The finished plan](images/planner.png)
 

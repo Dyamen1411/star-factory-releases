@@ -21,7 +21,7 @@ Appuyez sur `?` dans le planificateur pour voir cette liste (en anglais) dans l'
 | Molette | Zoomer |
 | Glisser le fond | Se déplacer |
 | `F` | Cadrer le plan dans la vue |
-| `L` | Ranger le plan |
+| `L` | Ranger le plan : les lignes sans lien entre elles forment des blocs séparés, côte à côte quand il y en a beaucoup |
 | `Ctrl` en lâchant un lien | Ajouter la recette préférée, ou la seule possible, sans ouvrir la fenêtre |
 | Maj + clic | Ajouter un nœud à la sélection |
 | Maj + glisser | Sélectionner un rectangle |
