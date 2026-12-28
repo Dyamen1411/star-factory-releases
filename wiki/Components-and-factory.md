@@ -155,10 +155,6 @@ To use a line elsewhere, open its details and click **To another factory…**. *
 
 The plans you had ticked become lines, each built once at a fixed rate. What their supplies brought and no ticked plan made is marked **Never runs out**. Untick it in **Resources** for what your factory should make.
 
-### Saving the factory (desktop app)
+### Saving and sharing the factory
 
-**Save…** (`Ctrl+S` on this screen) writes the lines, their settings and the plans as you built them to a `.sffactory.json` file, and saves the plans too. Each goes to its own file, or next to the factory if it has none yet.
-
-You only save once. **From then on, every change is written by itself**, to the factory's file and to the files of the plans its lines use. If a file can't be written, the screen says so. Your changes stay in the app, which tries again on the next change. Changes made to these files outside the app are overwritten.
-
-**Open…** opens a factory file in the factory it was saved from, or in a new one. To move or share the factory, keep its plans in the same folder and copy the whole folder. Files from older versions still open.
+Your factories are saved with the rest of the modpack, in [one file](Saving-and-sharing#one-file-per-modpack). To give one to someone, use **Export…** in the menu of the factory: see [Giving a plan or a factory to someone](Saving-and-sharing#giving-a-plan-or-a-factory-to-someone).

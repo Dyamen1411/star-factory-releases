@@ -55,9 +55,9 @@ Press `?` in the planner to see this list in the app. On macOS, `Cmd` works in p
 
 | Key | Action |
 |---|---|
-| `Ctrl+S` | Save the plan, or the factory on the **Factory** screen |
-| `Ctrl+Shift+S` | Save as |
+| `Ctrl+S` | Save the modpack to its file |
+| `Ctrl+Shift+S` | Save it to another file |
 | `Ctrl+P` | Search a plan to open, on any screen |
-| `Ctrl+O` | Open a file |
+| `Ctrl+O` | Open a modpack file, or bring in a plan or a factory |
 
-On the **Factory** screen, these three only work in the desktop app.
+These work on every screen.

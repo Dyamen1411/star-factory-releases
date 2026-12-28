@@ -36,7 +36,7 @@ Each modpack has its own recipes, icons, plans and factories. The first import c
 
 - **Add one:** open **⚙ → Import recipes…** and import the other pack's files. The app asks where they go: **Update** the open modpack, or **New modpack**. In the desktop app, use **Change…** to choose the other pack's folder. Each modpack keeps its own folder.
 - **Switch:** click the name at the top and pick another. Your plan is saved, and the app reopens the plan you last had open there. In the web version, each browser tab can have a different modpack open.
-- **Rename…** and **Delete…** are in the same menu. Deleting a modpack also deletes its plans from the app for good. The app tells you how many first.
+- **Rename…** and **Delete…** are in the same menu. Deleting a modpack also deletes its plans from the app for good. The app tells you how many first. [Its file](Saving-and-sharing#one-file-per-modpack) stays on your disk.
 
 If you used the app before it had modpacks, everything you had is in one modpack. Rename it if you like.
 

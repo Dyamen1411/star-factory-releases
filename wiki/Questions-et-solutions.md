@@ -30,12 +30,12 @@
 
 **« The recipe storage could not be opened ».** Les données ont en général été écrites par une version dotée d'un moteur web plus récent.
 
-1. Enregistrez vos plans dans des fichiers.
+1. Enregistrez chaque modpack dans un fichier (`Ctrl+S`).
 2. Fermez l'application et déplacez son dossier de données :
    - Windows : `%LOCALAPPDATA%\io.github.dyamen1411.starfactory`
    - macOS : `~/Library/WebKit/io.github.dyamen1411.starfactory`
    - Linux : `~/.local/share/io.github.dyamen1411.starfactory`
-3. Relancez l'application et réimportez vos recettes.
+3. Relancez l'application, réimportez vos recettes et ouvrez les fichiers (`Ctrl+O`).
 
 **Une mise à jour échoue.** Cliquez sur **Open the download page** et installez la nouvelle version à la main. Vos plans sont conservés.
 

@@ -6,24 +6,62 @@
 
 The app keeps every plan and component, and saves them as you work. The [**Library**](Library) screen shows them all: search them, put them in folders, rename, duplicate or delete them. To open one quickly, press `Ctrl+P`: see [Moving between plans](Building-a-plan#moving-between-plans). **Plan → New plan** and **New component** start an empty one.
 
-These plans live in the app's own storage. Save the important ones to files as a backup.
+## One file per modpack
 
-## Files
+A `.sfmodpack.json` file holds everything you made in a modpack: plans, components, folders, labels, and the factories with their lines. It needs no other file, so you can move it, back it up or open it on another computer.
 
-| In the **Plan** menu | What it does |
+![The menu of the modpacks](images/modpack-menu.png)
+
+In the menu with the name of the modpack, at the top of the window:
+
+| Command | What it does |
 |---|---|
-| **Save** (`Ctrl+S`) | Writes the plan to a `.sfplan.json` file, with the components it uses |
-| **Save as…** (`Ctrl+Shift+S`) | Writes it to another file |
-| **Open a file…** (`Ctrl+O`) | Adds a plan file to your plans and opens it |
+| **Save to a file…** (`Ctrl+S`) | Writes the whole modpack to a file |
+| **Save to another file…** (`Ctrl+Shift+S`) | Writes it elsewhere, and goes on with that file |
+| **Open a file…** (`Ctrl+O`) | Opens a modpack file. It also brings in a plan or a factory |
 
-- **Desktop app:** each plan remembers its file, even after a restart. Saving again updates that file.
-- **Web version:** Chrome and Edge can write to the same file again while the page stays open. Firefox downloads a new copy each time.
+- **Desktop app:** you only choose the file once. **From then on, every change is saved to it by itself**, even after a restart.
+- **Web version:** each save writes a copy. Save again when you want a newer one.
 
-To save a whole factory, see [Components and factory](Components-and-factory#saving-the-factory-desktop-app).
+The file doesn't have the recipes, the icons or your starred recipes. On another computer, import the recipes of the same modpack too.
+
+### When something goes wrong with the file
+
+The top of the window shows it in red. Click it to choose what to do. Your work is always kept in the app too.
+
+- **The file was changed outside the app**, for example on another computer that shares it. The app asks which version to keep, and shows what differs. It writes nothing until you answer.
+- **The file is gone.** If you moved it, open it where it is now. Otherwise, write it again.
+- **It can't be written**, because the disk is full for example. The file stays as it was, and the app tries again at the next change.
+
+When you open a modpack file and the app has another version of that modpack, you choose: use the file, or add it as another modpack.
+
+### If your plans had files of their own
+
+Before, each plan and each factory had its own file. The app keeps its own version of everything, and tells you once which files say something else. It never changes or deletes these files.
+
+## Giving a plan or a factory to someone
+
+| Command | File |
+|---|---|
+| **Export…** in the **Plan** or **Component** menu, or in the **⋯** menu of the [Library](Library) | `.sfplan.json`: the plan, with the components it uses |
+| **Export…** in the menu of the factory | `.sffactory.json`: the lines, with every plan they use |
+
+To bring one in, use **Import…** in the same menus, or `Ctrl+O` anywhere. A factory always comes in as another factory of the modpack.
+
+What you bring in is copied into your modpack. You can then move or delete the file.
+
+If you already have some of these plans in another version, the app asks once for all of them:
+
+![The question when a plan is there already](images/import-question.png)
+
+- **Replace** puts the new version everywhere the plan is used. The lines you built keep what stands in your base, and show **Plan changed**.
+- **Keep both** leaves yours alone and adds the new version under another name.
+
+Files from older versions of the app can still be brought in.
 
 ## Sharing as text
 
-**Plan → Copy as text** puts the whole plan in your clipboard as text that starts with `SFP1:`. Paste it in a chat, and the other person opens it with **Plan → Paste plan…**. To share only some machines, [copy them](Building-a-plan#copy-cut-and-paste).
+**Plan → Copy as text** puts the whole plan in your clipboard as text that starts with `SFP1:`. Paste it in a chat, and the other person opens it with **Plan → Paste plan…**. If they have the plan already, they get the same question as for a file. To share only some machines, [copy them](Building-a-plan#copy-cut-and-paste).
 
 They need the recipes of the same modpack.
 
