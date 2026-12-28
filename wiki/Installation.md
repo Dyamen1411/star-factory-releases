@@ -14,6 +14,8 @@ Download the file for your system from the [latest release](https://github.com/D
 
 The AppImage is much larger than the `.deb` because it brings its own web engine.
 
+Some versions have no macOS file. Their page then links to the last version that has one.
+
 ## Warning at first launch
 
 The apps are not code-signed, so Windows and macOS show a warning the first time.

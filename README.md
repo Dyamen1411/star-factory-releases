@@ -23,7 +23,7 @@
 | System | File in the [latest release](https://github.com/Dyamen1411/star-factory-releases/releases/latest) | What to do |
 |---|---|---|
 | Windows | `Star.Factory_…_x64-setup.exe` | Run it. `…-windows-portable.exe` runs without installing |
-| macOS | `Star.Factory_…_universal.dmg` | Drag the app to Applications |
+| macOS | `Star.Factory_…_universal.dmg` | Drag the app to Applications. If the file isn't there, the page links to the last version that has it |
 | Linux | `Star.Factory_…_amd64.AppImage` | Make it executable, then run it. Or install the `.deb` |
 
 The apps are not code-signed, so the first launch shows a warning:

@@ -14,6 +14,8 @@ Téléchargez le fichier de votre système depuis la [dernière version](https:/
 
 L'AppImage est bien plus lourde que le `.deb`, car elle contient son propre moteur web.
 
+Certaines versions n'ont pas de fichier pour macOS. Leur page donne alors le lien de la dernière version qui en a un.
+
 ## Avertissement au premier lancement
 
 Les applications ne sont pas signées. Windows et macOS affichent donc un avertissement la première fois.

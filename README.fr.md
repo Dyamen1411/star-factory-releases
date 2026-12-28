@@ -25,7 +25,7 @@ L'interface de l'application est en anglais. Le wiki est en français et en angl
 | Système | Fichier dans la [dernière version](https://github.com/Dyamen1411/star-factory-releases/releases/latest) | Quoi faire |
 |---|---|---|
 | Windows | `Star.Factory_…_x64-setup.exe` | Le lancer. `…-windows-portable.exe` marche sans installation |
-| macOS | `Star.Factory_…_universal.dmg` | Glisser l'application dans Applications |
+| macOS | `Star.Factory_…_universal.dmg` | Glisser l'application dans Applications. Si le fichier n'y est pas, la page donne le lien de la dernière version qui l'a |
 | Linux | `Star.Factory_…_amd64.AppImage` | Le rendre exécutable, puis le lancer. Ou installer le `.deb` |
 
 Les applications ne sont pas signées. Un avertissement s'affiche donc au premier lancement :
