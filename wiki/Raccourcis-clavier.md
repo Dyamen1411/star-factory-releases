@@ -51,6 +51,16 @@ Appuyez sur `?` dans le planificateur pour voir cette liste (en anglais) dans l'
 | Glisser sur un dossier | Déplacer un élément ou un dossier |
 | `Ctrl+Z`, `Ctrl+Maj+Z` | Annuler, rétablir |
 
+## Usine
+
+| Touche ou souris | Action |
+|---|---|
+| `N` ou `Ctrl+N` | Nouveau dossier (seulement `N` dans un navigateur) |
+| `F2` | Renommer le dossier ou la ligne |
+| `Suppr` | Supprimer le dossier, ou retirer la ligne de l'usine |
+| Glisser sur un dossier | Déplacer une ligne ou un dossier |
+| `Ctrl+Z`, `Ctrl+Maj+Z` | Annuler, rétablir ce que vous avez fait aux dossiers, et l'ajout, le renommage ou le retrait d'une ligne |
+
 ## Fichiers
 
 | Touche | Action |

@@ -112,6 +112,20 @@ In the picture, *Ore crushing* gets 11 items per second and can take 5, and *Ste
 
 Click a box to see its details and only its own arrows. Drag the background to move, use the wheel to zoom, and **Fit** to see everything. A search dims the lines that don't match.
 
+### Folders in the factory
+
+The panel on the left puts the lines of a factory away in folders, as in the [library](Library). Each factory has its own. They only sort the lines, and change nothing in how these run.
+
+![The resources of one folder of a factory](images/factory-folders.png)
+
+- **Make one** with **+** or `N`, then drag lines onto it, from the list or the map. You can also change the folder of a line in its details, or choose it in **Add a line…**.
+- **Click a folder** to see only its lines: alerts, list, map, resources, power and build list. **Whole factory** shows everything again.
+- **Problems** in other folders are counted at the top, such as *2 elsewhere*: click it to see them all. A red **!** marks the folders that hold one. The **Factory** tab always counts the whole factory.
+- In **Resources**, **from elsewhere in the factory** is what the folder needs and other lines make. It isn't missing.
+- **Rename** a folder or the selected line with `F2`, and delete it with `Delete`. A folder that isn't empty can be deleted alone, and its lines move to the folder above, or with everything in it: its lines then leave the factory, and their plans stay in the library. `Ctrl+Z` undoes all this, and also brings back a line you removed.
+
+The arrow at the top of the panel hides it, to leave more room. **Folders** brings it back.
+
 ### Resources
 
 For each resource, the table shows what is **made**, what is **used** and the **balance**:

@@ -26,7 +26,7 @@ Press **+**, `N` or `Ctrl+N` (`N` only in a browser) to make a folder, a plan or
 
 - **Move:** drag an item or a folder onto a folder. Rest on a closed folder to open it. `Esc` cancels. You can also change an item's folder in its details.
 - **Rename:** double-click a folder, or press `F2`.
-- **Delete:** press `Delete`. If the folder isn't empty, the app first says what will move to the folder above. Your plans are never deleted with it.
+- **Delete:** press `Delete`. If the folder isn't empty, the app asks what to do. **Delete only the folder** moves what it holds to the folder above. **Delete it with everything in it** also deletes the folders, plans and components inside, after telling what still uses them. `Ctrl+Z` brings it all back, until you close the app or switch modpacks.
 
 An item is in one folder, or none. Folders exist in the app only, not on your disk.
 

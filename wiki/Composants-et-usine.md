@@ -114,6 +114,20 @@ Sur l'image, *Ore crushing* reçoit 11 items par seconde et peut en traiter 5, e
 
 Cliquez sur une boîte pour voir ses détails et seulement ses propres flèches. Faites glisser le fond pour vous déplacer, utilisez la molette pour zoomer, et **Fit** pour tout voir. Une recherche estompe les lignes qui ne correspondent pas.
 
+### Dossiers dans l'usine
+
+Le panneau de gauche range les lignes d'une usine dans des dossiers, comme dans la [bibliothèque](Bibliotheque). Chaque usine a les siens. Ils ne font que trier les lignes, et ne changent rien à leur fonctionnement.
+
+![Les ressources d'un dossier de l'usine](images/factory-folders.png)
+
+- **Créez-en un** avec **+** ou `N`, puis faites glisser des lignes dessus, depuis la liste ou la carte. Vous pouvez aussi changer le dossier d'une ligne dans ses détails, ou le choisir dans **Add a line…**.
+- **Cliquez sur un dossier** pour ne voir que ses lignes : alertes, liste, carte, ressources, courant et liste de construction. **Whole factory** (toute l'usine) affiche tout à nouveau.
+- **Les problèmes** des autres dossiers sont comptés en haut, par exemple *2 elsewhere* (2 ailleurs) : cliquez dessus pour tous les voir. Un **!** rouge marque les dossiers qui en contiennent un. L'onglet **Factory** compte toujours toute l'usine.
+- Dans **Resources**, **from elsewhere in the factory** (d'ailleurs dans l'usine) est ce dont le dossier a besoin et que d'autres lignes produisent. Cela ne manque pas.
+- **Renommez** un dossier ou la ligne sélectionnée avec `F2`, et supprimez-les avec `Suppr`. Un dossier qui n'est pas vide peut être supprimé seul, et ses lignes remontent dans le dossier au-dessus, ou avec tout son contenu : ses lignes quittent alors l'usine, et leurs plans restent dans la bibliothèque. `Ctrl+Z` annule tout cela, et ramène aussi une ligne retirée.
+
+La flèche en haut du panneau le cache, pour laisser plus de place. **Folders** le ramène.
+
 ### Resources
 
 Pour chaque ressource, le tableau montre ce qui est produit (**Made**), utilisé (**Used**) et le bilan (**Balance**) :
