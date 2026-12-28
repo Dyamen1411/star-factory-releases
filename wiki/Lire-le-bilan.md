@@ -28,6 +28,7 @@ Cliquez sur un apport ou un objectif pour choisir ce qu'il demande. Vous pouvez 
 Le titre de chaque nœud le résume : `≤` au plus, `≥` au moins, `=` exactement. Un objectif qui reçoit plus que demandé affiche le supplément, par exemple **(+8)**.
 
 - **Pour garder des proportions** entre plusieurs objectifs réglés sur **As much as possible**, donnez-leur une part (**Share**) : des parts de 2 et 1 donnent deux fois plus du premier.
+- **Un nouvel objectif prend le plus possible.** Sur une machine qui tourne déjà, il ne prend que le surplus. Une sortie de composant commence avec un débit d'essai.
 - **As much as possible a besoin d'une limite quelque part :** donnez un débit à un apport, ou fixez un nombre de machines. Les machines d'un tel objectif ont besoin d'un apport sur chaque entrée.
 - **Quand vous en demandez trop,** les objectifs qui ont un débit passent d'abord, puis les apports à consommer entièrement. **Why?** dit ce qui est incompatible.
 - **Sans objectif,** ou avec seulement des objectifs de surplus, le plan utilise ses apports limités au maximum. Ses générateurs produisent alors le plus de courant possible. Sinon, ils couvrent seulement ce que le plan consomme, sauf si vous tapez combien en faire tourner.

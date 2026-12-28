@@ -47,7 +47,7 @@ L'écran **Recipes** a les mêmes filtres, choix de la machine compris, et sert 
 - **Tirez d'une sortie vers le vide** pour choisir une recette qui l'utilise, en faire un objectif ou la jeter.
 - **Déposez une sortie sur une machine** (sur le nœud, pas sur un port) pour l'y relier. Au besoin, une recette adaptée de cette machine est ajoutée au nœud.
 
-La liste **Ports** du panneau de détails fait la même chose avec des boutons.
+La liste **Ports** du panneau de détails fait la même chose avec des boutons. La machine reste sélectionnée quand vous lui ajoutez un apport ou un objectif : vous pouvez continuer avec ses autres ports.
 
 Certaines entrées acceptent plusieurs objets, par exemple n'importe quelle poudre de fer. C'est le lien qui décide lequel est utilisé.
 

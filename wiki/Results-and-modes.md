@@ -28,6 +28,7 @@ Click a supply or a target to choose what it asks for. You can set both ends of 
 The title of each node sums it up: `≤` at most, `≥` at least, `=` exactly. A target that gets more than it asks for shows the extra, like **(+8)**.
 
 - **Keep proportions** between several targets set to **As much as possible** with their **Share**: shares of 2 and 1 give twice as much of the first.
+- **A new target takes as much as possible.** On a machine that already runs, it takes only the surplus. An output of a component starts at a trial rate.
 - **As much as possible needs a limit somewhere:** give a supply a rate, or fix a machine count. The machines of such a target need a supply on each input.
 - **When you ask for too much,** targets with a rate come first, then the supplies to use up. **Why?** names what can't go together.
 - **Without any target,** or with only surplus ones, the plan uses its limited supplies as far as they go. Its generators then make as much power as they can. Otherwise they only cover what the plan draws, unless you type how many run.
