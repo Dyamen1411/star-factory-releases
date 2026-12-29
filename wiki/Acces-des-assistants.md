@@ -76,23 +76,54 @@ Votre application d'IA lance le programme de Star Factory dans un mode sans fen�
 
 ### Claude Desktop
 
-1. Cliquez sur **Copy for Claude Desktop**.
-2. Dans Claude Desktop, ouvrez **Settings → Developer → Edit Config**. Ce bouton montre le fichier `claude_desktop_config.json` : ouvrez-le dans un éditeur de texte, comme le Bloc-notes sous Windows ou TextEdit sous macOS.
-3. Si le fichier est vide, collez tout. S'il contient déjà `"mcpServers"`, collez seulement l'entrée `"star-factory"` à l'intérieur, avec une virgule après l'entrée qui la précède.
-4. Enregistrez le fichier. Quittez complètement Claude Desktop, puis relancez-le.
+1. Cliquez sur **Copy for Claude Desktop**. Ce que vous copiez ressemble à ceci, avec le chemin de votre Star Factory :
 
-Ce que vous copiez ressemble à ceci, avec le chemin de votre Star Factory :
+   ```json
+   {
+     "mcpServers": {
+       "star-factory": {
+         "command": "C:\\Users\\vous\\AppData\\Local\\Star Factory\\star-factory.exe",
+         "args": ["--mcp"]
+       }
+     }
+   }
+   ```
 
-```json
-{
-  "mcpServers": {
-    "star-factory": {
-      "command": "C:\\Users\\vous\\AppData\\Local\\Star Factory\\star-factory.exe",
-      "args": ["--mcp"]
-    }
-  }
-}
-```
+2. Dans Claude Desktop, ouvrez **Settings → Developer → Edit Config**. Ce bouton montre le fichier `claude_desktop_config.json` : ouvrez-le dans un éditeur de texte, comme le Bloc-notes sous Windows ou TextEdit sous macOS. Passez par ce bouton plutôt que de chercher le fichier vous-même : son emplacement dépend de la façon dont Claude Desktop a été installé.
+3. Ajoutez ce que vous avez copié au fichier. Il contient en général déjà d'autres réglages de Claude Desktop : gardez-les.
+   - **D'autres réglages, mais pas de `"mcpServers"` :** collez les lignes qui vont de `"mcpServers"` à la `}` qui le ferme juste après la première `{` du fichier, avec une virgule après elles :
+
+     ```
+     {
+       "mcpServers": {
+         "star-factory": {
+           "command": "C:\\Users\\vous\\AppData\\Local\\Star Factory\\star-factory.exe",
+           "args": ["--mcp"]
+         }
+       },
+       "preferences": { … }
+     }
+     ```
+
+   - **Déjà un `"mcpServers"`**, parce qu'un autre outil est configuré : collez seulement l'entrée `"star-factory"` à l'intérieur, avec une virgule après l'entrée qui la précède :
+
+     ```
+     {
+       "mcpServers": {
+         "un-autre-outil": { … },
+         "star-factory": {
+           "command": "C:\\Users\\vous\\AppData\\Local\\Star Factory\\star-factory.exe",
+           "args": ["--mcp"]
+         }
+       },
+       "preferences": { … }
+     }
+     ```
+
+   - **Un fichier vide :** collez tout.
+4. Enregistrez le fichier. Quittez complètement Claude Desktop, puis relancez-le : fermer sa fenêtre ne suffit pas. Sous Windows, faites un clic droit sur son icône près de l'horloge, puis **Quit**. Sous macOS, appuyez sur `⌘Q` dans l'application.
+
+Star Factory marche alors dans les conversations de Claude Desktop et dans son onglet **Code** : l'onglet Code n'a rien à configurer de plus. Si Claude Desktop dit au démarrage qu'il ne peut pas lire ses réglages, une virgule ou une accolade est mal placée : comparez le fichier aux exemples ci-dessus.
 
 ### Claude Code
 

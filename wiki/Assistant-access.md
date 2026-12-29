@@ -76,23 +76,54 @@ Your AI app starts Star Factory's own program in a mode without any window, whic
 
 ### Claude Desktop
 
-1. Click **Copy for Claude Desktop**.
-2. In Claude Desktop, open **Settings → Developer → Edit Config**. It shows the file `claude_desktop_config.json`: open it in a text editor, such as Notepad on Windows or TextEdit on macOS.
-3. If the file is empty, paste everything. If it already has `"mcpServers"`, paste only the `"star-factory"` entry inside it, with a comma after the entry before it.
-4. Save the file. Quit Claude Desktop completely, then start it again.
+1. Click **Copy for Claude Desktop**. What you copy looks like this, with the path of your Star Factory:
 
-What you copy looks like this, with the path of your Star Factory:
+   ```json
+   {
+     "mcpServers": {
+       "star-factory": {
+         "command": "C:\\Users\\you\\AppData\\Local\\Star Factory\\star-factory.exe",
+         "args": ["--mcp"]
+       }
+     }
+   }
+   ```
 
-```json
-{
-  "mcpServers": {
-    "star-factory": {
-      "command": "C:\\Users\\you\\AppData\\Local\\Star Factory\\star-factory.exe",
-      "args": ["--mcp"]
-    }
-  }
-}
-```
+2. In Claude Desktop, open **Settings → Developer → Edit Config**. It shows the file `claude_desktop_config.json`: open it with a text editor, such as Notepad on Windows or TextEdit on macOS. Use this button rather than looking for the file yourself: where it is depends on how Claude Desktop was installed.
+3. Add what you copied to the file. It usually already has other settings of Claude Desktop: keep them.
+   - **Other settings, but no `"mcpServers"`:** paste the lines from `"mcpServers"` to the `}` that closes it just after the file's first `{`, with a comma after them:
+
+     ```
+     {
+       "mcpServers": {
+         "star-factory": {
+           "command": "C:\\Users\\you\\AppData\\Local\\Star Factory\\star-factory.exe",
+           "args": ["--mcp"]
+         }
+       },
+       "preferences": { … }
+     }
+     ```
+
+   - **Already a `"mcpServers"`**, because another tool is set up: paste only the `"star-factory"` entry inside it, with a comma after the entry before it:
+
+     ```
+     {
+       "mcpServers": {
+         "another-tool": { … },
+         "star-factory": {
+           "command": "C:\\Users\\you\\AppData\\Local\\Star Factory\\star-factory.exe",
+           "args": ["--mcp"]
+         }
+       },
+       "preferences": { … }
+     }
+     ```
+
+   - **An empty file:** paste everything.
+4. Save the file. Quit Claude Desktop completely, then start it again: closing its window isn't enough. On Windows, right-click its icon near the clock, then **Quit**. On macOS, press `⌘Q` in it.
+
+Star Factory then works in Claude Desktop's chats and in its **Code** tab: the Code tab needs no setup of its own. If Claude Desktop says it can't read its settings when it starts, a comma or a brace is out of place: compare the file with the examples above.
 
 ### Claude Code
 
