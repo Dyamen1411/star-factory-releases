@@ -28,6 +28,7 @@ It reads the recipes from **your** modpack, so it follows your pack's version an
 | [Components and factory](Components-and-factory) | Parts to reuse in several plans, templates for several materials, the lines you built and how they keep up, build list |
 | [Library](Library) | Finding plans and components, folders, labels |
 | [Saving and sharing](Saving-and-sharing) | Where plans are kept, files, sharing as text |
+| [Assistant access](Assistant-access) | Letting an AI app such as Claude Desktop or Claude Code use your recipes, plans and factories, and what it never does |
 | [Keyboard shortcuts](Keyboard-shortcuts) | Every key and mouse action |
 | [Troubleshooting](Troubleshooting) | Common problems, and what the planner does not count |
 

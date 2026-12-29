@@ -10,6 +10,7 @@
 - [Components and factory](Components-and-factory)
 - [Library](Library)
 - [Saving and sharing](Saving-and-sharing)
+- [Assistant access](Assistant-access)
 - [Keyboard shortcuts](Keyboard-shortcuts)
 - [Troubleshooting](Troubleshooting)
 
@@ -25,5 +26,6 @@
 - [Composants et usine](Composants-et-usine)
 - [Bibliothèque](Bibliotheque)
 - [Enregistrer et partager](Enregistrer-et-partager)
+- [Accès des assistants](Acces-des-assistants)
 - [Raccourcis clavier](Raccourcis-clavier)
 - [Questions et solutions](Questions-et-solutions)

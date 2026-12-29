@@ -39,6 +39,8 @@
 
 **An update fails.** Click **Open the download page** and install the new version by hand. Your plans are kept.
 
+**An AI app says that Star Factory isn't open, or that Assistant access is off.** See [Assistant access](Assistant-access#when-something-goes-wrong).
+
 ## What the planner does not count
 
 - **Cables, pipes and conveyors:** no losses, no limits. The app works out quantities, not the layout of your base.

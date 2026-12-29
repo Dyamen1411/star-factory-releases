@@ -44,7 +44,7 @@ npx serve mon-dossier
 
 Ouvrez ensuite l'adresse affichée. Ouvrir directement `index.html` ne fonctionne pas. Pour y accéder depuis un autre ordinateur, servez le dossier en HTTPS.
 
-Il ne manque à la version web que le lien avec le dossier du modpack, l'enregistrement automatique du modpack dans son fichier et les mises à jour.
+Il ne manque à la version web que le lien avec le dossier du modpack, l'enregistrement automatique du modpack dans son fichier, les mises à jour et l'[accès des assistants](Acces-des-assistants).
 
 ## Étape suivante
 
