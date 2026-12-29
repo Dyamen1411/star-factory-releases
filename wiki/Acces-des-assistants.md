@@ -57,7 +57,7 @@ Le planificateur ne relie jamais deux ports de lui-même : un lien deviné cache
 
 ## Ce qui part vers le service d'IA
 
-Star Factory lui-même n'envoie rien sur le réseau. Il ne parle qu'aux applications d'IA de cet ordinateur, par un canal que seul votre compte utilisateur peut ouvrir, sans aucun port réseau.
+L'accès des assistants n'envoie rien sur le réseau : Star Factory ne parle qu'aux applications d'IA de cet ordinateur, par un canal que seul votre compte utilisateur peut ouvrir, sans aucun port réseau. La seule chose que l'application fait en ligne, c'est chercher une [nouvelle version](Installer-l-application#mises-à-jour) au démarrage, et cela n'envoie ni vos plans ni vos recettes.
 
 Mais ce qu'un assistant lit, comme les recettes, les noms des plans et les chiffres, entre dans votre conversation. Votre application d'IA l'envoie à son service d'IA, comme tout ce que vous lui écrivez. Pour Claude Desktop et Claude Code, c'est Anthropic. N'activez l'accès que si cela vous convient.
 
@@ -132,7 +132,7 @@ Votre application d'IA peut vous demander votre accord avant chaque outil que l'
 
 ### Quand un assistant ajoute un plan
 
-- Une notification apparaît en haut à droite, par exemple *Claude Code added Steel line* (Claude Code a ajouté Steel line). **Open** ouvre le plan. Tant que vous n'avez pas cliqué, le plan ouvert et votre écran restent tels quels. La notification reste jusqu'à ce que vous ouvriez le plan, que vous la fermiez avec **×**, ou qu'une autre la remplace.
+- Une notification apparaît dans la barre en haut de la fenêtre, à côté du nom du fichier de recettes, par exemple *Claude Code added Steel line* (Claude Code a ajouté Steel line). **Open** ouvre le plan. Tant que vous n'avez pas cliqué, le plan ouvert et votre écran restent tels quels. La notification reste jusqu'à ce que vous ouvriez le plan, que vous la fermiez avec **×**, ou qu'une autre la remplace.
 - Le plan porte un label au nom de l'assistant, comme **Claude Desktop** ou **Claude Code**. Cliquez sur ce label dans la bibliothèque pour voir tout ce qu'il a ajouté.
 - Les nouveaux composants qu'il apporte arrivent avec le plan, avec le même label, tous ensemble ou pas du tout.
 - Ses nœuds sont rangés en colonnes, des apports vers les objectifs, comme le fait **Tidy** (`L`). Un plan qui suit un template est rangé comme son template.

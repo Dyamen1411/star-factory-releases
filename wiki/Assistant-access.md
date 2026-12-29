@@ -57,7 +57,7 @@ The planner never links two ports by itself: a guessed link would hide a mistake
 
 ## What goes to the AI's service
 
-Star Factory itself sends nothing over the network. It talks only to AI apps on this computer, through a channel that only your user account can open, without any network port.
+Assistant access sends nothing over the network: Star Factory talks only to AI apps on this computer, through a channel that only your user account can open, without any network port. The only thing the app itself does online is look for a [newer version](Installation#updates) when it starts, and that sends none of your plans or recipes.
 
 But what an Assistant reads, such as recipes, plan names and figures, becomes part of your conversation. Your AI app sends it to its AI service, as it does with everything you write to it. For Claude Desktop and Claude Code, that is Anthropic. Turn access on only if you are fine with that.
 
@@ -132,7 +132,7 @@ Your AI app may ask you before each tool the Assistant uses. That is a setting o
 
 ### When an Assistant adds a plan
 
-- A notice appears at the top right, such as *Claude Code added Steel line*. **Open** opens the plan. Until you click it, the open plan and your screen stay as they are. The notice stays until you open the plan, close it with **×**, or another one replaces it.
+- A notice appears in the bar at the top of the window, next to the name of the recipe file, such as *Claude Code added Steel line*. **Open** opens the plan. Until you click it, the open plan and your screen stay as they are. The notice stays until you open the plan, close it with **×**, or another one replaces it.
 - The plan has a label with the Assistant's name, such as **Claude Desktop** or **Claude Code**. Click that label in the Library to see everything it added.
 - The new components it brings come with the plan, with the same label, all together or not at all.
 - Its nodes are laid out in columns, from supplies to targets, as **Tidy** (`L`) does. A plan that follows a template is laid out as its template.
