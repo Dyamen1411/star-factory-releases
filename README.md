@@ -16,6 +16,7 @@
 - **Power.** EU/t and amps per tier, generators, Thermal's Lapidary Dynamos and boilers, in EU, RF or FE.
 - **Answers when it doesn't work.** **Why?** names what blocks the plan and offers fixes.
 - **Big projects.** Reuse a plan inside others, see which line of your factory falls behind, and copy the list of machines to build.
+- **Your AI app, on your pack.** In the desktop app, Claude Desktop, Claude Code and other MCP apps can read your recipes, plans and factories, try designs in the planner, add new plans and factories, and, once you accept in the app, fix what you have. Off until you turn it on. See [Assistant access](https://github.com/Dyamen1411/star-factory-releases/wiki/Assistant-access).
 - **Private.** Plans are files on your computer. No account. The app only goes online to look for updates.
 
 ## Install

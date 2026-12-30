@@ -30,6 +30,7 @@ L'interface de l'application est en anglais. Ce wiki cite les boutons tels qu'il
 | [Composants et usine](Composants-et-usine) | Des parties à réutiliser dans plusieurs plans, des templates pour plusieurs matériaux, les lignes construites et leur charge, liste de construction |
 | [Bibliothèque](Bibliotheque) | Retrouver ses plans et composants, dossiers, labels |
 | [Enregistrer et partager](Enregistrer-et-partager) | Où sont gardés les plans, fichiers, partage en texte |
+| [Accès des assistants](Acces-des-assistants) | Laisser une application d'IA comme Claude Desktop ou Claude Code utiliser vos recettes, plans et usines, et ce qu'elle ne fait jamais |
 | [Raccourcis clavier](Raccourcis-clavier) | Toutes les actions au clavier et à la souris |
 | [Questions et solutions](Questions-et-solutions) | Problèmes courants, et ce que l'application ne compte pas |
 

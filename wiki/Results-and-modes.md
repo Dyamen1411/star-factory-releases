@@ -33,9 +33,15 @@ The title of each node sums it up: `≤` at most, `≥` at least, `=` exactly. A
 - **When you ask for too much,** targets with a rate come first, then the supplies to use up. **Why?** names what can't go together.
 - **Without any target,** or with only surplus ones, the plan uses its limited supplies as far as they go. Its generators then make as much power as they can. Otherwise they only cover what the plan draws, unless you type how many run.
 
-Loops work too, such as a solvent that comes back to the start of the line.
+Loops work too, such as a solvent that comes back to the start of the line, or a machine that [feeds itself](Building-a-plan#linking-machines).
 
 **Plans made before this version** open with the same figures. The **Backward** and **Forward** buttons are gone: what they meant is now set on each target.
+
+### Top-up supplies
+
+A supply costs the plan nothing, so when it brings the same thing as your own machines, the plan takes it from the supply first. Tick **Top-up only** on the supply to turn that around: the plan uses it only for what its machines can't make. They run first, machines with a set count are used in full, and the supply covers the rest.
+
+In a [component](Components-and-factory#components), a top-up supply makes that input a top-up too: the plan that places the component fills it last, from its own supplies or links, so the machines inside run first.
 
 ## The top bar
 

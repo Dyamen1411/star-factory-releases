@@ -46,6 +46,7 @@ The **Recipes** screen has the same filters, the choice of machine included, and
 - **Drag from an input into empty space** to choose a recipe that makes it, in the [recipe window](#the-recipe-window). If something in the plan already makes it, the window offers to link that first.
 - **Drag from an output into empty space** to choose a recipe that uses it, or to make it a target or trash it.
 - **Drop an output on a machine** (on its body, not a port) to link it there. If needed, a matching recipe of that machine is added to the node.
+- **A machine can feed itself,** as the game allows: drag from one of its outputs to one of its own inputs. The link loops under the card. Use it when the same machines make something and then process it, such as a Large Chemical Reactor whose product goes back into its own input.
 
 The **Ports** list in the details panel does the same with buttons. The machine stays selected when you add a supply or a target to it, so you can go on with its other ports.
 

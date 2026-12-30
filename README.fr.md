@@ -18,6 +18,7 @@ L'interface de l'application est en anglais. Le wiki est en français et en angl
 - **Le courant.** EU/t et ampères par tier, générateurs, dynamos lapidaires de Thermal et chaudières, en EU, RF ou FE.
 - **Des réponses quand ça bloque.** **Why?** dit ce qui bloque le plan et propose des solutions.
 - **Les grands projets.** Réutilisez un plan dans d'autres, voyez quelle ligne de l'usine ne suit plus et copiez la liste des machines à construire.
+- **Votre IA, sur votre pack.** Dans l'application de bureau, Claude Desktop, Claude Code et d'autres applications MCP peuvent lire vos recettes, vos plans et vos usines, essayer des propositions dans le planificateur, ajouter de nouveaux plans et de nouvelles usines et, une fois que vous avez accepté dans l'application, corriger ce que vous avez. Désactivé tant que vous ne l'activez pas. Voir [Accès des assistants](https://github.com/Dyamen1411/star-factory-releases/wiki/Acces-des-assistants).
 - **Privée.** Les plans sont des fichiers sur votre ordinateur. Aucun compte. L'application ne va en ligne que pour chercher des mises à jour.
 
 ## Installer

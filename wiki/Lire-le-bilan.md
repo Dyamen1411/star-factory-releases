@@ -33,9 +33,15 @@ Le titre de chaque nœud le résume : `≤` au plus, `≥` au moins, `=` exactem
 - **Quand vous en demandez trop,** les objectifs qui ont un débit passent d'abord, puis les apports à consommer entièrement. **Why?** dit ce qui est incompatible.
 - **Sans objectif,** ou avec seulement des objectifs de surplus, le plan utilise ses apports limités au maximum. Ses générateurs produisent alors le plus de courant possible. Sinon, ils couvrent seulement ce que le plan consomme, sauf si vous tapez combien en faire tourner.
 
-Les boucles fonctionnent aussi, par exemple un solvant qui revient au début de la ligne.
+Les boucles fonctionnent aussi, par exemple un solvant qui revient au début de la ligne, ou une machine qui [s'alimente elle-même](Construire-un-plan#relier-les-machines).
 
 **Les plans faits avant cette version** s'ouvrent avec les mêmes chiffres. Les boutons **Backward** et **Forward** ont disparu : leur rôle se règle maintenant sur chaque objectif.
+
+### Apports d'appoint
+
+Un apport ne coûte rien au plan : quand il fournit la même chose que vos propres machines, le plan le prend d'abord dans l'apport. Cochez **Top-up only** (appoint seulement) sur l'apport pour inverser cela : le plan ne s'en sert que pour ce que ses machines ne peuvent pas fabriquer. Elles tournent d'abord, les machines dont le nombre est fixé sont utilisées en entier, et l'apport couvre le reste.
+
+Dans un [composant](Composants-et-usine#composants), un apport d'appoint fait aussi de cette entrée un appoint : le plan qui pose le composant la remplit en dernier, avec ses propres apports ou ses liens, pour que les machines à l'intérieur tournent d'abord.
 
 ## La barre du haut
 

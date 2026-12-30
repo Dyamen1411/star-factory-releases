@@ -46,6 +46,7 @@ L'écran **Recipes** a les mêmes filtres, choix de la machine compris, et sert 
 - **Tirez d'une entrée vers le vide** pour choisir une recette qui la produit, dans la [fenêtre des recettes](#la-fenêtre-des-recettes). Si quelque chose dans le plan la produit déjà, la fenêtre propose d'abord de le relier.
 - **Tirez d'une sortie vers le vide** pour choisir une recette qui l'utilise, en faire un objectif ou la jeter.
 - **Déposez une sortie sur une machine** (sur le nœud, pas sur un port) pour l'y relier. Au besoin, une recette adaptée de cette machine est ajoutée au nœud.
+- **Une machine peut s'alimenter elle-même,** comme le jeu le permet : tirez d'une de ses sorties vers une de ses propres entrées. Le lien fait une boucle sous la carte. Servez-vous-en quand les mêmes machines fabriquent quelque chose puis le traitent, par exemple un Large Chemical Reactor dont le produit revient dans sa propre entrée.
 
 La liste **Ports** du panneau de détails fait la même chose avec des boutons. La machine reste sélectionnée quand vous lui ajoutez un apport ou un objectif : vous pouvez continuer avec ses autres ports.
 

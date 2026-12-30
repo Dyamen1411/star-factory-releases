@@ -104,6 +104,8 @@ Cliquez sur **Add a line…** et choisissez un plan : cherchez-le par nom, dossi
 | **Absorbing** (absorbe) | Traite ce que l'usine lui envoie, dans la limite de ses machines. Par exemple pour une ligne de traitement de poudres ou de minerais |
 | **On demand** (à la demande) | Produit ce que les autres lignes demandent |
 
+Une ligne à la demande grandit jusqu'à ce que les lignes qu'elle alimente ne manquent plus de rien, ou jusqu'à ce que ses machines soient pleines : elle tourne alors à fond, et la pénurie s'affiche. Elle ne produit que ce que d'autres lignes prennent, pas ce que demandent les objectifs de son propre plan. Si aucune ligne ne prend ce qu'elle produit, elle ne produit rien et le dit : **Makes nothing: no line takes …** (ne produit rien : aucune ligne ne prend …). Ajoutez une ligne qui le prend, ou faites-la tourner à débit fixe.
+
 Cliquez sur le nom d'une ligne pour voir ses détails. **Open plan**, au bout de sa rangée, ouvre dans le planner son plan tel qu'il est maintenant. **← Back to Factory** ramène ensuite au même endroit, avec votre recherche et la ligne toujours sélectionnée. **Sets its pace** marque les entrées que suit une ligne qui absorbe, ou les sorties auxquelles répond une ligne à la demande.
 
 Un même plan peut servir à plusieurs lignes, chacune avec son nom, ses réglages et ses notes.
@@ -138,6 +140,7 @@ Tout ce qu'il faut savoir est en haut, et l'onglet **Factory** affiche le nombre
 
 - **Overloaded** (surchargée) : la ligne reçoit, ou on lui demande, plus que ce qu'elle peut faire. **Make it ×2** prévoit les exemplaires qui manquent.
 - **Slowed** (ralentie) : il manque une entrée à la ligne, et le message dit laquelle. Ce qu'elle ne produit plus peut ralentir d'autres lignes.
+- **Makes nothing** (ne produit rien) : une ligne à la demande dont aucune autre ligne ne prend les sorties. Sur la carte, sa boîte affiche *No line takes …* (aucune ligne ne prend …).
 - **Not enough power** (pas assez de courant) : vos générateurs produisent moins que ce que les lignes consomment. Dans les chiffres, cela ne ralentit pas les lignes.
 - **To set up in the game** (à régler en jeu) : plusieurs lignes se partagent une ressource. Réglez la même répartition dans vos tuyaux. Les lignes qui ont besoin d'une quantité précise sont servies d'abord, et celles qui absorbent se partagent le reste.
 
@@ -175,6 +178,8 @@ Pour chaque ressource, le tableau montre ce qui est produit (**Made**), utilisé
 - **Covered :** les lignes en font assez.
 
 Cochez **Never runs out** pour ce que votre base a toujours, comme l'eau. Tout le reste doit venir d'une ligne. Pour une exception limitée à un plan, cliquez sur son apport dans le planner et cochez **Never runs out in the factory**, puis cliquez sur **I built the change** si le plan est déjà une ligne.
+
+Ce qu'un plan prend à son propre apport marqué **Never runs out in the factory** n'est jamais compté, même quand d'autres lignes le produisent. Le bilan l'indique sous la ligne du tableau, par exemple *20 mB/s not counted, endless in plans: Steel (20 mB/s)* (non compté, inépuisable dans des plans), pour que vous sachiez quels plans n'en demandent pas à vos lignes.
 
 Cliquez sur une ressource pour voir toutes les lignes qui la produisent ou l'utilisent. Cherchez un item ou un fluide par son nom ou son id. Pendant une recherche, **Made inside lines** montre aussi ce qu'une ligne fabrique et consomme elle-même, que les totaux ne comptent pas.
 

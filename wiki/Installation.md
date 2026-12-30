@@ -44,7 +44,7 @@ npx serve my-folder
 
 Then open the address it prints. Opening `index.html` directly does not work. To reach it from another computer, serve it over HTTPS.
 
-The web version has everything except these: linking the modpack folder, saving every change to the modpack's file by itself, and updates.
+The web version has everything except these: linking the modpack folder, saving every change to the modpack's file by itself, updates and [Assistant access](Assistant-access).
 
 ## Next step
 

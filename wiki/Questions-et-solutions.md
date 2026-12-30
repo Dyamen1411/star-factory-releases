@@ -39,6 +39,8 @@
 
 **Une mise à jour échoue.** Cliquez sur **Open the download page** et installez la nouvelle version à la main. Vos plans sont conservés.
 
+**Une application d'IA dit que Star Factory n'est pas ouvert, ou que l'accès des assistants est désactivé.** Voir [Accès des assistants](Acces-des-assistants#en-cas-de-problème).
+
 ## Ce que l'application ne compte pas
 
 - **Câbles, tuyaux et convoyeurs :** ni pertes, ni limites. L'application calcule des quantités, pas l'agencement de votre base.
