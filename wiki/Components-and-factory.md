@@ -102,6 +102,8 @@ Click **Add a line…** and choose a plan: search it by name, folder or label, o
 | **Absorbing** | Processes what the factory sends it, up to what its machines can take. For a dust or ore processing line, for example |
 | **On demand** | Makes what the other lines ask for |
 
+A line on demand grows until the lines it feeds lack nothing, or until its machines are full: then it runs flat out, and the shortage shows. It makes only what other lines take, not what the targets of its own plan ask for. If no line takes what it makes, it makes nothing and says so: **Makes nothing: no line takes …**. Add a line that takes it, or make it run at a fixed rate.
+
 Click a line's name to see its details. **Open plan**, at the end of its row, opens its plan as it is now in the planner. **← Back to Factory** then returns to the same place, with your search and the line still selected. **Sets its pace** marks the inputs an absorbing line follows, or the outputs a line on demand answers for.
 
 The same plan can be several lines, each with its own name, settings and notes.
@@ -136,6 +138,7 @@ Everything to know is at the top, and the **Factory** tab shows how many problem
 
 - **Overloaded:** the line gets, or is asked for, more than it can do. **Make it ×2** plans the copies that are missing.
 - **Slowed:** the line lacks an input, which the message names. What it no longer makes can slow other lines too.
+- **Makes nothing:** a line on demand whose outputs no other line takes. On the map, its box says *No line takes …*.
 - **Not enough power:** your generators make less than the lines draw. This doesn't slow the lines in the figures.
 - **To set up in the game:** several lines share a resource. Set the same split in your pipes. Lines that need a set amount are served first, and absorbing lines share the rest.
 
@@ -173,6 +176,8 @@ For each resource, the table shows what is **made**, what is **used** and the **
 - **Covered:** the lines make enough.
 
 Tick **Never runs out** for what your base always has, such as water. Everything else has to come from a line. To make an exception for one plan only, click its supply in the planner and tick **Never runs out in the factory**, then **I built the change** if the plan is already a line.
+
+What a plan takes from its own supply marked **Never runs out in the factory** is never counted, even when other lines make it. The balance says so under the row, such as *20 mB/s not counted, endless in plans: Steel (20 mB/s)*, so that you know which plans don't ask your lines for it.
 
 Click a resource to see every line that makes or uses it. Search by the name or id of an item or fluid. While you search, **Made inside lines** also lists what a line makes and uses up itself, which the totals don't count.
 
