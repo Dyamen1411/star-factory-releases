@@ -33,7 +33,7 @@ Votre application d'IA affiche ces noms quand l'assistant s'en sert.
 | `get_factory` | Une usine comme la montre son écran : ses lignes avec leur charge et leur cadence, le bilan de chaque ressource, les entrées partagées, les sorties aléatoires et le courant. Court par défaut : il laisse de côté ce qui vaut zéro, et peut ne donner que certaines lignes, ou que les problèmes. Pour une ligne ralentie, il donne la chaîne des causes : ce qui lui manque, quelle ligne le produit, et ce qui manque à cette ligne à son tour. Il peut aussi donner l'usine telle qu'elle tournerait avec une liste de changements, sans les enregistrer |
 | `get_plan` | Un plan de la bibliothèque, ou le plan ouvert à l'écran, avec ses résultats et ses problèmes |
 | `solve_draft` | Les résultats et les problèmes d'un plan qu'il décrit. Rien n'est enregistré |
-| `save_plan` | Ajoute à la bibliothèque un plan qu'il décrit, comme nouveau plan, dans un dossier s'il en choisit un |
+| `save_plan` | Ajoute à la bibliothèque un plan qu'il décrit, ou qu'il a essayé, par sa clé, comme nouveau plan, dans un dossier s'il en choisit un |
 | `create_factory` | Crée une usine, vide ou copiée d'une des vôtres |
 | `update_plan` | Modifie des plans, composants ou templates de la bibliothèque, une fois que vous avez accepté |
 | `move_plans` | Déplace des plans, composants ou templates dans un dossier, une fois que vous avez accepté |
@@ -73,7 +73,7 @@ Un assistant a quelques raccourcis que vous n'avez pas dans l'éditeur. Vous ne 
 
 - **Des valeurs par défaut :** un tier, une energy hatch, une bobine et un overclock pour toutes les machines d'une proposition, au lieu de chacune. Chaque machine ne prend que ce qui la concerne : une hatch seulement sur un multibloc, une bobine seulement là où elle compte pour la recette.
 - **Un objectif pour chaque sortie non reliée :** une machine qui a beaucoup de sorties, comme une tour de distillation, peut envoyer chaque sortie que rien d'autre ne prend vers son propre objectif de surplus, au nom de la ressource.
-- **Des propositions par clé :** chaque proposition qu'il essaie reçoit une clé, comme `draft:3`. Une proposition suivante peut la poser comme composant par cette clé, sans la réécrire. Les clés durent jusqu'à la fermeture de Star Factory : c'est en l'enregistrant qu'on garde une proposition.
+- **Des propositions par clé :** chaque proposition qu'il essaie reçoit une clé, comme `draft:3`. Une proposition suivante peut la poser comme composant par cette clé, sans la réécrire. Les clés durent jusqu'à la fermeture de Star Factory : c'est en l'enregistrant qu'on garde une proposition, et il peut enregistrer une proposition essayée par sa clé, sans la réécrire.
 
 ## Ce qu'il ne fait jamais
 
@@ -225,7 +225,7 @@ Cliquez sur **Accept** pour faire tous les changements d'un coup, ou sur **Decli
 
 **Prenez votre temps.** L'assistant attend votre réponse environ 45 secondes, parce que les applications d'IA abandonnent un appel qui dure plus longtemps. Ensuite, on lui dit que vous n'avez pas encore répondu. La question reste à l'écran, et l'assistant peut demander plus tard à Star Factory ce que vous avez choisi. Si Star Factory se ferme avant, la question disparaît, et rien ne change.
 
-**Si vous l'avez modifié entre-temps.** L'assistant donne la version de chaque élément qu'il a lue. Si vous avez modifié le plan ou l'usine depuis, Star Factory refuse le changement sans vous le demander, et l'assistant le relit. Si vous le modifiez pendant que la question est ouverte, accepter ne change rien, et l'assistant apprend pourquoi.
+**Si vous l'avez modifié entre-temps.** L'assistant donne la version de chaque élément qu'il a lue. Si vous avez modifié le plan ou l'usine depuis, Star Factory refuse le changement sans vous le demander, et l'assistant le relit. Si vous le modifiez, ou déplacez un plan dans un autre dossier, pendant que la question est ouverte, accepter ne change rien, et l'assistant apprend pourquoi. C'est tout ou rien : si un des plans d'une suppression ne peut pas être supprimé, aucun ne l'est.
 
 **Annuler.** Un changement accepté est une étape de l'historique d'annulation, au nom de l'assistant, par exemple *Changed Steel line for Claude Code* : dans la [bibliothèque](Bibliotheque) pour les plans, sur l'écran **Factory** pour une usine. S'il a modifié le plan ouvert dans le planificateur, celui-ci montre aussitôt la nouvelle version, et `Ctrl+Z` y revient aussi en arrière.
 
@@ -234,7 +234,7 @@ Ce que fait chaque sorte de changement :
 - **Un plan modifié** reste le même élément : les lignes d'usine qui le construisent et les plans qui le posent le suivent. Une ligne affiche **Plan changed** jusqu'à ce que vous cliquiez sur **I built the change**, comme après votre propre modification. Les nœuds qui restent gardent leur place sur le canevas, et les nouveaux vont sous les autres.
 - **Un plan déplacé** change seulement de dossier. Les dossiers que vous n'avez pas encore sont créés.
 - **Un plan supprimé** part comme quand vous le supprimez vous-même : les lignes qui le construisaient affichent **Plan deleted**, et **Undo** le ramène avec son dossier et ses labels.
-- **Une usine** peut recevoir ces changements : ajouter une ligne (un plan, ses exemplaires construits et prévus, sa façon de tourner), changer les exemplaires d'une ligne ou sa façon de tourner, retirer une ligne, cocher ou décocher **Never runs out** pour une ressource, et cocher ou décocher **Count what is planned**. Quand vous acceptez, l'écran **Factory** montre cette usine, pour que vous puissiez l'annuler là. L'écran où vous êtes ne change pas.
+- **Une usine** peut recevoir ces changements : ajouter une ligne (un plan, ses exemplaires construits et prévus, sa façon de tourner), changer les exemplaires d'une ligne ou sa façon de tourner, retirer une ligne, cocher ou décocher **Never runs out** pour une ressource, et cocher ou décocher **Count what is planned**. Si l'écran **Factory** montre une autre usine, la fenêtre le dit : *Accepting opens North base on the Factory screen, where it is one step you can undo* (accepter ouvre North base sur l'écran Factory, où c'est une étape que vous pouvez annuler). Quand vous acceptez, l'écran **Factory** montre cette usine. L'écran où vous êtes ne change pas.
 
 Avant de proposer des changements à une usine, l'assistant peut les essayer de son côté et voir comment l'usine tournerait, sans rien enregistrer.
 

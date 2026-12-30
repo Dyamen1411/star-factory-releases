@@ -33,7 +33,7 @@ Your AI app shows these names when the Assistant uses them.
 | `get_factory` | One factory as its screen shows it: its lines with their load and pace, the balance of each resource, shared inputs, chance outputs and power. Short by default: it leaves out what is zero, and can give only some lines, or only the problems. For a slowed line, it gives the chain behind it: what it lacks, which line makes that, and what that line lacks in turn. It can also give the factory as it would run with a list of changes, without saving them |
 | `get_plan` | A plan of the Library, or the plan open on screen, with its results and problems |
 | `solve_draft` | The results and problems of a plan it describes. Nothing is saved |
-| `save_plan` | Adds a plan it describes to the Library, as a new plan, in a folder if it chooses one |
+| `save_plan` | Adds a plan it describes, or one it tried by its key, to the Library as a new plan, in a folder if it chooses one |
 | `create_factory` | Creates a factory, empty or as a copy of one of yours |
 | `update_plan` | Changes plans, components or templates of the Library, once you accept |
 | `move_plans` | Moves plans, components or templates to a folder, once you accept |
@@ -73,7 +73,7 @@ An Assistant has a few shortcuts that you don't have in the editor. You never se
 
 - **Defaults:** one tier, energy hatch, coil and overclock for all the machines of a design, instead of on each one. Each machine takes only what applies to it: a hatch only on a multiblock, a coil only where the coil matters for the recipe.
 - **A target for every unlinked output:** a machine with many outputs, such as a distillation tower, can send each output that nothing else takes to its own surplus target, named after the resource.
-- **Designs by key:** each design it tries gets a key, such as `draft:3`. A later design can place it as a component by that key, without writing it out again. Keys last until Star Factory closes: saving is how a design is kept.
+- **Designs by key:** each design it tries gets a key, such as `draft:3`. A later design can place it as a component by that key, without writing it out again. Keys last until Star Factory closes: saving is how a design is kept, and it can save a design it tried by its key, without writing it out again.
 
 ## What it never does
 
@@ -225,7 +225,7 @@ Click **Accept** to make all the changes at once, or **Decline** to make none. `
 
 **Take your time.** The Assistant waits about 45 seconds for your answer, because AI apps give up on a call that takes longer. After that it is told that you haven't answered yet. The question stays on screen, and the Assistant can ask Star Factory later what you chose. If Star Factory closes first, the question is gone, and nothing changes.
 
-**If you changed it in the meantime.** The Assistant gives the version of each item it read. If you edited the plan or the factory since, Star Factory refuses the change without asking you, and the Assistant reads it again. If you edit it while the question is open, accepting changes nothing, and the Assistant is told why.
+**If you changed it in the meantime.** The Assistant gives the version of each item it read. If you edited the plan or the factory since, Star Factory refuses the change without asking you, and the Assistant reads it again. If you edit it, or move a plan to another folder, while the question is open, accepting changes nothing, and the Assistant is told why. It is all or nothing: if one plan of a delete can't be deleted, none is.
 
 **Undo.** An accepted change is one step of the undo history, named after the Assistant, such as *Changed Steel line for Claude Code*: in the [Library](Library) for plans, on the **Factory** screen for a factory. If it changed the plan open in the planner, the planner shows the new version at once, and `Ctrl+Z` there goes back too.
 
@@ -234,7 +234,7 @@ What each kind of change does:
 - **A changed plan** stays the same item: the factory lines that build it and the plans that place it follow it. A line shows **Plan changed** until you click **I built the change**, as after your own edit. Nodes that stay keep their place on the canvas, and new ones go under the others.
 - **A moved plan** only changes folder. Folders you don't have yet are made.
 - **A deleted plan** goes as when you delete it yourself: the lines that built it show **Plan deleted**, and **Undo** brings it back with its folder and labels.
-- **A factory** can get these changes: add a line (a plan, its copies built and planned, how it runs), change a line's copies or how it runs, remove a line, tick or untick **Never runs out** for a resource, and tick or untick **Count what is planned**. When you accept, the **Factory** screen shows that factory, so that you can undo it there. The screen you are on doesn't change.
+- **A factory** can get these changes: add a line (a plan, its copies built and planned, how it runs), change a line's copies or how it runs, remove a line, tick or untick **Never runs out** for a resource, and tick or untick **Count what is planned**. If the **Factory** screen shows another factory, the window says so: *Accepting opens North base on the Factory screen, where it is one step you can undo.* When you accept, the **Factory** screen shows that factory. The screen you are on doesn't change.
 
 Before it proposes changes to a factory, the Assistant can try them on its own and see how the factory would run, without saving anything.
 
