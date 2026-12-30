@@ -166,6 +166,13 @@ To set it up again, after you moved Star Factory for example, first remove the o
 claude mcp remove --scope user star-factory
 ```
 
+### After an update
+
+An AI app reads Star Factory's tools when it connects to it. After you update Star Factory, its new tools show only once the app connects again:
+
+- **Claude Code:** type `/mcp` and reconnect `star-factory`, or start a new session.
+- **Claude Desktop:** quit it completely, then start it again.
+
 ### Other AI apps
 
 Any app that can start a local MCP server (the "stdio" kind) can use Star Factory. Give it:

@@ -166,6 +166,13 @@ Pour le configurer à nouveau, par exemple après avoir déplacé Star Factory, 
 claude mcp remove --scope user star-factory
 ```
 
+### Après une mise à jour
+
+Une application d'IA lit les outils de Star Factory quand elle s'y connecte. Après une mise à jour de Star Factory, ses nouveaux outils n'apparaissent qu'une fois l'application reconnectée :
+
+- **Claude Code :** tapez `/mcp` et reconnectez `star-factory`, ou ouvrez une nouvelle session.
+- **Claude Desktop :** quittez-le complètement, puis relancez-le.
+
 ### Autres applications d'IA
 
 Toute application qui sait lancer un serveur MCP local (du type « stdio ») peut se servir de Star Factory. Donnez-lui :
